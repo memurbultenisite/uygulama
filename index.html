@@ -8,7 +8,11 @@
 <meta name="description" content="Memur, kamu personeli ve KPSS haberleri, güncel kamu ilanları ve memurların sohbet alanı. Ücretsiz.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Memur Bülteni">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -30,7 +34,7 @@ a{color:var(--navy2)}
 svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 
 /* Üst bar */
-.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:30;padding-top:env(safe-area-inset-top)}
 .top-r{display:flex;align-items:center;gap:10px;min-height:56px}
 .top-r img{width:36px;height:36px;border-radius:50%;background:#fff;padding:2px}
 .top-r .ad{flex:1;min-width:0}
@@ -270,6 +274,12 @@ main.wrap{padding:14px 14px 30px}
 .yk .a{display:flex;gap:6px;flex-wrap:wrap}
 .yk .a button{min-height:40px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:13px;padding:0 12px}
 .yk .a button.k{background:var(--bad);border-color:var(--bad);color:#fff}
+.ios{position:fixed;left:10px;right:10px;bottom:calc(var(--nav-h) + 10px + env(safe-area-inset-bottom));z-index:80;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(15,27,51,.22);padding:14px 14px 12px;display:flex;gap:12px;align-items:flex-start;max-width:520px;margin:0 auto}
+.ios img{width:48px;height:48px;border-radius:12px;flex-shrink:0}
+.ios b{display:block;font-size:15px;margin-bottom:3px}
+.ios p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.45}
+.ios .pi{display:inline-block;vertical-align:-4px;width:18px;height:18px;stroke:var(--navy2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ios button{border:0;background:var(--soft);border-radius:10px;width:34px;height:34px;flex-shrink:0;color:var(--muted);font-size:18px}
 .toast-h{position:fixed;left:0;right:0;bottom:calc(var(--nav-h) + 14px + env(safe-area-inset-bottom));z-index:90;display:flex;justify-content:center;pointer-events:none}
 .toast{background:#14213d;color:#fff;border-radius:12px;padding:11px 16px;font-size:14px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 </style>
@@ -481,7 +491,7 @@ function haberCiz(){
     if (!L.length) h += '<div class="bos">Bu kategoride henüz haber yok.</div>';
     else h += `<div class="hl"${S.kat === "alim" ? ' style="margin-top:16px"' : ""}>${hb(L[0])}${L.slice(1).map(hk).join("")}</div>`;
   }
-  h += `<p class="h-alt">Haberler Memur Bülteni tarafından resmî kaynaklara dayanarak hazırlanır.<br>İletişim: ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`;
+  h += `<p class="h-alt">Memur Bülteni resmî bir devlet kurumu değildir. Haberler resmî kaynaklara (Resmî Gazete, ilan.gov.tr, ÖSYM vb.) dayanarak hazırlanır. <button type="button" data-bilgi="hakkinda" style="border:0;background:none;padding:0;color:var(--navy2);font-weight:700;text-decoration:underline">Tüm kaynaklar</button><br>İletişim: ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`;
   box.innerHTML = h;
   const mn = $("#mn");
   if (mn) mn.addEventListener("scroll", () => { const i = Math.round(mn.scrollLeft / (mn.firstElementChild.offsetWidth + 10)); $$(".mn-nok i").forEach((x, j) => x.classList.toggle("on", j === i)); }, { passive: true });
@@ -802,14 +812,14 @@ function profilCiz(){
     <button type="button" data-kayitlar="ilan"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Kaydettiğim ilanlar<span class="say">${ki.length}</span>${ok}</button>
     ${GIZLI.size ? `<button type="button" data-gizli-ac="1"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Gizlediğim kullanıcılar<span class="say">${GIZLI.size}</span>${ok}</button>` : ""}</div>
     <div class="sb"><h2>Uygulama</h2></div><div class="ls">
-    <button type="button" data-bilgi="hakkinda"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>Memur Bülteni hakkında${ok}</button>
+    <button type="button" data-bilgi="hakkinda"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>Hakkında ve kaynaklar${ok}</button>
     <a href="gizlilik.html" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Gizlilik ve KVKK${ok}</a>
     <button type="button" data-bilgi="sartlar"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>Kullanım şartları${ok}</button>
     <a href="mailto:${esc(HBR.iletisim || "memurbultenisite@gmail.com")}"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Bize yaz / haber gönder${ok}</a>
     ${OT.user ? `<button type="button" data-cikis="1"><svg class="i" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>Çıkış yap${ok}</button>
     <button type="button" class="sil" data-hesap-sil="1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hesabımı ve mesajlarımı sil</button>` : ""}
     ${KH.size || KI.size || GIZLI.size ? `<button type="button" class="sil" data-hepsini-sil="1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Bu cihazdaki kayıtlarımı sil</button>` : ""}</div>
-    <p class="alt-not">Memur Bülteni resmî bir kurum uygulaması değildir. Ücretsizdir.</p>`;
+    <p class="alt-not">Memur Bülteni resmî bir devlet kurumu uygulaması değildir, hiçbir kamu kurumunu temsil etmez. Ücretsizdir.</p>`;
   $("#v-profil").innerHTML = h;
   if (!OT.hazir && oku("mb2-oturum", 0)) fbYukle().catch(() => {});
 }
@@ -888,7 +898,15 @@ async function yonetimAc(){
   } catch (e) { $("#altIc").innerHTML = '<div class="bos">Bildirimler yüklenemedi.</div>'; }
 }
 const BILGI = {
-  hakkinda: ["Memur Bülteni hakkında", `<p>Memur Bülteni; memur, kamu personeli ve KPSS gündemini resmî kaynaklara dayanarak haberleştirir. Uygulamada güncel kamu personel ilanlarını da ilan.gov.tr kaynaklı olarak bulabilirsin.</p><p>Resmî bir kurum uygulaması değildir. Başvurmadan önce her zaman resmî ilanı oku.</p><p><b>İletişim:</b> ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`],
+  hakkinda: ["Hakkında ve kaynaklar", `<p><b>Memur Bülteni resmî bir devlet kurumu uygulaması değildir ve hiçbir kamu kurumunu temsil etmez.</b></p><p>Memur, kamu personeli ve KPSS gündemini aşağıdaki resmî kaynaklara dayanarak haberleştirir.</p><p><b>Bilgi kaynaklarımız:</b></p><ul style="padding-left:18px;margin:6px 0 10px">
+<li>Kamu personel ilanları: <a href="https://www.ilan.gov.tr" target="_blank" rel="noopener">ilan.gov.tr</a> ve <a href="https://kariyerkapisi.cbiko.gov.tr" target="_blank" rel="noopener">kariyerkapisi.cbiko.gov.tr</a></li>
+<li>Mevzuat, yönetmelik ve atamalar: <a href="https://www.resmigazete.gov.tr" target="_blank" rel="noopener">resmigazete.gov.tr</a></li>
+<li>KPSS ve sınav duyuruları: <a href="https://www.osym.gov.tr" target="_blank" rel="noopener">osym.gov.tr</a></li>
+<li>İŞKUR ilanları: <a href="https://www.iskur.gov.tr" target="_blank" rel="noopener">iskur.gov.tr</a></li>
+<li>Öğretmen atama ve tayinleri: <a href="https://www.meb.gov.tr" target="_blank" rel="noopener">meb.gov.tr</a></li>
+<li>Emeklilik ve SGK: <a href="https://www.sgk.gov.tr" target="_blank" rel="noopener">sgk.gov.tr</a></li>
+<li>Maaş, zam ve toplu sözleşme: <a href="https://www.csgb.gov.tr" target="_blank" rel="noopener">csgb.gov.tr</a> ve <a href="https://www.hmb.gov.tr" target="_blank" rel="noopener">hmb.gov.tr</a></li>
+<li>İlanın sahibi kurumun kendi resmî internet sitesi</li></ul><p>Başvurmadan önce her zaman ilgili kurumun resmî ilanını oku.</p><p><b>İletişim:</b> ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`],
   gizlilik: ["Gizlilik ve KVKK", `<p><b>Hesap gerektirmeyen kullanım:</b> Haber okumak, ilanlara bakmak ve sohbeti okumak için hesap gerekmez. Kaydettiğin haberler ve ilanlar yalnızca bu cihazda saklanır.</p>
     <p><b>Sohbette yazmak için:</b> Google hesabınla giriş yaparsın. Bu durumda Google hesabının e-posta adresi ve kimlik numarası (Google'ın verdiği teknik kimlik) Firebase Authentication'da tutulur. E-posta adresin diğer kullanıcılara gösterilmez.</p>
     <p>Seçtiğin rumuz, isteğe bağlı unvan ve il bilgin ile yazdığın mesajlar Google Firebase sunucularında saklanır. Rumuzun, unvanın ve mesajların sohbeti açan herkes tarafından görülebilir.</p>
@@ -965,6 +983,19 @@ window.addEventListener("popstate", () => {
   if (o) { if (!ODA) odaAc(o[1], false); } else if (ODA) odaKapat();
 });
 document.addEventListener("keydown", e => { if (e.key !== "Escape") return; if (!$("#alt").hidden) altKapat(); else if (!$("#hd").hidden) $("#hdKapat").click(); else if (!$("#oda").hidden) $("#odaKapat").click(); else if (!$("#ara").hidden) araKapat(); });
+
+/* ---------- iPhone: ana ekrana ekle bandı ---------- */
+(function(){
+  const ua = navigator.userAgent, ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const kurulu = window.navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+  if (!ios || kurulu || oku("mb2-ios-kapat", 0) > Date.now()) return;
+  const safari = !/crios|fxios|edgios|opios|instagram|fban|fbav|twitter/i.test(ua);
+  const paylas = '<svg class="pi" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg>';
+  const d = document.createElement("div"); d.className = "ios"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "Uygulamayı yükle");
+  d.innerHTML = `<img src="icons/apple-touch-icon.png" alt=""><div style="flex:1;min-width:0"><b>Memur Bülteni'ni iPhone'una yükle</b><p>${safari ? `Alttaki ${paylas} <b style="display:inline;font-size:13.5px">Paylaş</b> simgesine dokun, ardından <b style="display:inline;font-size:13.5px">Ana Ekrana Ekle</b>'yi seç.` : `Bu sayfayı <b style="display:inline;font-size:13.5px">Safari</b>'de aç, sonra ${paylas} Paylaş → <b style="display:inline;font-size:13.5px">Ana Ekrana Ekle</b>'yi seç.`}</p></div><button type="button" aria-label="Kapat">✕</button>`;
+  d.querySelector("button").onclick = () => { d.remove(); yaz("mb2-ios-kapat", Date.now() + 14 * 864e5); };
+  setTimeout(() => document.body.appendChild(d), 2500);
+})();
 
 /* ---------- Başlangıç ---------- */
 sdCiz(); katCiz(); ilanFormKur();
