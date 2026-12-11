@@ -1,0 +1,13 @@
+{
+  "appId": "net.memurbulteni.app",
+  "appName": "Memur Bülteni",
+  "webDir": "www",
+  "server": {
+    "url": "https://app.memurbulteni.net",
+    "allowNavigation": ["app.memurbulteni.net", "*.memurbulteni.net"]
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0b2350"
+  }
+}
