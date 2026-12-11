@@ -240,6 +240,40 @@ main.wrap{padding:14px 14px 30px}
 .oda .og{flex:1;min-width:0}
 .oda .ok2{margin-left:auto;color:#9aa5ba}
 .oda-bas{flex:1;min-width:0;padding-left:4px}
+.oda-not{background:#fff6e5;border:1px solid #f2d9a6;color:#6b4a00;border-radius:12px;padding:10px 12px;font-size:13px}
+.yr{margin-top:26px;border-top:1px solid var(--line);padding-top:6px}
+.yr-yaz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px}
+.yr-yaz textarea{width:100%;min-height:70px;resize:vertical;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font-size:16px;background:var(--soft);font-family:inherit}
+.yr-yaz textarea:focus{outline:none;border-color:var(--navy2);background:#fff}
+.yr-yaz .ya{display:flex;align-items:center;gap:8px;margin-top:8px}
+.yr-yaz .ya small{flex:1;color:var(--muted);font-size:12px}
+.yr-yaz .ya .btn{width:auto;min-height:42px;padding:0 18px;font-size:15px}
+.yr-hedef{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--navy2);font-weight:700;margin-bottom:8px}
+.yr-hedef button{border:0;background:var(--soft);border-radius:999px;padding:2px 9px;font-size:13px;color:var(--muted)}
+.yr-l{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.yo{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid var(--soft)}
+.yo .av{width:34px;height:34px;font-size:14px;flex-shrink:0}
+.yo-b{flex:1;min-width:0}
+.yo-u{font-size:13px;font-weight:700;color:var(--navy2)}
+.yo-u span{color:var(--muted);font-weight:500}
+.yo-m{white-space:pre-wrap;overflow-wrap:anywhere;font-size:15px;margin-top:2px}
+.yo-a{display:flex;gap:14px;align-items:center;margin-top:4px;font-size:12px;color:var(--muted)}
+.yo-a button{border:0;background:none;padding:4px 0;font-size:13px;font-weight:700;color:var(--muted)}
+.yo-y{margin-left:44px;border-left:2px solid var(--soft);padding-left:10px}
+.yo-y .yo{padding:8px 0}
+.yo-y .av{width:28px;height:28px;font-size:12px}
+.mz-ust{background:#eef3fb;border:1px solid #d3def2;border-radius:14px;padding:12px 14px;font-size:13px;color:#33415e;margin-bottom:12px}
+.mz{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.mz summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;gap:12px;align-items:center}
+.mz summary::-webkit-details-marker{display:none}
+.mz .no{min-width:52px;height:40px;border-radius:10px;background:var(--navy);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center;padding:0 6px;flex-shrink:0}
+.mz .no.khk{background:#6a2fb4}
+.mz summary b{display:block;font-size:15px;line-height:1.3}
+.mz summary small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.mz-ic{padding:0 14px 14px;font-size:14px;color:#33415e}
+.mz-ic ul{margin:6px 0 10px;padding-left:18px}
+.mz-ic li{margin:3px 0}
+.mz-ic a{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--navy2);text-decoration:none;background:var(--soft);border-radius:10px;padding:8px 12px}
 .oda-bas b{display:block;font-size:16px}
 .oda-bas small{display:block;font-size:12px;color:var(--muted)}
 .msj-l{max-width:720px;margin:0 auto;padding:12px 12px 8px;display:flex;flex-direction:column;gap:10px}
@@ -319,6 +353,7 @@ main.wrap{padding:14px 14px 30px}
     </div>
     <div id="ilListe"></div>
   </section>
+  <section class="view" id="v-mevzuat" aria-label="Mevzuat" hidden></section>
   <section class="view" id="v-sohbet" aria-label="Sohbet" hidden></section>
   <section class="view" id="v-profil" aria-label="Profil" hidden></section>
 </main>
@@ -326,6 +361,7 @@ main.wrap{padding:14px 14px 30px}
 <nav class="bnav" aria-label="Ana menü"><div class="bnav-i">
   <button type="button" data-git="haber"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 01-2-2V5z"/><path d="M17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5M8 16h3"/></svg>Haberler</button>
   <button type="button" data-git="ilan"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2M4 12h16"/></svg>İlanlar</button>
+  <button type="button" data-git="mevzuat"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 006 0zM17 7l-3 7a3 3 0 006 0z"/></svg>Mevzuat</button>
   <button type="button" data-git="sohbet"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg>Sohbet</button>
   <button type="button" data-git="profil"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>Profil</button>
 </div></nav>
@@ -373,6 +409,7 @@ main.wrap{padding:14px 14px 30px}
 <script src="data/ilanlar.js"></script>
 <script src="data/haberler.js"></script>
 <script src="data/ig-ilanlar.js"></script>
+<script src="data/mevzuat.js"></script>
 <script>
 "use strict";
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -491,7 +528,7 @@ function haberCiz(){
     if (!L.length) h += '<div class="bos">Bu kategoride henüz haber yok.</div>';
     else h += `<div class="hl"${S.kat === "alim" ? ' style="margin-top:16px"' : ""}>${hb(L[0])}${L.slice(1).map(hk).join("")}</div>`;
   }
-  h += `<p class="h-alt">Memur Bülteni resmî bir devlet kurumu değildir. Haberler resmî kaynaklara (Resmî Gazete, ilan.gov.tr, ÖSYM vb.) dayanarak hazırlanır. <button type="button" data-bilgi="hakkinda" style="border:0;background:none;padding:0;color:var(--navy2);font-weight:700;text-decoration:underline">Tüm kaynaklar</button><br>İletişim: ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`;
+  h += `<p class="h-alt">Memur Bülteni resmî bir devlet kurumu değildir. Haberler resmî kaynaklara (Resmî Gazete, ilan.gov.tr vb.) dayanarak hazırlanır. <button type="button" data-bilgi="hakkinda" style="border:0;background:none;padding:0;color:var(--navy2);font-weight:700;text-decoration:underline">Tüm kaynaklar</button><br>İletişim: ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`;
   box.innerHTML = h;
   const mn = $("#mn");
   if (mn) mn.addEventListener("scroll", () => { const i = Math.round(mn.scrollLeft / (mn.firstElementChild.offsetWidth + 10)); $$(".mn-nok i").forEach((x, j) => x.classList.toggle("on", j === i)); }, { passive: true });
@@ -508,12 +545,14 @@ function haberAc(id, gecmis = true){
     <h1 id="hdBas">${esc(x.baslik)}</h1><div class="t">${trTarih(x.tarih)}${x.saat ? " " + esc(x.saat) : ""} · Memur Bülteni</div>
     ${x.ozet ? `<p class="o">${esc(x.ozet)}</p>` : ""}<div class="m">${esc(x.metin || "")}</div>
     ${x.kaynak ? `<div class="kay">Kaynak: ${x.kaynakUrl ? `<a href="${esc(x.kaynakUrl)}" target="_blank" rel="noopener">${esc(x.kaynak)} ↗</a>` : esc(x.kaynak)}</div>` : ""}
+    <div class="yr" id="yorumlar"></div>
     ${diger.length ? `<div class="sb"><h2>${ilgili.length ? "İlgili haberler" : "Diğer haberler"}</h2></div><div class="hl">${diger.map(hk).join("")}</div>` : ""}</article>`;
   $("#hdKaydet").setAttribute("aria-pressed", KH.has(x.id));
   $("#hd").hidden = false; document.body.style.overflow = "hidden"; $("#hdIc").scrollTop = 0;
   if (gecmis) history.pushState({ haber: id }, "", "#haber-" + id);
+  yorumBaslat(id);
 }
-function haberKapat(){ $("#hd").hidden = true; HACIK = null; if (!$("#ara").hidden) return; document.body.style.overflow = ""; }
+function haberKapat(){ yorumDurdur(); $("#hd").hidden = true; HACIK = null; if (!$("#ara").hidden) return; document.body.style.overflow = ""; }
 $("#hdKapat").addEventListener("click", () => { if (history.state && history.state.haber) history.back(); else { haberKapat(); history.replaceState(null, "", "#" + S.git); } });
 $("#hdKaydet").addEventListener("click", () => {
   if (!HACIK) return;
@@ -624,6 +663,7 @@ async function oturumDegisti(u){
   OT.hazir = true;
   if (S.git === "profil") profilCiz();
   if (S.git === "sohbet") sohbetCiz();
+  if (YOR_HABER) yorumCiz();
   if (ODA) yazCiz();
 }
 async function girisYap(){
@@ -643,40 +683,88 @@ async function cikisYap(){ const { auth, A } = await fbYukle(); await A.signOut(
 const rumuzAnahtar = r => lowerTr(r.normalize("NFC")).replace(/\s+/g, " ").trim();
 
 /* ---------- Sohbet odaları ---------- */
+const BINA = '<path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-6 10 6z"/>';
+const KALKAN = '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>';
+const DEGIS = '<path d="M7 7h12l-3-3M17 17H5l3 3"/>';
+/* [id, ad, açıklama, renk, ikon, grup, odaya girince gösterilen not] */
 const ODALAR = [
-  ["genel", "Genel Sohbet", "Her konuda memur sohbeti", "#1b3f86", IKON.sohbet],
-  ["maas", "Maaş & Zam", "Zam oranları, toplu sözleşme", "#0f7a45", IKON.maas],
-  ["atama", "Atama & Tayin", "Becayiş, tayin, norm kadro", "#0f2a5c", IKON.atama],
-  ["kpss", "KPSS & Sınavlar", "Hazırlık, tercih, sonuçlar", "#6a2fb4", IKON.kpss],
-  ["ogretmen", "Öğretmenler", "MEB gündemi", "#0b7c8a", IKON.ogretmen],
-  ["emeklilik", "Emeklilik", "Emeklilik hesapları, haklar", "#8a5a12", IKON.emeklilik]
+  ["genel", "Genel Sohbet", "Her konuda memur sohbeti", "#1b3f86", IKON.sohbet, "konu"],
+  ["maas", "Maaş & Zam", "Zam oranları, toplu sözleşme", "#0f7a45", IKON.maas, "konu"],
+  ["atama", "Atama & Tayin", "Tayin, norm kadro, görevde yükselme", "#0f2a5c", IKON.atama, "konu"],
+  ["kpss", "KPSS & Sınavlar", "Hazırlık, tercih, sonuçlar", "#6a2fb4", IKON.kpss, "konu"],
+  ["ogretmen", "Öğretmenler", "MEB gündemi", "#0b7c8a", IKON.ogretmen, "konu"],
+  ["emeklilik", "Emeklilik", "Emeklilik hesapları, haklar", "#8a5a12", IKON.emeklilik, "konu"],
+  ["becayis-memur", "Memur Becayiş", "Karşılıklı yer değiştirme arayan memurlar", "#c8102e", DEGIS, "becayis", "Becayiş ilanında kurumunu, unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
+  ["becayis-isci", "Kamu İşçileri Becayiş", "Yer değiştirme arayan kamu işçileri", "#d0541b", DEGIS, "becayis", "Becayiş ilanında kurumunu, kadro unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
+  ["b-adalet", "Adalet Bakanlığı", "Adliye, ceza infaz kurumu personeli", "#3a3f8f", BINA, "bakanlik"],
+  ["b-aile", "Aile ve Sosyal Hizmetler Bakanlığı", "Sosyal hizmet personeli", "#a1306b", BINA, "bakanlik"],
+  ["b-calisma", "Çalışma ve Sosyal Güvenlik Bakanlığı", "Bakanlık ve bağlı kuruluş personeli", "#0f7a45", BINA, "bakanlik"],
+  ["b-cevre", "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", "Bakanlık ve il müdürlükleri", "#2e7d32", BINA, "bakanlik"],
+  ["b-disisleri", "Dışişleri Bakanlığı", "Merkez ve dış temsilcilik personeli", "#1b3f86", BINA, "bakanlik"],
+  ["b-enerji", "Enerji ve Tabii Kaynaklar Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#b26a00", BINA, "bakanlik"],
+  ["b-genclik", "Gençlik ve Spor Bakanlığı", "GSB personeli, yurtlar", "#c8102e", BINA, "bakanlik"],
+  ["b-hazine", "Hazine ve Maliye Bakanlığı", "Defterdarlık, vergi dairesi personeli", "#0f2a5c", BINA, "bakanlik"],
+  ["b-icisleri", "İçişleri Bakanlığı", "Valilik, kaymakamlık, nüfus personeli", "#4a2c8a", BINA, "bakanlik"],
+  ["b-kultur", "Kültür ve Turizm Bakanlığı", "Müze, kütüphane, il müdürlükleri", "#8a5a12", BINA, "bakanlik"],
+  ["b-meb", "Millî Eğitim Bakanlığı", "Öğretmenler ve MEB personeli", "#0b7c8a", BINA, "bakanlik"],
+  ["b-msb", "Millî Savunma Bakanlığı", "MSB sivil memur ve işçileri", "#3d4b2a", BINA, "bakanlik"],
+  ["b-saglik", "Sağlık Bakanlığı", "Hastane ve sağlık personeli", "#d32f2f", BINA, "bakanlik"],
+  ["b-sanayi", "Sanayi ve Teknoloji Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#455a64", BINA, "bakanlik"],
+  ["b-tarim", "Tarım ve Orman Bakanlığı", "Tarım, orman, DSİ personeli", "#558b2f", BINA, "bakanlik"],
+  ["b-ticaret", "Ticaret Bakanlığı", "Gümrük ve ticaret personeli", "#6d4c41", BINA, "bakanlik"],
+  ["b-ulastirma", "Ulaştırma ve Altyapı Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#1565c0", BINA, "bakanlik"],
+  ["k-emniyet", "Emniyet Genel Müdürlüğü", "Polis ve emniyet personeli", "#1a237e", KALKAN, "kurum"],
+  ["k-jandarma", "Jandarma Genel Komutanlığı", "Jandarma personeli", "#2e5d32", KALKAN, "kurum"],
+  ["k-diyanet", "Diyanet İşleri Başkanlığı", "İmam, müezzin, Kur'an kursu öğreticileri", "#00695c", BINA, "kurum"],
+  ["k-sgk", "Sosyal Güvenlik Kurumu (SGK)", "SGK personeli", "#0f7a45", BINA, "kurum"],
+  ["k-iskur", "İŞKUR", "İş ve meslek danışmanları, personel", "#1b5fc1", BINA, "kurum"],
+  ["k-universite", "Üniversiteler", "Akademik ve idari personel", "#6a2fb4", IKON.ogretmen, "kurum"],
+  ["k-belediye", "Belediyeler", "Belediye memur ve işçileri", "#c8102e", BINA, "kurum"],
+  ["k-ptt", "PTT", "PTT personeli", "#f9a825", BINA, "kurum"],
+  ["k-tcdd", "TCDD", "Demiryolu personeli", "#b71c1c", BINA, "kurum"],
+  ["k-kgm", "Karayolları Genel Müdürlüğü", "KGM memur ve işçileri", "#ef6c00", BINA, "kurum"],
+  ["k-dsi", "Devlet Su İşleri (DSİ)", "DSİ memur ve işçileri", "#0277bd", BINA, "kurum"],
+  ["k-tapu", "Tapu ve Kadastro", "Tapu ve kadastro personeli", "#5d4037", BINA, "kurum"]
 ];
-const SON_MSJ = {}; let SON_MSJ_Z = 0;
+const OGRUP = [["konu", "Konular"], ["bakanlik", "Bakanlıklar"], ["kurum", "Kurumlar"]];
+const SON_MSJ = {}; const SON_MSJ_Z = {};
 const GIZLI = new Set(oku("mb2-gizli", []));
 const ok = '<svg class="i ok" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M9 6l6 6-6 6"/></svg>';
 function saatYaz(ms){ const d = new Date(ms); return String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
 function gunYaz(ms){ const d = new Date(ms), iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); const g = gunFark(iso); return g === 0 ? "Bugün" : g === -1 ? "Dün" : trTarih(iso); }
+const odaGrupla = g => g === "konu" ? ODALAR.filter(o => o[5] === "konu" || o[5] === "becayis") : ODALAR.filter(o => o[5] === g);
+function odaSatir(o){ const s = SON_MSJ[o[0]]; return `<button type="button" class="oda tik" data-oda="${o[0]}"><span class="th" style="--kc:${o[3]}"><svg viewBox="0 0 24 24">${o[4]}</svg></span><span class="og"><b>${esc(o[1])}</b><span class="son">${s ? esc(s.rumuz) + ": " + esc(s.metin) : esc(o[2])}</span></span>${ok.replace('class="i ok"', 'class="i ok2"')}</button>`; }
 function sohbetCiz(){
+  const g = S.sGrup || "konu", q = lowerTr((S.sAra || "").trim());
   const kim = !OT.hazir ? "" : !OT.user ? `<button type="button" class="btn" data-giris="1" style="margin-top:14px">Yazmak için Google ile giriş yap</button>`
     : !OT.profil ? `<button type="button" class="btn" data-profil-form="1" style="margin-top:14px">Rumuzunu seç ve yazmaya başla</button>`
     : `<p style="margin:12px 0 0;font-size:14px;opacity:.9;position:relative;z-index:1">Sohbette <b>${esc(OT.profil.rumuz)}</b> olarak görünüyorsun.</p>`;
-  $("#v-sohbet").innerHTML = `<div class="sh"><h2>Memurlar burada konuşuyor</h2><p>Maaş, atama, tayin ve sınav gündemini meslektaşlarınla konuş. Okumak için giriş gerekmez.</p>${kim}</div>
-    <div class="sb"><h2>Sohbet odaları</h2></div>
-    ${ODALAR.map(o => { const s = SON_MSJ[o[0]]; return `<button type="button" class="oda tik" data-oda="${o[0]}"><span class="th" style="--kc:${o[3]}"><svg viewBox="0 0 24 24">${o[4]}</svg></span><span class="og"><b>${esc(o[1])}</b><span class="son">${s ? esc(s.rumuz) + ": " + esc(s.metin) : esc(o[2])}</span></span>${ok.replace('class="i ok"', 'class="i ok2"')}</button>`; }).join("")}
+  let liste;
+  if (g === "konu") {
+    const L = odaGrupla("konu");
+    liste = `<div class="sb"><h2>Becayiş</h2></div>${L.filter(o => o[5] === "becayis").map(odaSatir).join("")}<div class="sb"><h2>Konu odaları</h2></div>${L.filter(o => o[5] === "konu").map(odaSatir).join("")}`;
+  } else {
+    const L = odaGrupla(g).filter(o => !q || lowerTr(o[1] + " " + o[2]).includes(q));
+    liste = `<input class="in ara" id="odaAra" type="search" placeholder="${g === "bakanlik" ? "Bakanlık ara" : "Kurum ara"}" aria-label="Oda ara" value="${esc(S.sAra || "")}" style="margin-bottom:10px">${L.length ? L.map(odaSatir).join("") : '<div class="bos">Sonuç yok.</div>'}`;
+  }
+  $("#v-sohbet").innerHTML = `<div class="sh"><h2>Memurlar ve kamu işçileri burada konuşuyor</h2><p>Bakanlığının, kurumunun odasına gir; becayiş ara, gündemi konuş. Okumak için giriş gerekmez.</p>${kim}</div>
+    <div class="seg" role="group" aria-label="Oda grupları" style="margin-top:14px">${OGRUP.map(x => `<button type="button" data-sgrup="${x[0]}" aria-pressed="${x[0] === g}">${x[1]}</button>`).join("")}</div>
+    ${liste}
     <div class="sb"><h2>Sohbet kuralları</h2></div>
     <div class="card"><ul class="kural"><li>Saygılı ol; hakaret, küfür ve nefret söylemi silinir.</li><li>Kişisel bilgi (T.C. no, telefon, adres) paylaşma.</li><li>Siyasi propaganda, reklam ve bağlantı paylaşımı yapılmaz.</li><li>Uygunsuz mesajları ⋯ menüsünden “Bildir” ile yönetime iletebilirsin.</li></ul></div>`;
-  if (Date.now() - SON_MSJ_Z > 60000) sonMesajlariGetir();
+  const a = $("#odaAra"); if (a) { a.addEventListener("input", () => { S.sAra = a.value; const p = a.selectionStart; sohbetCiz(); const b = $("#odaAra"); b.focus(); try { b.setSelectionRange(p, p); } catch (e) {} }); }
+  if (Date.now() - (SON_MSJ_Z[g] || 0) > 60000) sonMesajlariGetir(g);
 }
-async function sonMesajlariGetir(){
-  SON_MSJ_Z = Date.now();
+async function sonMesajlariGetir(g){
+  SON_MSJ_Z[g] = Date.now();
   try {
     const { db, F } = await fbYukle();
-    await Promise.all(ODALAR.map(async o => {
+    await Promise.all(odaGrupla(g).map(async o => {
       const s = await F.getDocs(F.query(F.collection(db, "odalar", o[0], "mesajlar"), F.orderBy("zaman", "desc"), F.limit(1)));
       if (!s.empty) SON_MSJ[o[0]] = s.docs[0].data();
     }));
-    if (S.git === "sohbet" && $("#oda").hidden) sohbetCiz();
-  } catch (e) { SON_MSJ_Z = 0; }
+    if (S.git === "sohbet" && $("#oda").hidden && (S.sGrup || "konu") === g && !(document.activeElement && document.activeElement.id === "odaAra")) sohbetCiz();
+  } catch (e) { SON_MSJ_Z[g] = 0; }
 }
 
 /* Oda ekranı */
@@ -685,7 +773,7 @@ async function odaAc(id, gecmis = true){
   const o = ODALAR.find(x => x[0] === id); if (!o) return;
   ODA = o; MSJ = [];
   $("#odaBas").textContent = o[1]; $("#odaAlt").textContent = o[2];
-  $("#msjL").innerHTML = '<div class="bos">Mesajlar yükleniyor…</div>';
+  $("#msjL").innerHTML = (o[6] ? `<div class="oda-not">${esc(o[6])}</div>` : "") + '<div class="bos">Mesajlar yükleniyor…</div>';
   $("#oda").hidden = false; document.body.style.overflow = "hidden";
   if (gecmis) history.pushState({ oda: id }, "", "#oda-" + id);
   yazCiz();
@@ -696,8 +784,8 @@ async function odaAc(id, gecmis = true){
     ODA_DIN = F.onSnapshot(F.query(F.collection(db, "odalar", id, "mesajlar"), F.orderBy("zaman", "desc"), F.limit(80)), s => {
       MSJ = s.docs.map(d => { const x = d.data({ serverTimestamps: "estimate" }); return { id: d.id, ...x, ms: x.zaman ? x.zaman.toMillis() : Date.now(), bekliyor: d.metadata.hasPendingWrites }; }).reverse();
       msjCiz();
-    }, () => { $("#msjL").innerHTML = '<div class="bos">Mesajlar yüklenemedi. Biraz sonra tekrar dene.</div>'; });
-  } catch (e) { $("#msjL").innerHTML = '<div class="bos">Sohbete bağlanılamadı. İnternetini kontrol et.</div>'; }
+    }, () => { $("#msjL").innerHTML = (o[6] ? `<div class="oda-not">${esc(o[6])}</div>` : "") + '<div class="bos">Mesajlar yüklenemedi. Biraz sonra tekrar dene.</div>'; });
+  } catch (e) { $("#msjL").innerHTML = (o[6] ? `<div class="oda-not">${esc(o[6])}</div>` : "") + '<div class="bos">Sohbete bağlanılamadı. İnternetini kontrol et.</div>'; }
 }
 function odaKapat(){ if (ODA_DIN) { ODA_DIN(); ODA_DIN = null; } ODA = null; $("#oda").hidden = true; if ($("#hd").hidden && $("#ara").hidden) document.body.style.overflow = ""; if (S.git === "sohbet") sohbetCiz(); }
 $("#odaKapat").addEventListener("click", () => { if (history.state && history.state.oda) history.back(); else { odaKapat(); history.replaceState(null, "", "#sohbet"); } });
@@ -706,7 +794,8 @@ function msjCiz(){
   const ben = OT.user && OT.user.uid;
   const L = MSJ.filter(m => !GIZLI.has(m.uid));
   let h = "", sonGun = "";
-  if (!L.length) h = '<div class="bos">Bu odada henüz mesaj yok. İlk mesajı sen yaz!</div>';
+  if (ODA && ODA[6]) h += `<div class="oda-not">${esc(ODA[6])}</div>`;
+  if (!L.length) h += '<div class="bos">Bu odada henüz mesaj yok. İlk mesajı sen yaz!</div>';
   L.forEach(m => {
     const g = gunYaz(m.ms); if (g !== sonGun) { h += `<div class="msj-gun">${g}</div>`; sonGun = g; }
     const b = m.uid === ben;
@@ -757,37 +846,113 @@ async function msjGonder(){
     toast(e.code === "permission-denied" ? "Çok hızlı yazıyorsun, birkaç saniye bekle." : "Mesaj gönderilemedi.");
   } finally { GON = false; const g = $("#yazGon"); if (g) g.disabled = !($("#yazIn") || {}).value; }
 }
-function msjMenu(id){
-  const m = MSJ.find(x => x.id === id); if (!m) return;
+function msjMenu(id, yorum){
+  const m = (yorum ? YOR : MSJ).find(x => x.id === id); if (!m) return;
+  const yer = yorum ? { kod: "haber:" + m.haber, yol: ["yorumlar", m.id], ciz: yorumCiz } : { kod: ODA[0], yol: ["odalar", ODA[0], "mesajlar", m.id], ciz: msjCiz };
   const ben = OT.user && m.uid === OT.user.uid;
   const s = [];
   if (!ben) s.push(`<button type="button" data-mi="bildir">⚑ Mesajı bildir</button>`, `<button type="button" data-mi="gizle">⊘ Bu kişinin mesajlarını gizle</button>`);
   if (ben || OT.yonetici) s.push(`<button type="button" class="kirmizi" data-mi="sil">🗑 Mesajı sil</button>`);
   if (OT.yonetici && !ben) s.push(`<button type="button" class="kirmizi" data-mi="yasakla">⛔ Kullanıcının yazmasını kapat</button>`);
   s.push(`<button type="button" data-mi="kopyala">⧉ Metni kopyala</button>`);
-  altAc("Mesaj", `<div class="yk"><b>${esc(m.rumuz)}</b><div class="m">${esc(m.metin)}</div></div><div class="secim">${s.join("")}</div>`);
+  altAc(yorum ? "Yorum" : "Mesaj", `<div class="yk"><b>${esc(m.rumuz)}</b><div class="m">${esc(m.metin)}</div></div><div class="secim">${s.join("")}</div>`);
   $("#altIc").onclick = async e => {
     const b = e.target.closest("[data-mi]"); if (!b) return;
     const a = b.dataset.mi;
     if (a === "kopyala") { try { await navigator.clipboard.writeText(m.metin); toast("Kopyalandı"); } catch (x) {} altKapat(); }
-    else if (a === "gizle") { GIZLI.add(m.uid); yaz("mb2-gizli", [...GIZLI]); altKapat(); msjCiz(); toast(m.rumuz + " gizlendi. Profil'den geri açabilirsin."); }
-    else if (a === "bildir") bildirForm(m);
-    else if (a === "sil") { try { await FB.F.deleteDoc(FB.F.doc(FB.db, "odalar", ODA[0], "mesajlar", m.id)); toast("Mesaj silindi"); } catch (x) { toast("Silinemedi"); } altKapat(); }
+    else if (a === "gizle") { GIZLI.add(m.uid); yaz("mb2-gizli", [...GIZLI]); altKapat(); yer.ciz(); toast(m.rumuz + " gizlendi. Profil'den geri açabilirsin."); }
+    else if (a === "bildir") bildirForm(m, yer.kod);
+    else if (a === "sil") { try { await FB.F.deleteDoc(FB.F.doc(FB.db, ...yer.yol)); toast(yorum ? "Yorum silindi" : "Mesaj silindi"); } catch (x) { toast("Silinemedi"); } altKapat(); }
     else if (a === "yasakla") { try { await FB.F.setDoc(FB.F.doc(FB.db, "engelliler", m.uid), { rumuz: m.rumuz || "", zaman: FB.F.serverTimestamp() }); toast(m.rumuz + " artık yazamaz"); } catch (x) { toast("İşlem yapılamadı"); } altKapat(); }
   };
 }
-function bildirForm(m){
+function bildirForm(m, kod){
   if (!OT.user) { altKapat(); toast("Bildirmek için giriş yapmalısın"); return; }
   const N = ["Hakaret veya küfür", "Nefret söylemi", "Spam veya reklam", "Kişisel bilgi paylaşımı", "Siyasi propaganda", "Diğer"];
   altAc("Neden bildiriyorsun?", `<div class="secim">${N.map(n => `<button type="button" data-neden="${esc(n)}">${esc(n)}</button>`).join("")}</div>`);
   $("#altIc").onclick = async e => {
     const b = e.target.closest("[data-neden]"); if (!b) return;
     try {
-      await FB.F.setDoc(FB.F.doc(FB.db, "bildirimler", ODA[0] + "_" + m.id + "_" + OT.user.uid), { oda: ODA[0], mesajId: m.id, mesajUid: m.uid, metin: m.metin, rumuz: m.rumuz || "", neden: b.dataset.neden, bildiren: OT.user.uid, zaman: FB.F.serverTimestamp() });
-      toast("Teşekkürler, mesaj yönetime iletildi");
-    } catch (x) { toast(x.code === "permission-denied" ? "Bu mesajı zaten bildirdin" : "Bildirilemedi"); }
+      await FB.F.setDoc(FB.F.doc(FB.db, "bildirimler", kod + "_" + m.id + "_" + OT.user.uid), { oda: kod, mesajId: m.id, mesajUid: m.uid, metin: m.metin, rumuz: m.rumuz || "", neden: b.dataset.neden, bildiren: OT.user.uid, zaman: FB.F.serverTimestamp() });
+      toast("Teşekkürler, yönetime iletildi");
+    } catch (x) { toast(x.code === "permission-denied" ? "Bunu zaten bildirdin" : "Bildirilemedi"); }
     altKapat();
   };
+}
+
+/* ---------- Haber yorumları ---------- */
+let YOR = [], YOR_DIN = null, YOR_HABER = null, YANIT = null, YGON = false;
+function yorumBaslat(id){
+  yorumDurdur(); YOR = []; YOR_HABER = id; YANIT = null;
+  yorumCiz();
+  fbYukle().then(({ db, F }) => {
+    if (YOR_HABER !== id) return;
+    YOR_DIN = F.onSnapshot(F.query(F.collection(db, "yorumlar"), F.where("haber", "==", id), F.limit(300)), s => {
+      YOR = s.docs.map(d => { const x = d.data({ serverTimestamps: "estimate" }); return { id: d.id, ...x, ms: x.zaman ? x.zaman.toMillis() : Date.now(), bekliyor: d.metadata.hasPendingWrites }; });
+      YOR.yuklendi = true; yorumCiz();
+    }, () => { YOR.hata = true; yorumCiz(); });
+  }).catch(() => { YOR.hata = true; yorumCiz(); });
+}
+function yorumDurdur(){ if (YOR_DIN) { YOR_DIN(); YOR_DIN = null; } YOR_HABER = null; }
+function yorumTek(m){
+  return `<div class="yo">${avatar(m.rumuz || "?")}<div class="yo-b"><div class="yo-u">${esc(m.rumuz)}${m.unvan ? ` <span>· ${esc(m.unvan)}</span>` : ""}</div><div class="yo-m">${esc(m.metin)}</div>
+    <div class="yo-a"><span>${m.bekliyor ? "gönderiliyor…" : gunYaz(m.ms) + " " + saatYaz(m.ms)}</span><button type="button" data-yanit="${esc(m.ust || m.id)}" data-yrumuz="${esc(m.rumuz)}">Yanıtla</button><button type="button" data-yorum-menu="${esc(m.id)}" aria-label="Yorum seçenekleri">⋯</button></div></div></div>`;
+}
+function yorumCiz(){
+  const kutu = $("#yorumlar"); if (!kutu) return;
+  const L = YOR.filter(m => !GIZLI.has(m.uid));
+  const ust = L.filter(m => !m.ust).sort((a, b) => b.ms - a.ms);
+  const yan = {}; L.filter(m => m.ust).sort((a, b) => a.ms - b.ms).forEach(m => (yan[m.ust] = yan[m.ust] || []).push(m));
+  let yazK;
+  if (!OT.hazir) yazK = `<div class="yr-yaz"><div class="bos" style="padding:6px">Bağlanıyor…</div></div>`;
+  else if (!OT.user) yazK = `<div class="yr-yaz"><button type="button" class="btn" data-giris="1">Yorum yazmak için Google ile giriş yap</button></div>`;
+  else if (!OT.profil) yazK = `<div class="yr-yaz"><button type="button" class="btn" data-profil-form="1">Yorum yazmak için rumuzunu seç</button></div>`;
+  else if (OT.engelli) yazK = `<div class="yr-yaz"><div class="bos" style="padding:6px">Kurallara uyulmadığı için hesabının yazması kapatıldı.</div></div>`;
+  else yazK = `<div class="yr-yaz">${YANIT ? `<div class="yr-hedef">↳ ${esc(YANIT.rumuz)} adlı kişiye yanıt veriyorsun <button type="button" data-yanit-iptal="1">Vazgeç</button></div>` : ""}<textarea id="yrIn" maxlength="500" placeholder="${esc(OT.profil.rumuz)} olarak yorum yaz…" aria-label="Yorum"></textarea><div class="ya"><small>Saygılı ol; küfür, kişisel bilgi ve bağlantı paylaşılamaz.</small><button type="button" class="btn" id="yrGon">Gönder</button></div></div>`;
+  const eski = $("#yrIn") ? $("#yrIn").value : "";
+  const liste = YOR.hata ? '<div class="bos">Yorumlar yüklenemedi.</div>' : !YOR.yuklendi ? '<div class="bos">Yorumlar yükleniyor…</div>' : !ust.length ? '<div class="bos">Henüz yorum yok. İlk yorumu sen yaz!</div>'
+    : ust.map(m => yorumTek(m) + (yan[m.id] ? `<div class="yo-y">${yan[m.id].map(yorumTek).join("")}</div>` : "")).join("");
+  kutu.innerHTML = `<div class="sb"><h2>Yorumlar${L.length ? ` <span style="color:var(--muted);font-size:15px">(${L.length})</span>` : ""}</h2></div>${yazK}<div class="yr-l">${liste}</div>`;
+  const t = $("#yrIn"); if (t) { t.value = eski; $("#yrGon").addEventListener("click", yorumGonder); }
+}
+async function yorumGonder(){
+  const t = $("#yrIn"); if (!t || YGON || !YOR_HABER) return;
+  const m = t.value.trim().replace(/\n{3,}/g, "\n\n"); if (!m) { toast("Önce yorumunu yaz"); return; }
+  const h = suzgec(m); if (h) { toast(h); return; }
+  YGON = true; $("#yrGon").disabled = true;
+  const hedef = YANIT;
+  try {
+    const { db, F } = FB, uid = OT.user.uid;
+    const b = F.writeBatch(db);
+    b.set(F.doc(F.collection(db, "yorumlar")), { uid, rumuz: OT.profil.rumuz, unvan: OT.profil.unvan || "", haber: YOR_HABER, ust: hedef ? hedef.id : "", metin: m, zaman: F.serverTimestamp() });
+    b.update(F.doc(db, "kullanicilar", uid), { sonMesaj: F.serverTimestamp() });
+    t.value = ""; YANIT = null;
+    await b.commit();
+    toast(hedef ? "Yanıtın yayınlandı" : "Yorumun yayınlandı");
+  } catch (e) {
+    YANIT = hedef;
+    YGON = false; yorumCiz();
+    const t2 = $("#yrIn"); if (t2 && !t2.value) t2.value = m;
+    toast(e.code === "permission-denied" ? "Çok hızlı yazıyorsun, birkaç saniye bekle." : "Yorum gönderilemedi.");
+    return;
+  }
+  YGON = false; yorumCiz();
+}
+
+/* ---------- Mevzuat ---------- */
+const MZ = window.MB_MEVZUAT || { gruplar: [] };
+function mevzuatCiz(){
+  const G = MZ.gruplar.find(x => x.id === S.mGrup) || MZ.gruplar[0] || { liste: [] }, q = lowerTr((S.mAra || "").trim());
+  const kaynak = q ? MZ.gruplar.flatMap(x => x.liste).filter((m, i, a) => a.findIndex(y => y.url === m.url) === i) : G.liste;
+  const L = kaynak.filter(m => !q || lowerTr([m.no, m.ad, m.ozet, ...(m.konular || [])].join(" ")).includes(q));
+  $("#v-mevzuat").innerHTML = `<div class="mz-ust"><b>Bilgilendirme:</b> Özetler Memur Bülteni tarafından bilgilendirme amacıyla hazırlanmıştır, hukuki görüş değildir. Kanunların güncel ve resmî metni T.C. Cumhurbaşkanlığı Mevzuat Bilgi Sistemi'ndedir (mevzuat.gov.tr).</div>
+    <input class="in ara" id="mzAra" type="search" placeholder="Kanun adı, numarası veya konu ara (ör. izin, kıdem)" aria-label="Mevzuatta ara" value="${esc(S.mAra || "")}" style="margin-bottom:10px">
+    ${q ? "" : `<div class="seg" role="group" aria-label="Mevzuat grupları">${MZ.gruplar.map(x => `<button type="button" data-mgrup="${x.id}" aria-pressed="${x.id === G.id}">${esc(x.ad)}</button>`).join("")}</div>`}
+    ${L.length ? L.map(m => `<details class="mz"><summary><span class="no${m.tur === "KHK" ? " khk" : ""}">${esc(m.no)}</span><span><b>${esc(m.ad)}</b><small>${m.tur === "KHK" ? "Kanun Hükmünde Kararname" : "Kanun"}</small></span></summary>
+      <div class="mz-ic"><p style="margin:0 0 6px">${esc(m.ozet)}</p>${m.konular && m.konular.length ? `<b style="font-size:13px">Neleri düzenler?</b><ul>${m.konular.map(k => `<li>${esc(k)}</li>`).join("")}</ul>` : ""}
+      <a href="${esc(m.url)}" target="_blank" rel="noopener">Resmî metni aç (mevzuat.gov.tr) ↗</a></div></details>`).join("") : '<div class="bos">Aradığın mevzuat bulunamadı.</div>'}
+    <p class="alt-not">Eklenmesini istediğin bir mevzuat varsa bize yaz: ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`;
+  const a = $("#mzAra"); a.addEventListener("input", () => { S.mAra = a.value; const p = a.selectionStart; mevzuatCiz(); const b = $("#mzAra"); b.focus(); try { b.setSelectionRange(p, p); } catch (e) {} });
 }
 
 /* ---------- Profil ---------- */
@@ -806,7 +971,7 @@ function profilCiz(){
   else if (OT.user) h = `<div class="card"><b>Rumuzunu seç</b><p style="margin:4px 0 12px;color:var(--muted);font-size:14px">Giriş yaptın. Sohbette görünecek rumuzunu seçmen yeterli.</p><button type="button" class="btn" data-profil-form="1">Rumuz seç</button></div>`;
   else h = `<div class="card"><div class="pk"><span class="av" style="background:#c7cfdd"><svg class="i" viewBox="0 0 24 24" style="stroke:#fff;width:30px;height:30px"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span><div><b>Profil oluştur</b><small>Zorunlu değil. Sadece Sohbet'te yazmak için gerekir.</small></div></div>
       <button type="button" class="g-btn" style="margin-top:14px" data-giris="1">${G_LOGO}Google ile giriş yap</button></div>`;
-  if (OT.yonetici) h += `<div class="sb"><h2>Yönetim</h2></div><div class="ls"><button type="button" data-yonetim="1"><svg class="i" viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>Bildirilen mesajlar${ok}</button></div>`;
+  if (OT.yonetici) h += `<div class="sb"><h2>Yönetim</h2></div><div class="ls"><button type="button" data-yonetim="1"><svg class="i" viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>Bildirilen mesaj ve yorumlar${ok}</button></div>`;
   h += `<div class="sb"><h2>Kaydettiklerim</h2></div><div class="ls">
     <button type="button" data-kayitlar="haber"><svg class="i" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Kaydettiğim haberler<span class="say">${kh.length}</span>${ok}</button>
     <button type="button" data-kayitlar="ilan"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Kaydettiğim ilanlar<span class="say">${ki.length}</span>${ok}</button>
@@ -817,7 +982,7 @@ function profilCiz(){
     <button type="button" data-bilgi="sartlar"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>Kullanım şartları${ok}</button>
     <a href="mailto:${esc(HBR.iletisim || "memurbultenisite@gmail.com")}"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Bize yaz / haber gönder${ok}</a>
     ${OT.user ? `<button type="button" data-cikis="1"><svg class="i" viewBox="0 0 24 24"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg>Çıkış yap${ok}</button>
-    <button type="button" class="sil" data-hesap-sil="1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hesabımı ve mesajlarımı sil</button>` : ""}
+    <button type="button" class="sil" data-hesap-sil="1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Hesabımı, mesajlarımı ve yorumlarımı sil</button>` : ""}
     ${KH.size || KI.size || GIZLI.size ? `<button type="button" class="sil" data-hepsini-sil="1"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Bu cihazdaki kayıtlarımı sil</button>` : ""}</div>
     <p class="alt-not">Memur Bülteni resmî bir devlet kurumu uygulaması değildir, hiçbir kamu kurumunu temsil etmez. Ücretsizdir.</p>`;
   $("#v-profil").innerHTML = h;
@@ -861,7 +1026,7 @@ async function profilForm(){
   };
 }
 async function hesapSil(){
-  altAc("Hesabımı sil", `<p>Profilin, rumuzun ve sohbete yazdığın <b>tüm mesajlar</b> kalıcı olarak silinecek. Google hesabın bundan etkilenmez.</p><p>Bu işlem geri alınamaz.</p>`, `<button type="button" class="btn" id="hsOnay" style="background:var(--bad)">Evet, hesabımı sil</button>`);
+  altAc("Hesabımı sil", `<p>Profilin, rumuzun, sohbete yazdığın <b>tüm mesajlar</b> ve haberlere yaptığın <b>tüm yorumlar</b> kalıcı olarak silinecek. Google hesabın bundan etkilenmez.</p><p>Bu işlem geri alınamaz.</p>`, `<button type="button" class="btn" id="hsOnay" style="background:var(--bad)">Evet, hesabımı sil</button>`);
   $("#hsOnay").onclick = async () => {
     const btn = $("#hsOnay"); btn.disabled = true; btn.textContent = "Siliniyor…";
     try {
@@ -870,27 +1035,29 @@ async function hesapSil(){
         const s = await F.getDocs(F.query(F.collection(db, "odalar", o[0], "mesajlar"), F.where("uid", "==", uid)));
         for (const d of s.docs) await F.deleteDoc(d.ref);
       }
+      const ys = await F.getDocs(F.query(F.collection(db, "yorumlar"), F.where("uid", "==", uid)));
+      for (const d of ys.docs) await F.deleteDoc(d.ref);
       if (OT.profil && OT.profil.rumuzAnahtar) await F.deleteDoc(F.doc(db, "rumuzlar", OT.profil.rumuzAnahtar)).catch(() => {});
       await F.deleteDoc(F.doc(db, "kullanicilar", uid)).catch(() => {});
       try { await A.deleteUser(auth.currentUser); }
       catch (x) { if (x.code === "auth/requires-recent-login") { await A.reauthenticateWithPopup(auth.currentUser, new A.GoogleAuthProvider()); await A.deleteUser(auth.currentUser); } else throw x; }
-      altKapat(); toast("Hesabın ve mesajların silindi");
+      altKapat(); toast("Hesabın, mesajların ve yorumların silindi");
     } catch (x) { btn.disabled = false; btn.textContent = "Tekrar dene"; toast("Silme tamamlanamadı. Tekrar dene ya da bize yaz."); }
   };
 }
 async function yonetimAc(){
-  altAc("Bildirilen mesajlar", '<div class="bos">Yükleniyor…</div>');
+  altAc("Bildirilen mesaj ve yorumlar", '<div class="bos">Yükleniyor…</div>');
   try {
     const { db, F } = FB;
     const s = await F.getDocs(F.query(F.collection(db, "bildirimler"), F.orderBy("zaman", "desc"), F.limit(50)));
     const L = s.docs.map(d => ({ id: d.id, ...d.data() }));
-    $("#altIc").innerHTML = L.length ? L.map(b => `<div class="yk" data-bid="${esc(b.id)}"><small style="color:var(--muted)">${esc((ODALAR.find(o => o[0] === b.oda) || [, b.oda])[1])} · ${esc(b.neden)}${b.zaman ? " · " + gunYaz(b.zaman.toMillis()) + " " + saatYaz(b.zaman.toMillis()) : ""}</small><div><b>${esc(b.rumuz)}</b></div><div class="m">${esc(b.metin)}</div>
+    $("#altIc").innerHTML = L.length ? L.map(b => `<div class="yk" data-bid="${esc(b.id)}"><small style="color:var(--muted)">${esc(String(b.oda).startsWith("haber:") ? "Haber yorumu" : (ODALAR.find(o => o[0] === b.oda) || [, b.oda])[1])} · ${esc(b.neden)}${b.zaman ? " · " + gunYaz(b.zaman.toMillis()) + " " + saatYaz(b.zaman.toMillis()) : ""}</small><div><b>${esc(b.rumuz)}</b></div><div class="m">${esc(b.metin)}</div>
       <div class="a"><button type="button" class="k" data-ya="sil">Mesajı sil</button><button type="button" class="k" data-ya="yasak">Yazmasını kapat</button><button type="button" data-ya="yoksay">Sorun yok</button></div></div>`).join("") : '<div class="bos">Bildirilen mesaj yok.</div>';
     $("#altIc").onclick = async e => {
       const b = e.target.closest("[data-ya]"); if (!b) return;
       const k = b.closest("[data-bid]"), x = L.find(y => y.id === k.dataset.bid);
       try {
-        if (b.dataset.ya === "sil") await F.deleteDoc(F.doc(db, "odalar", x.oda, "mesajlar", x.mesajId)).catch(() => {});
+        if (b.dataset.ya === "sil") await F.deleteDoc(String(x.oda).startsWith("haber:") ? F.doc(db, "yorumlar", x.mesajId) : F.doc(db, "odalar", x.oda, "mesajlar", x.mesajId)).catch(() => {});
         if (b.dataset.ya === "yasak") await F.setDoc(F.doc(db, "engelliler", x.mesajUid), { rumuz: x.rumuz || "", zaman: F.serverTimestamp() });
         await F.deleteDoc(F.doc(db, "bildirimler", x.id)); k.remove(); toast("Tamam");
       } catch (y) { toast("İşlem yapılamadı"); }
@@ -899,20 +1066,20 @@ async function yonetimAc(){
 }
 const BILGI = {
   hakkinda: ["Hakkında ve kaynaklar", `<p><b>Memur Bülteni resmî bir devlet kurumu uygulaması değildir ve hiçbir kamu kurumunu temsil etmez.</b></p><p>Memur, kamu personeli ve KPSS gündemini aşağıdaki resmî kaynaklara dayanarak haberleştirir.</p><p><b>Bilgi kaynaklarımız:</b></p><ul style="padding-left:18px;margin:6px 0 10px">
-<li>Kamu personel ilanları: <a href="https://www.ilan.gov.tr" target="_blank" rel="noopener">ilan.gov.tr</a> ve <a href="https://kariyerkapisi.cbiko.gov.tr" target="_blank" rel="noopener">kariyerkapisi.cbiko.gov.tr</a></li>
+<li>Kamu personel ilanları: <a href="https://www.ilan.gov.tr" target="_blank" rel="noopener">ilan.gov.tr</a></li>
 <li>Mevzuat, yönetmelik ve atamalar: <a href="https://www.resmigazete.gov.tr" target="_blank" rel="noopener">resmigazete.gov.tr</a></li>
-<li>KPSS ve sınav duyuruları: <a href="https://www.osym.gov.tr" target="_blank" rel="noopener">osym.gov.tr</a></li>
 <li>İŞKUR ilanları: <a href="https://www.iskur.gov.tr" target="_blank" rel="noopener">iskur.gov.tr</a></li>
 <li>Öğretmen atama ve tayinleri: <a href="https://www.meb.gov.tr" target="_blank" rel="noopener">meb.gov.tr</a></li>
 <li>Emeklilik ve SGK: <a href="https://www.sgk.gov.tr" target="_blank" rel="noopener">sgk.gov.tr</a></li>
 <li>Maaş, zam ve toplu sözleşme: <a href="https://www.csgb.gov.tr" target="_blank" rel="noopener">csgb.gov.tr</a> ve <a href="https://www.hmb.gov.tr" target="_blank" rel="noopener">hmb.gov.tr</a></li>
+<li>Kanun ve mevzuat metinleri: <a href="https://www.mevzuat.gov.tr" target="_blank" rel="noopener">mevzuat.gov.tr</a></li>
 <li>İlanın sahibi kurumun kendi resmî internet sitesi</li></ul><p>Başvurmadan önce her zaman ilgili kurumun resmî ilanını oku.</p><p><b>İletişim:</b> ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`],
   gizlilik: ["Gizlilik ve KVKK", `<p><b>Hesap gerektirmeyen kullanım:</b> Haber okumak, ilanlara bakmak ve sohbeti okumak için hesap gerekmez. Kaydettiğin haberler ve ilanlar yalnızca bu cihazda saklanır.</p>
     <p><b>Sohbette yazmak için:</b> Google hesabınla giriş yaparsın. Bu durumda Google hesabının e-posta adresi ve kimlik numarası (Google'ın verdiği teknik kimlik) Firebase Authentication'da tutulur. E-posta adresin diğer kullanıcılara gösterilmez.</p>
     <p>Seçtiğin rumuz, isteğe bağlı unvan ve il bilgin ile yazdığın mesajlar Google Firebase sunucularında saklanır. Rumuzun, unvanın ve mesajların sohbeti açan herkes tarafından görülebilir.</p>
     <p><b>Amaç:</b> Sohbet hizmetini sunmak ve kurallara aykırı içerikleri engellemek. Bildirilen mesajlar ve bildiren kullanıcının teknik kimliği yönetim tarafından incelenir.</p>
     <p><b>Yurt dışına aktarım:</b> Firebase, Google LLC tarafından sağlanır; verilerin Türkiye dışındaki sunucularda işlenebilir. Giriş yaparak bunu kabul etmiş olursun.</p>
-    <p><b>Silme hakkı:</b> Profil sayfasındaki “Hesabımı ve mesajlarımı sil” ile profilini ve tüm mesajlarını istediğin an silebilirsin. Ayrıca bize yazarak da silme talep edebilirsin.</p>
+    <p><b>Silme hakkı:</b> Profil sayfasındaki “Hesabımı, mesajlarımı ve yorumlarımı sil” ile profilini, tüm mesajlarını ve yorumlarını istediğin an silebilirsin. Ayrıca bize yazarak da silme talep edebilirsin.</p>
     <p>T.C. kimlik numarası, e-Devlet şifresi veya sağlık bilgisi istenmez. Reklam ve analiz amaçlı veri toplanmaz.</p>
     <p>Veri sorumlusu ve iletişim: Memur Bülteni · ${esc(HBR.iletisim || "memurbultenisite@gmail.com")}</p>`],
   sartlar: ["Kullanım şartları", `<p>Haber ve ilan bilgileri resmî kaynaklardan derlenir ancak hata içerebilir. Başvuru kararı vermeden önce ilgili kurumun resmî ilanını kontrol etmek kullanıcının sorumluluğundadır.</p>
@@ -943,7 +1110,7 @@ $("#araKapat").addEventListener("click", araKapat);
 $("#araIn").addEventListener("input", araCiz);
 
 /* ---------- Gezinme ---------- */
-const UST = { haber: ["Memur Bülteni", "Memur ve kamu haberleri"], ilan: ["İlanlar", "Güncel kamu personel ilanları"], sohbet: ["Sohbet", "Memurların buluşma yeri"], profil: ["Profil", "Kaydettiklerin ve ayarlar"] };
+const UST = { haber: ["Memur Bülteni", "Memur ve kamu haberleri"], ilan: ["İlanlar", "Güncel kamu personel ilanları"], mevzuat: ["Mevzuat", "Memur ve kamu işçisi mevzuatı"], sohbet: ["Sohbet", "Memur ve kamu işçilerinin buluşma yeri"], profil: ["Profil", "Kaydettiklerin ve ayarlar"] };
 function git(v, gecmis = true){
   if (!UST[v]) v = "haber";
   S.git = v;
@@ -951,7 +1118,7 @@ function git(v, gecmis = true){
   $$(".bnav [data-git]").forEach(b => b.dataset.git === v ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   $("#sdBand").hidden = v !== "haber"; $("#katBar").hidden = v !== "haber";
   $("#baslik").textContent = UST[v][0]; $("#altBaslik").textContent = UST[v][1];
-  if (v === "haber") haberCiz(); else if (v === "ilan") ilanCiz(); else if (v === "sohbet") sohbetCiz(); else profilCiz();
+  if (v === "haber") haberCiz(); else if (v === "ilan") ilanCiz(); else if (v === "sohbet") sohbetCiz(); else if (v === "mevzuat") mevzuatCiz(); else profilCiz();
   window.scrollTo(0, 0);
   if (gecmis) history.replaceState(null, "", "#" + v);
 }
@@ -971,6 +1138,11 @@ document.addEventListener("click", e => {
   if (t.closest("[data-yonetim]")) { yonetimAc(); return; }
   const od = t.closest("[data-oda]"); if (od) { odaAc(od.dataset.oda); return; }
   const mm = t.closest("[data-msj]"); if (mm) { msjMenu(mm.dataset.msj); return; }
+  const ym = t.closest("[data-yorum-menu]"); if (ym) { msjMenu(ym.dataset.yorumMenu, true); return; }
+  const yt = t.closest("[data-yanit]"); if (yt) { if (!OT.user || !OT.profil) { toast("Yanıtlamak için giriş yapıp rumuzunu seç"); return; } const v = $("#yrIn") ? $("#yrIn").value : ""; YANIT = { id: yt.dataset.yanit, rumuz: yt.dataset.yrumuz }; yorumCiz(); const i = $("#yrIn"); if (i) { i.value = v; i.focus(); i.scrollIntoView({ block: "center", behavior: "smooth" }); } return; }
+  if (t.closest("[data-yanit-iptal]")) { const v = $("#yrIn") ? $("#yrIn").value : ""; YANIT = null; yorumCiz(); if ($("#yrIn")) $("#yrIn").value = v; return; }
+  const sg = t.closest("[data-sgrup]"); if (sg) { S.sGrup = sg.dataset.sgrup; S.sAra = ""; sohbetCiz(); return; }
+  const mg = t.closest("[data-mgrup]"); if (mg) { S.mGrup = mg.dataset.mgrup; mevzuatCiz(); return; }
   if (t.closest("[data-gizli-ac]")) { GIZLI.clear(); yaz("mb2-gizli", []); profilCiz(); toast("Gizlediğin kullanıcılar tekrar görünür"); return; }
   if (t.closest("[data-hepsini-sil]")) {
     altAc("Bu cihazdaki kayıtlarımı sil", "<p>Bu cihazda kaydettiğin haberler, ilanlar ve gizlediğin kullanıcı listesi silinecek. Sohbet hesabın bundan etkilenmez.</p>", `<button type="button" class="btn" id="silOnay" style="background:var(--bad)">Evet, sil</button>`);
