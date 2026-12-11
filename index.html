@@ -737,7 +737,7 @@ function sohbetCiz(){
     : `<p style="margin:12px 0 0;font-size:14px;opacity:.9;position:relative;z-index:1">Sohbette <b>${esc(OT.profil.rumuz)}</b> olarak görünüyorsun.</p>`;
   const bolum = (bas, g) => `<div class="sb"><h2>${bas}</h2></div>${ODALAR.filter(o => o[5] === g).map(odaSatir).join("")}`;
   $("#v-sohbet").innerHTML = `<div class="sh"><h2>Memurlar ve kamu işçileri burada konuşuyor</h2><p>Bakanlığının, kurumunun odasına gir; becayiş ara, gündemi konuş. Okumak için giriş gerekmez.</p>${kim}</div>
-    ${bolum("Becayiş", "becayis")}${bolum("Konu odaları", "konu")}${bolum("Bakanlıklar", "bakanlik")}${bolum("Kurumlar", "kurum")}
+    ${bolum("Konu odaları", "konu")}${bolum("Bakanlıklar", "bakanlik")}${bolum("Kurumlar", "kurum")}${bolum("Becayiş", "becayis")}
     <div class="sb"><h2>Sohbet kuralları</h2></div>
     <div class="card"><ul class="kural"><li>Saygılı ol; hakaret, küfür ve nefret söylemi silinir.</li><li>Kişisel bilgi (T.C. no, telefon, adres) paylaşma.</li><li>Siyasi propaganda, reklam ve bağlantı paylaşımı yapılmaz.</li><li>Uygunsuz mesajları ⋯ menüsünden “Bildir” ile yönetime iletebilirsin.</li></ul></div>`;
   if (Date.now() - (SON_MSJ_Z.ust || 0) > 60000) sonMesajlariGetir();
