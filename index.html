@@ -688,11 +688,11 @@ const DEGIS = '<path d="M7 7h12l-3-3M17 17H5l3 3"/>';
 /* [id, ad, açıklama, renk, ikon, grup, odaya girince gösterilen not] */
 const ODALAR = [
   ["genel", "Genel Sohbet", "Her konuda memur sohbeti", "#1b3f86", IKON.sohbet, "konu"],
-  ["maas", "Maaş & Zam", "Zam oranları, toplu sözleşme", "#0f7a45", IKON.maas, "konu"],
+  ["maas", "Maaş & Zam", "Zam oranları, toplu sözleşme", "#0f7a45", IKON.maas, "eski"],
   ["atama", "Atama & Tayin", "Tayin, norm kadro, görevde yükselme", "#0f2a5c", IKON.atama, "konu"],
   ["kpss", "KPSS & Sınavlar", "Hazırlık, tercih, sonuçlar", "#6a2fb4", IKON.kpss, "konu"],
-  ["ogretmen", "Öğretmenler", "MEB gündemi", "#0b7c8a", IKON.ogretmen, "konu"],
-  ["emeklilik", "Emeklilik", "Emeklilik hesapları, haklar", "#8a5a12", IKON.emeklilik, "konu"],
+  ["ogretmen", "Öğretmenler", "MEB gündemi", "#0b7c8a", IKON.ogretmen, "eski"],
+  ["emeklilik", "Emeklilik", "Emeklilik hesapları, haklar", "#8a5a12", IKON.emeklilik, "eski"],
   ["becayis-memur", "Memur Becayiş", "Karşılıklı yer değiştirme arayan memurlar", "#c8102e", DEGIS, "becayis", "Becayiş ilanında kurumunu, unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
   ["becayis-isci", "Kamu İşçileri Becayiş", "Yer değiştirme arayan kamu işçileri", "#d0541b", DEGIS, "becayis", "Becayiş ilanında kurumunu, kadro unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
   ["b-meb", "Millî Eğitim Bakanlığı", "Öğretmenler ve MEB personeli", "#0b7c8a", BINA, "bakanlik"],
@@ -725,45 +725,34 @@ const ODALAR = [
   ["k-tapu", "Tapu ve Kadastro", "Tapu ve kadastro personeli", "#5d4037", BINA, "kurum"],
   ["k-iskur", "İŞKUR", "İş ve meslek danışmanları, personel", "#1b5fc1", BINA, "kurum"]
 ];
-const OGRUP = [["konu", "Konular"], ["bakanlik", "Bakanlıklar"], ["kurum", "Kurumlar"]];
 const SON_MSJ = {}; const SON_MSJ_Z = {};
 const GIZLI = new Set(oku("mb2-gizli", []));
 const ok = '<svg class="i ok" viewBox="0 0 24 24" style="width:18px;height:18px"><path d="M9 6l6 6-6 6"/></svg>';
 function saatYaz(ms){ const d = new Date(ms); return String(d.getHours()).padStart(2, "0") + ":" + String(d.getMinutes()).padStart(2, "0"); }
 function gunYaz(ms){ const d = new Date(ms), iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); const g = gunFark(iso); return g === 0 ? "Bugün" : g === -1 ? "Dün" : trTarih(iso); }
-const odaGrupla = g => g === "konu" ? ODALAR.filter(o => o[5] === "konu" || o[5] === "becayis") : ODALAR.filter(o => o[5] === g);
 function odaSatir(o){ const s = SON_MSJ[o[0]]; return `<button type="button" class="oda tik" data-oda="${o[0]}"><span class="th" style="--kc:${o[3]}"><svg viewBox="0 0 24 24">${o[4]}</svg></span><span class="og"><b>${esc(o[1])}</b><span class="son">${s ? esc(s.rumuz) + ": " + esc(s.metin) : esc(o[2])}</span></span>${ok.replace('class="i ok"', 'class="i ok2"')}</button>`; }
 function sohbetCiz(){
-  const g = S.sGrup || "konu", q = lowerTr((S.sAra || "").trim());
   const kim = !OT.hazir ? "" : !OT.user ? `<button type="button" class="btn" data-giris="1" style="margin-top:14px">Yazmak için Google ile giriş yap</button>`
     : !OT.profil ? `<button type="button" class="btn" data-profil-form="1" style="margin-top:14px">Rumuzunu seç ve yazmaya başla</button>`
     : `<p style="margin:12px 0 0;font-size:14px;opacity:.9;position:relative;z-index:1">Sohbette <b>${esc(OT.profil.rumuz)}</b> olarak görünüyorsun.</p>`;
-  let liste;
-  if (g === "konu") {
-    const L = odaGrupla("konu");
-    liste = `<div class="sb"><h2>Becayiş</h2></div>${L.filter(o => o[5] === "becayis").map(odaSatir).join("")}<div class="sb"><h2>Konu odaları</h2></div>${L.filter(o => o[5] === "konu").map(odaSatir).join("")}`;
-  } else {
-    const L = odaGrupla(g).filter(o => !q || lowerTr(o[1] + " " + o[2]).includes(q));
-    liste = `<input class="in ara" id="odaAra" type="search" placeholder="${g === "bakanlik" ? "Bakanlık ara" : "Kurum ara"}" aria-label="Oda ara" value="${esc(S.sAra || "")}" style="margin-bottom:10px">${L.length ? L.map(odaSatir).join("") : '<div class="bos">Sonuç yok.</div>'}`;
-  }
+  const bolum = (bas, g) => `<div class="sb"><h2>${bas}</h2></div>${ODALAR.filter(o => o[5] === g).map(odaSatir).join("")}`;
   $("#v-sohbet").innerHTML = `<div class="sh"><h2>Memurlar ve kamu işçileri burada konuşuyor</h2><p>Bakanlığının, kurumunun odasına gir; becayiş ara, gündemi konuş. Okumak için giriş gerekmez.</p>${kim}</div>
-    <div class="seg" role="group" aria-label="Oda grupları" style="margin-top:14px">${OGRUP.map(x => `<button type="button" data-sgrup="${x[0]}" aria-pressed="${x[0] === g}">${x[1]}</button>`).join("")}</div>
-    ${liste}
+    ${bolum("Becayiş", "becayis")}${bolum("Konu odaları", "konu")}${bolum("Bakanlıklar", "bakanlik")}${bolum("Kurumlar", "kurum")}
     <div class="sb"><h2>Sohbet kuralları</h2></div>
     <div class="card"><ul class="kural"><li>Saygılı ol; hakaret, küfür ve nefret söylemi silinir.</li><li>Kişisel bilgi (T.C. no, telefon, adres) paylaşma.</li><li>Siyasi propaganda, reklam ve bağlantı paylaşımı yapılmaz.</li><li>Uygunsuz mesajları ⋯ menüsünden “Bildir” ile yönetime iletebilirsin.</li></ul></div>`;
-  const a = $("#odaAra"); if (a) { a.addEventListener("input", () => { S.sAra = a.value; const p = a.selectionStart; sohbetCiz(); const b = $("#odaAra"); b.focus(); try { b.setSelectionRange(p, p); } catch (e) {} }); }
-  if (Date.now() - (SON_MSJ_Z[g] || 0) > 60000) sonMesajlariGetir(g);
+  if (Date.now() - (SON_MSJ_Z.ust || 0) > 60000) sonMesajlariGetir();
 }
-async function sonMesajlariGetir(g){
-  SON_MSJ_Z[g] = Date.now();
+async function sonMesajlariGetir(){
+  /* Okuma sayısını düşük tutmak için son mesaj sadece becayiş ve konu odalarında gösterilir. */
+  SON_MSJ_Z.ust = Date.now();
   try {
     const { db, F } = await fbYukle();
-    await Promise.all(odaGrupla(g).map(async o => {
+    await Promise.all(ODALAR.filter(o => o[5] === "becayis" || o[5] === "konu").map(async o => {
       const s = await F.getDocs(F.query(F.collection(db, "odalar", o[0], "mesajlar"), F.orderBy("zaman", "desc"), F.limit(1)));
       if (!s.empty) SON_MSJ[o[0]] = s.docs[0].data();
     }));
-    if (S.git === "sohbet" && $("#oda").hidden && (S.sGrup || "konu") === g && !(document.activeElement && document.activeElement.id === "odaAra")) sohbetCiz();
-  } catch (e) { SON_MSJ_Z[g] = 0; }
+    if (S.git === "sohbet" && $("#oda").hidden) sohbetCiz();
+  } catch (e) { SON_MSJ_Z.ust = 0; }
 }
 
 /* Oda ekranı */
@@ -1142,7 +1131,6 @@ document.addEventListener("click", e => {
   const ym = t.closest("[data-yorum-menu]"); if (ym) { msjMenu(ym.dataset.yorumMenu, true); return; }
   const yt = t.closest("[data-yanit]"); if (yt) { if (!OT.user || !OT.profil) { toast("Yanıtlamak için giriş yapıp rumuzunu seç"); return; } const v = $("#yrIn") ? $("#yrIn").value : ""; YANIT = { id: yt.dataset.yanit, rumuz: yt.dataset.yrumuz }; yorumCiz(); const i = $("#yrIn"); if (i) { i.value = v; i.focus(); i.scrollIntoView({ block: "center", behavior: "smooth" }); } return; }
   if (t.closest("[data-yanit-iptal]")) { const v = $("#yrIn") ? $("#yrIn").value : ""; YANIT = null; yorumCiz(); if ($("#yrIn")) $("#yrIn").value = v; return; }
-  const sg = t.closest("[data-sgrup]"); if (sg) { S.sGrup = sg.dataset.sgrup; S.sAra = ""; sohbetCiz(); return; }
   const mg = t.closest("[data-mgrup]"); if (mg) { S.mGrup = mg.dataset.mgrup; mevzuatCiz(); return; }
   if (t.closest("[data-gizli-ac]")) { GIZLI.clear(); yaz("mb2-gizli", []); profilCiz(); toast("Gizlediğin kullanıcılar tekrar görünür"); return; }
   if (t.closest("[data-hepsini-sil]")) {
