@@ -1,9 +1,48 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-11",
+ "guncelleme": "2026-12-12",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_18035297414686071",
+   "tarih": "2026-12-12",
+   "saat": "00:46",
+   "kategori": "Mevzuat",
+   "manset": true,
+   "baslik": "MHP’DEN BELEDİYE ÇALIŞANLARINA KADRO İÇİN KANUN TEKLİFİ HAZIRLIĞI!",
+   "ozet": "MHP Kırıkkale Milletvekili Halil Öztürk, belediye çalışanlarının kadro ve özlük haklarına yönelik kanun teklifi hazırladıklarını açıkladı.",
+   "metin": "📌 HEDEFLENEN DÜZENLEMELER\n\n▪️ Belediye şirket işçilerine sürekli işçi kadrosu.\n▪️ Sözleşmeli personelin özlük haklarının iyileştirilmesi.\n▪️ Geçmiş hizmet sürelerinin korunması.\n▪️ Kazanılmış hakların güvence altına alınması.\n▪️ Mali ve sosyal hakların iyileştirilmesi.\n▪️ İş güvencesinin güçlendirilmesi.\n\n📌 SON DURUM\n\nDüzenleme henüz yasalaşmadı.\n\nSizce belediye şirket işçilerine kadro verilmeli mi?\n\nGönderiyi kaydedin ve ilgili çalışanlarla paylaşın.\n\nBelediye çalışanlarının kadro ve özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg0ujzqxH6Z/",
+   "gorsel": "data/ig/18035297414686071.jpg"
+  },
+  {
+   "id": "ig_17960290470317575",
+   "tarih": "2026-12-12",
+   "saat": "00:39",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "ÜCRETLİ ÖĞRETMENLERE MÜLAKATSIZ KADRO İÇİN KANUN TEKLİFİ MECLİS’E SUNULDU!",
+   "ozet": "CHP Grup Başkanvekili Rahmi Aşkın Türeli, ücretli öğretmenlerin doğrudan kadroya atanmasına yönelik kanun teklifi sundu.",
+   "metin": "📌 TEKLİFİN ÖNE ÇIKAN MADDELERİ\n\n▪️ En az 540 gün sigorta primi.\n▪️ Doğrudan 4/A kadrosu.\n▪️ Mülakat ve akademi şartının kaldırılması.\n▪️ En fazla üç başvuru hakkı.\n▪️ KPSS puanı ve ders saatine göre sıralama.\n▪️ Geçmiş hizmet sürelerinin derece ve kademeye yansıtılması.\n▪️ Ücretli öğretmenliğe bir dönem sınırı.\n\n📌 Kanun teklifi henüz yasalaşmadı.\n\nKaynak: TBMM – 2/4133 esas numaralı kanun teklifi.\n\nSizce ücretli öğretmenlere kadro verilmeli mi?\n\nGönderiyi kaydedin ve ücretli öğretmenlerle paylaşın.\n\nÜcretli öğretmenlerle ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg0tubtR9YG/",
+   "gorsel": "data/ig/17960290470317575.jpg"
+  },
+  {
+   "id": "ig_18141862519634003",
+   "tarih": "2026-12-12",
+   "saat": "00:14",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "OKULLARDA GÜVENLİK VE DİSİPLİN İÇİN 23 MADDELİK CUMHURBAŞKANLIĞI GENELGESİ YAYIMLANDI!",
+   "ozet": "2026/15 sayılı Cumhurbaşkanlığı Genelgesi kapsamında eğitim ortamlarında güvenlik tedbirleri artırılacak.",
+   "metin": "📌 OKULLARDA GÜVENLİK\n▪️ Güvenlik altyapısı güçlendirilecek.\n▪️ Giriş ve çıkış kontrolleri etkinleştirilecek.\n▪️ Kolluk görevlisi ve devriye uygulamaları sürdürülecek.\n▪️ Öğrenci servisleri denetlenecek.\n\n📌 DİSİPLİN\n▪️ Disiplin süreçleri gecikmeden işletilecek.\n▪️ Öğrencilere yönelik disiplin mevzuatı gözden geçirilecek.\n\n📌 SOSYAL MEDYA\n▪️ 15 yaşını doldurmayan çocuklara sosyal ağ hizmeti sunulmamasına ilişkin düzenlemeler denetlenecek.\n▪️ Yükümlülüklerini yerine getirmeyen sosyal ağ sağlayıcılarına yaptırım uygulanacak.\n\n📌 ŞİDDET VE AKRAN ZORBALIĞI\n▪️ Risk altındaki öğrenciler erken tespit edilecek.\n▪️ Güvenli ihbar ve şikâyet mekanizmaları oluşturulacak.\n▪️ Şiddetin nedenleri bilimsel olarak araştırılacak.\n\n📌 DİĞER TEDBİRLER\n▪️ Öğrenci devamsızlıkları takip edilecek.\n▪️ Zararlı alışkanlıklarla mücadele artırılacak.\n▪️ Sosyal, sportif ve kültürel faaliyetler yaygınlaştırılacak.\n\nKaynak: 2026/15 sayılı Cumhurbaşkanlığı Genelgesi.\n\nSizce bu tedbirler okul güvenliğinin sağlanmasında yeterli olacak mı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nEğitim güvenliğiyle ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg0q1-Ckdp0/",
+   "gorsel": "data/ig/18141862519634003.jpg"
+  },
   {
    "id": "ig_18242286028319414",
    "tarih": "2026-12-11",
@@ -747,45 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgnWce_gl2c/",
    "gorsel": "data/ig/17978481459171594.jpg"
-  },
-  {
-   "id": "ig_18024975950733216",
-   "tarih": "2026-12-06",
-   "saat": "12:15",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "65 YAŞ ÜSTÜ VATANDAŞLARA DİJİTAL EĞİTİM!",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanlığı, Keçiören Belediyesi ve Yaşlılık Platformu iş birliğiyle yaşlı vatandaşlara yönelik dijital okuryazarlık eğitim programı düzenleniyor.",
-   "metin": "📌 EĞİTİM KONULARI\n\n▪️ e-Devlet ve e-Nabız kullanımı\n▪️ Siber güvenlik\n▪️ Güvenli internet kullanımı\n▪️ Sosyal medya ve iletişim teknolojileri\n\n📌 GENÇLER YAŞLILARA REHBERLİK EDECEK\n\nProgram kapsamında gönüllü öğrenciler, yaşlı vatandaşlara birebir destek sağlayacak.\n\n📌 Sizce bu eğitimler Türkiye genelinde yaygınlaştırılmalı mı?\n\nGönderiyi kaydedin ve yakınlarınızla paylaşın.\n\nGörsel temsilîdir.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgmgowpRoL3/",
-   "gorsel": "data/ig/18024975950733216.jpg"
-  },
-  {
-   "id": "ig_17915830122577367",
-   "tarih": "2026-12-06",
-   "saat": "10:50",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "HASTANEDE SAĞLIK ÇALIŞANLARINA ŞİDDET: BELEDİYE BAŞKANI VE İKİ YAKINI TUTUKLANDI!",
-   "ozet": "Kırıkkale’de iki sağlık çalışanının darbedilmesine ilişkin soruşturma kapsamında Karakeçili Belediye Başkanı Hüseyin Özçelik, kardeşi ve yeğeni tutuklandı.",
-   "metin": "📌 OLAY NASIL YAŞANDI?\n\n4 Aralık 2026 tarihinde Karakeçili Devlet Hastanesi’nde kimliksiz hasta kaydı nedeniyle başlayan tartışma arbedeye dönüştü.\n\n📌 İKİ SAĞLIK ÇALIŞANI YARALANDI\n\nKırıkkale Yüksek İhtisas Hastanesi’ne sevk edilen iki sağlık çalışanı, darp raporu alarak şikâyetçi oldu.\n\n📌 ÜÇ KİŞİ TUTUKLANDI\n\nBelediye Başkanı Hüseyin Özçelik, kardeşi ve yeğeni 5 Aralık 2026 tarihinde çıkarıldıkları hâkimlikçe tutuklandı.\n\n📌 BELEDİYE BAŞKANINDAN AÇIKLAMA\n\nÖzçelik, sağlık çalışanlarına kendisinin fiziksel müdahalede bulunmadığını savundu.\n\nOlaya ilişkin adli süreç devam ediyor.\n\nSağlıkta şiddetin önlenmesi için sizce hangi tedbirler alınmalı?\n\nGönderiyi kaydederek ve paylaşarak farkındalığın artmasına katkıda bulunabilirsiniz.\n\nKaynak: AA, DHA.\nGörsel temsilîdir.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgmW8ILxgGx/",
-   "gorsel": "data/ig/17915830122577367.jpg"
-  },
-  {
-   "id": "ig_17982048723178383",
-   "tarih": "2026-12-06",
-   "saat": "10:44",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "BAKAN TEKİN DUYURDU: OKULLARDA ÜCRETSİZ YEMEK GÜNDEMDE!",
-   "ozet": "Milyonlarca öğrenciyi ve veliyi ilgilendiren ücretsiz yemek uygulaması Millî Eğitim Bakanlığının gündemine alındı.",
-   "metin": "📌 YENİ OKULLARDA YEMEKHANE HAZIRLIĞI\n\nMillî Eğitim Bakanı Yusuf Tekin, yeni yapılan okullarda yemek hizmeti sunulabilecek alanların oluşturulması için çalışmalar yürütüldüğünü açıkladı.\n\n📌 ALTYAPI ÇALIŞMALARI\n\nGerekli fiziki altyapı, insan kaynağı ve ekonomik şartların sağlanması halinde uygulamanın önümüzdeki dönemde hayata geçirilebileceği belirtildi.\n\n📌 UYGULAMA NE ZAMAN BAŞLAYACAK?\n\nUygulamanın başlangıç tarihi ve kapsamı henüz kesinleşmedi.\n\nSizce tüm devlet okullarında öğrencilere ücretsiz yemek verilmeli mi?\n\nGönderiyi kaydedebilir ve diğer velilerle paylaşabilirsiniz.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgmWJqdRY6X/",
-   "gorsel": "data/ig/17982048723178383.jpg"
   },
   {
    "id": "x6",
