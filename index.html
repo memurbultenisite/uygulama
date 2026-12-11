@@ -361,7 +361,6 @@ main.wrap{padding:14px 14px 30px}
 <nav class="bnav" aria-label="Ana menü"><div class="bnav-i">
   <button type="button" data-git="haber"><svg class="i" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 01-2-2V5z"/><path d="M17 9h3v8a2 2 0 01-2 2M8 9h5M8 13h5M8 16h3"/></svg>Haberler</button>
   <button type="button" data-git="ilan"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M9 7V5h6v2M4 12h16"/></svg>İlanlar</button>
-  <button type="button" data-git="mevzuat"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 006 0zM17 7l-3 7a3 3 0 006 0z"/></svg>Mevzuat</button>
   <button type="button" data-git="sohbet"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8 8 0 01-11.6 7.1L4 20l1-4.6A8 8 0 1121 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg>Sohbet</button>
   <button type="button" data-git="profil"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>Profil</button>
 </div></nav>
@@ -696,35 +695,35 @@ const ODALAR = [
   ["emeklilik", "Emeklilik", "Emeklilik hesapları, haklar", "#8a5a12", IKON.emeklilik, "konu"],
   ["becayis-memur", "Memur Becayiş", "Karşılıklı yer değiştirme arayan memurlar", "#c8102e", DEGIS, "becayis", "Becayiş ilanında kurumunu, unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
   ["becayis-isci", "Kamu İşçileri Becayiş", "Yer değiştirme arayan kamu işçileri", "#d0541b", DEGIS, "becayis", "Becayiş ilanında kurumunu, kadro unvanını, şu an bulunduğun ili ve gitmek istediğin ili yaz. Telefon numarası paylaşılamaz; anlaştığın kişiyle odada yazışabilirsin."],
-  ["b-adalet", "Adalet Bakanlığı", "Adliye, ceza infaz kurumu personeli", "#3a3f8f", BINA, "bakanlik"],
-  ["b-aile", "Aile ve Sosyal Hizmetler Bakanlığı", "Sosyal hizmet personeli", "#a1306b", BINA, "bakanlik"],
-  ["b-calisma", "Çalışma ve Sosyal Güvenlik Bakanlığı", "Bakanlık ve bağlı kuruluş personeli", "#0f7a45", BINA, "bakanlik"],
-  ["b-cevre", "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", "Bakanlık ve il müdürlükleri", "#2e7d32", BINA, "bakanlik"],
-  ["b-disisleri", "Dışişleri Bakanlığı", "Merkez ve dış temsilcilik personeli", "#1b3f86", BINA, "bakanlik"],
-  ["b-enerji", "Enerji ve Tabii Kaynaklar Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#b26a00", BINA, "bakanlik"],
-  ["b-genclik", "Gençlik ve Spor Bakanlığı", "GSB personeli, yurtlar", "#c8102e", BINA, "bakanlik"],
-  ["b-hazine", "Hazine ve Maliye Bakanlığı", "Defterdarlık, vergi dairesi personeli", "#0f2a5c", BINA, "bakanlik"],
-  ["b-icisleri", "İçişleri Bakanlığı", "Valilik, kaymakamlık, nüfus personeli", "#4a2c8a", BINA, "bakanlik"],
-  ["b-kultur", "Kültür ve Turizm Bakanlığı", "Müze, kütüphane, il müdürlükleri", "#8a5a12", BINA, "bakanlik"],
   ["b-meb", "Millî Eğitim Bakanlığı", "Öğretmenler ve MEB personeli", "#0b7c8a", BINA, "bakanlik"],
-  ["b-msb", "Millî Savunma Bakanlığı", "MSB sivil memur ve işçileri", "#3d4b2a", BINA, "bakanlik"],
   ["b-saglik", "Sağlık Bakanlığı", "Hastane ve sağlık personeli", "#d32f2f", BINA, "bakanlik"],
-  ["b-sanayi", "Sanayi ve Teknoloji Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#455a64", BINA, "bakanlik"],
+  ["b-icisleri", "İçişleri Bakanlığı", "Valilik, kaymakamlık, nüfus personeli", "#4a2c8a", BINA, "bakanlik"],
+  ["b-adalet", "Adalet Bakanlığı", "Adliye, ceza infaz kurumu personeli", "#3a3f8f", BINA, "bakanlik"],
+  ["b-hazine", "Hazine ve Maliye Bakanlığı", "Defterdarlık, vergi dairesi personeli", "#0f2a5c", BINA, "bakanlik"],
   ["b-tarim", "Tarım ve Orman Bakanlığı", "Tarım, orman, DSİ personeli", "#558b2f", BINA, "bakanlik"],
-  ["b-ticaret", "Ticaret Bakanlığı", "Gümrük ve ticaret personeli", "#6d4c41", BINA, "bakanlik"],
+  ["b-aile", "Aile ve Sosyal Hizmetler Bakanlığı", "Sosyal hizmet personeli", "#a1306b", BINA, "bakanlik"],
+  ["b-msb", "Millî Savunma Bakanlığı", "MSB sivil memur ve işçileri", "#3d4b2a", BINA, "bakanlik"],
+  ["b-genclik", "Gençlik ve Spor Bakanlığı", "GSB personeli, yurtlar", "#c8102e", BINA, "bakanlik"],
+  ["b-cevre", "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı", "Bakanlık ve il müdürlükleri", "#2e7d32", BINA, "bakanlik"],
   ["b-ulastirma", "Ulaştırma ve Altyapı Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#1565c0", BINA, "bakanlik"],
+  ["b-kultur", "Kültür ve Turizm Bakanlığı", "Müze, kütüphane, il müdürlükleri", "#8a5a12", BINA, "bakanlik"],
+  ["b-calisma", "Çalışma ve Sosyal Güvenlik Bakanlığı", "Bakanlık ve bağlı kuruluş personeli", "#0f7a45", BINA, "bakanlik"],
+  ["b-ticaret", "Ticaret Bakanlığı", "Gümrük ve ticaret personeli", "#6d4c41", BINA, "bakanlik"],
+  ["b-sanayi", "Sanayi ve Teknoloji Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#455a64", BINA, "bakanlik"],
+  ["b-enerji", "Enerji ve Tabii Kaynaklar Bakanlığı", "Bakanlık ve bağlı kuruluşlar", "#b26a00", BINA, "bakanlik"],
+  ["b-disisleri", "Dışişleri Bakanlığı", "Merkez ve dış temsilcilik personeli", "#1b3f86", BINA, "bakanlik"],
   ["k-emniyet", "Emniyet Genel Müdürlüğü", "Polis ve emniyet personeli", "#1a237e", KALKAN, "kurum"],
-  ["k-jandarma", "Jandarma Genel Komutanlığı", "Jandarma personeli", "#2e5d32", KALKAN, "kurum"],
-  ["k-diyanet", "Diyanet İşleri Başkanlığı", "İmam, müezzin, Kur'an kursu öğreticileri", "#00695c", BINA, "kurum"],
-  ["k-sgk", "Sosyal Güvenlik Kurumu (SGK)", "SGK personeli", "#0f7a45", BINA, "kurum"],
-  ["k-iskur", "İŞKUR", "İş ve meslek danışmanları, personel", "#1b5fc1", BINA, "kurum"],
   ["k-universite", "Üniversiteler", "Akademik ve idari personel", "#6a2fb4", IKON.ogretmen, "kurum"],
   ["k-belediye", "Belediyeler", "Belediye memur ve işçileri", "#c8102e", BINA, "kurum"],
+  ["k-diyanet", "Diyanet İşleri Başkanlığı", "İmam, müezzin, Kur'an kursu öğreticileri", "#00695c", BINA, "kurum"],
+  ["k-jandarma", "Jandarma Genel Komutanlığı", "Jandarma personeli", "#2e5d32", KALKAN, "kurum"],
+  ["k-sgk", "Sosyal Güvenlik Kurumu (SGK)", "SGK personeli", "#0f7a45", BINA, "kurum"],
   ["k-ptt", "PTT", "PTT personeli", "#f9a825", BINA, "kurum"],
-  ["k-tcdd", "TCDD", "Demiryolu personeli", "#b71c1c", BINA, "kurum"],
   ["k-kgm", "Karayolları Genel Müdürlüğü", "KGM memur ve işçileri", "#ef6c00", BINA, "kurum"],
   ["k-dsi", "Devlet Su İşleri (DSİ)", "DSİ memur ve işçileri", "#0277bd", BINA, "kurum"],
-  ["k-tapu", "Tapu ve Kadastro", "Tapu ve kadastro personeli", "#5d4037", BINA, "kurum"]
+  ["k-tcdd", "TCDD", "Demiryolu personeli", "#b71c1c", BINA, "kurum"],
+  ["k-tapu", "Tapu ve Kadastro", "Tapu ve kadastro personeli", "#5d4037", BINA, "kurum"],
+  ["k-iskur", "İŞKUR", "İş ve meslek danışmanları, personel", "#1b5fc1", BINA, "kurum"]
 ];
 const OGRUP = [["konu", "Konular"], ["bakanlik", "Bakanlıklar"], ["kurum", "Kurumlar"]];
 const SON_MSJ = {}; const SON_MSJ_Z = {};
@@ -945,7 +944,7 @@ function mevzuatCiz(){
   const G = MZ.gruplar.find(x => x.id === S.mGrup) || MZ.gruplar[0] || { liste: [] }, q = lowerTr((S.mAra || "").trim());
   const kaynak = q ? MZ.gruplar.flatMap(x => x.liste).filter((m, i, a) => a.findIndex(y => y.url === m.url) === i) : G.liste;
   const L = kaynak.filter(m => !q || lowerTr([m.no, m.ad, m.ozet, ...(m.konular || [])].join(" ")).includes(q));
-  $("#v-mevzuat").innerHTML = `<div class="mz-ust"><b>Bilgilendirme:</b> Özetler Memur Bülteni tarafından bilgilendirme amacıyla hazırlanmıştır, hukuki görüş değildir. Kanunların güncel ve resmî metni T.C. Cumhurbaşkanlığı Mevzuat Bilgi Sistemi'ndedir (mevzuat.gov.tr).</div>
+  $("#v-mevzuat").innerHTML = `<button type="button" data-git="profil" style="border:0;background:none;padding:4px 0 12px;font-weight:700;color:var(--navy2);font-size:15px">‹ Profil'e dön</button><div class="mz-ust"><b>Bilgilendirme:</b> Özetler Memur Bülteni tarafından bilgilendirme amacıyla hazırlanmıştır, hukuki görüş değildir. Kanunların güncel ve resmî metni T.C. Cumhurbaşkanlığı Mevzuat Bilgi Sistemi'ndedir (mevzuat.gov.tr).</div>
     <input class="in ara" id="mzAra" type="search" placeholder="Kanun adı, numarası veya konu ara (ör. izin, kıdem)" aria-label="Mevzuatta ara" value="${esc(S.mAra || "")}" style="margin-bottom:10px">
     ${q ? "" : `<div class="seg" role="group" aria-label="Mevzuat grupları">${MZ.gruplar.map(x => `<button type="button" data-mgrup="${x.id}" aria-pressed="${x.id === G.id}">${esc(x.ad)}</button>`).join("")}</div>`}
     ${L.length ? L.map(m => `<details class="mz"><summary><span class="no${m.tur === "KHK" ? " khk" : ""}">${esc(m.no)}</span><span><b>${esc(m.ad)}</b><small>${m.tur === "KHK" ? "Kanun Hükmünde Kararname" : "Kanun"}</small></span></summary>
@@ -977,6 +976,7 @@ function profilCiz(){
     <button type="button" data-kayitlar="ilan"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Kaydettiğim ilanlar<span class="say">${ki.length}</span>${ok}</button>
     ${GIZLI.size ? `<button type="button" data-gizli-ac="1"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg>Gizlediğim kullanıcılar<span class="say">${GIZLI.size}</span>${ok}</button>` : ""}</div>
     <div class="sb"><h2>Uygulama</h2></div><div class="ls">
+    <button type="button" data-git="mevzuat"><svg class="i" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 006 0zM17 7l-3 7a3 3 0 006 0z"/></svg>Mevzuat (memur ve kamu işçisi)${ok}</button>
     <button type="button" data-bilgi="hakkinda"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg>Hakkında ve kaynaklar${ok}</button>
     <a href="gizlilik.html" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg>Gizlilik ve KVKK${ok}</a>
     <button type="button" data-bilgi="sartlar"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>Kullanım şartları${ok}</button>
@@ -1115,7 +1115,8 @@ function git(v, gecmis = true){
   if (!UST[v]) v = "haber";
   S.git = v;
   $$(".view").forEach(s => s.hidden = s.id !== "v-" + v);
-  $$(".bnav [data-git]").forEach(b => b.dataset.git === v ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  const nv = v === "mevzuat" ? "profil" : v;
+  $$(".bnav [data-git]").forEach(b => b.dataset.git === nv ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
   $("#sdBand").hidden = v !== "haber"; $("#katBar").hidden = v !== "haber";
   $("#baslik").textContent = UST[v][0]; $("#altBaslik").textContent = UST[v][1];
   if (v === "haber") haberCiz(); else if (v === "ilan") ilanCiz(); else if (v === "sohbet") sohbetCiz(); else if (v === "mevzuat") mevzuatCiz(); else profilCiz();
