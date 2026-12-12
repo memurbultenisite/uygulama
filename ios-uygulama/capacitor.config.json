@@ -4,10 +4,23 @@
   "webDir": "www",
   "server": {
     "url": "https://app.memurbulteni.net",
-    "allowNavigation": ["app.memurbulteni.net", "*.memurbulteni.net"]
+    "allowNavigation": [
+      "app.memurbulteni.net",
+      "*.memurbulteni.net"
+    ]
   },
   "ios": {
     "contentInset": "never",
-    "backgroundColor": "#0b2350"
+    "backgroundColor": "#0b2350",
+    "appendUserAgent": "MemurBulteniApp"
+  },
+  "plugins": {
+    "FirebaseAuthentication": {
+      "skipNativeAuth": true,
+      "providers": [
+        "google.com",
+        "apple.com"
+      ]
+    }
   }
 }

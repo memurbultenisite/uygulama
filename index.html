@@ -303,6 +303,8 @@ main.wrap{padding:14px 14px 30px}
 .secim button.kirmizi{color:var(--bad);border-color:#f3c1c9}
 .g-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px;color:var(--ink)}
 .g-btn svg{width:20px;height:20px}
+.a-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;border-radius:12px;border:0;background:#000;color:#fff;font-weight:700;font-size:15px}
+.a-btn svg{width:20px;height:20px}
 .yk{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
 .yk .m{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);border-radius:10px;padding:8px 10px;margin:8px 0}
 .yk .a{display:flex;gap:6px;flex-wrap:wrap}
@@ -665,18 +667,52 @@ async function oturumDegisti(u){
   if (YOR_HABER) yorumCiz();
   if (ODA) yazCiz();
 }
-async function girisYap(){
+/* iPhone uygulamasında (Capacitor) giriş, telefonun kendi Google/Apple penceresiyle yapılır */
+const NATIVE = () => !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform());
+const FBA = () => window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.FirebaseAuthentication;
+const APPLE_LOGO = '<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:#fff"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.8-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>';
+async function nativeKimlik(saglayici){
+  const { A } = await fbYukle(); const P = FBA();
+  if (!P) throw Object.assign(new Error("eklenti yok"), { code: "native/eklenti-yok" });
+  if (saglayici === "apple") {
+    const r = await P.signInWithApple({ skipNativeAuth: true });
+    return new A.OAuthProvider("apple.com").credential({ idToken: r.credential.idToken, rawNonce: r.credential.nonce });
+  }
+  const r = await P.signInWithGoogle({ skipNativeAuth: true });
+  return A.GoogleAuthProvider.credential(r.credential.idToken, r.credential.accessToken);
+}
+const iptalMi = e => /cancel|iptal|1001|12501/i.test(String((e && (e.code || "")) + " " + (e && e.message || "")));
+function girisSec(){
+  altAc("Giriş yap", `<p style="margin:0 0 14px;color:var(--muted);font-size:14px">Sadece Sohbet'te ve yorumlarda yazmak için gerekir.</p>
+    <button type="button" class="a-btn" data-giris-ile="apple">${APPLE_LOGO}Apple ile giriş yap</button>
+    <button type="button" class="g-btn" style="margin-top:10px" data-giris-ile="google">${G_LOGO}Google ile giriş yap</button>`);
+}
+async function girisYap(saglayici){
+  if (NATIVE() && !saglayici) { girisSec(); return; }
   const { auth, A } = await fbYukle();
-  const p = new A.GoogleAuthProvider(); p.setCustomParameters({ prompt: "select_account" });
-  try { await A.signInWithPopup(auth, p); }
-  catch (e) {
-    if (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment") { await A.signInWithRedirect(auth, p); return; }
-    if (e.code === "auth/popup-closed-by-user" || e.code === "auth/cancelled-popup-request") return;
-    if (e.code === "auth/unauthorized-domain") { toast("Bu adreste giriş henüz açık değil."); return; }
-    toast("Giriş yapılamadı (" + (e.code || "hata") + ")"); return;
+  if (NATIVE()) {
+    if (!$("#alt").hidden) altKapat();
+    try { await A.signInWithCredential(auth, await nativeKimlik(saglayici)); }
+    catch (e) { if (iptalMi(e)) return; console.error(e); toast("Giriş yapılamadı (" + (e.code || e.message || "hata") + ")"); return; }
+  } else {
+    const p = new A.GoogleAuthProvider(); p.setCustomParameters({ prompt: "select_account" });
+    try { await A.signInWithPopup(auth, p); }
+    catch (e) {
+      if (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment") { await A.signInWithRedirect(auth, p); return; }
+      if (e.code === "auth/popup-closed-by-user" || e.code === "auth/cancelled-popup-request") return;
+      if (e.code === "auth/unauthorized-domain") { toast("Bu adreste giriş henüz açık değil."); return; }
+      toast("Giriş yapılamadı (" + (e.code || "hata") + ")"); return;
+    }
   }
   await fbYukle();
   if (!OT.profil) profilForm(); else toast("Hoş geldin, " + OT.profil.rumuz);
+}
+async function yenidenDogrula(){
+  const { auth, A } = await fbYukle();
+  if (NATIVE()) {
+    const pid = (auth.currentUser.providerData[0] || {}).providerId;
+    await A.reauthenticateWithCredential(auth.currentUser, await nativeKimlik(pid === "apple.com" ? "apple" : "google"));
+  } else await A.reauthenticateWithPopup(auth.currentUser, new A.GoogleAuthProvider());
 }
 async function cikisYap(){ const { auth, A } = await fbYukle(); await A.signOut(auth); toast("Çıkış yaptın"); }
 const rumuzAnahtar = r => lowerTr(r.normalize("NFC")).replace(/\s+/g, " ").trim();
@@ -732,7 +768,7 @@ function saatYaz(ms){ const d = new Date(ms); return String(d.getHours()).padSta
 function gunYaz(ms){ const d = new Date(ms), iso = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); const g = gunFark(iso); return g === 0 ? "Bugün" : g === -1 ? "Dün" : trTarih(iso); }
 function odaSatir(o){ const s = SON_MSJ[o[0]]; return `<button type="button" class="oda tik" data-oda="${o[0]}"><span class="th" style="--kc:${o[3]}"><svg viewBox="0 0 24 24">${o[4]}</svg></span><span class="og"><b>${esc(o[1])}</b><span class="son">${s ? esc(s.rumuz) + ": " + esc(s.metin) : esc(o[2])}</span></span>${ok.replace('class="i ok"', 'class="i ok2"')}</button>`; }
 function sohbetCiz(){
-  const kim = !OT.hazir ? "" : !OT.user ? `<button type="button" class="btn" data-giris="1" style="margin-top:14px">Yazmak için Google ile giriş yap</button>`
+  const kim = !OT.hazir ? "" : !OT.user ? `<button type="button" class="btn" data-giris="1" style="margin-top:14px">${NATIVE() ? "Yazmak için giriş yap" : "Yazmak için Google ile giriş yap"}</button>`
     : !OT.profil ? `<button type="button" class="btn" data-profil-form="1" style="margin-top:14px">Rumuzunu seç ve yazmaya başla</button>`
     : `<p style="margin:12px 0 0;font-size:14px;opacity:.9;position:relative;z-index:1">Sohbette <b>${esc(OT.profil.rumuz)}</b> olarak görünüyorsun.</p>`;
   const bolum = (bas, g) => `<div class="sb"><h2>${bas}</h2></div>${ODALAR.filter(o => o[5] === g).map(odaSatir).join("")}`;
@@ -795,7 +831,7 @@ function msjCiz(){
 function yazCiz(){
   const y = $("#yaz");
   if (!OT.hazir) { y.innerHTML = '<div class="yaz-not">Bağlanıyor…</div>'; return; }
-  if (!OT.user) { y.innerHTML = `<div class="yaz-i"><button type="button" class="btn" data-giris="1">Yazmak için Google ile giriş yap</button></div>`; return; }
+  if (!OT.user) { y.innerHTML = `<div class="yaz-i"><button type="button" class="btn" data-giris="1">${NATIVE() ? "Yazmak için giriş yap" : "Yazmak için Google ile giriş yap"}</button></div>`; return; }
   if (!OT.profil) { y.innerHTML = `<div class="yaz-i"><button type="button" class="btn" data-profil-form="1">Yazmak için rumuzunu seç</button></div>`; return; }
   if (OT.engelli) { y.innerHTML = '<div class="yaz-not">Kurallara uyulmadığı için hesabının mesaj yazması kapatıldı.</div>'; return; }
   y.innerHTML = `<div class="yaz-i"><textarea id="yazIn" rows="1" maxlength="500" placeholder="${esc(OT.profil.rumuz)} olarak yaz…" aria-label="Mesaj"></textarea><button type="button" class="gon" id="yazGon" aria-label="Gönder" disabled><svg class="i" viewBox="0 0 24 24"><path d="M4 12l16-8-6 16-2.5-6.5z"/></svg></button></div><div class="say" id="yazSay"></div>`;
@@ -893,7 +929,7 @@ function yorumCiz(){
   const yan = {}; L.filter(m => m.ust).sort((a, b) => a.ms - b.ms).forEach(m => (yan[m.ust] = yan[m.ust] || []).push(m));
   let yazK;
   if (!OT.hazir) yazK = `<div class="yr-yaz"><div class="bos" style="padding:6px">Bağlanıyor…</div></div>`;
-  else if (!OT.user) yazK = `<div class="yr-yaz"><button type="button" class="btn" data-giris="1">Yorum yazmak için Google ile giriş yap</button></div>`;
+  else if (!OT.user) yazK = `<div class="yr-yaz"><button type="button" class="btn" data-giris="1">${NATIVE() ? "Yorum yazmak için giriş yap" : "Yorum yazmak için Google ile giriş yap"}</button></div>`;
   else if (!OT.profil) yazK = `<div class="yr-yaz"><button type="button" class="btn" data-profil-form="1">Yorum yazmak için rumuzunu seç</button></div>`;
   else if (OT.engelli) yazK = `<div class="yr-yaz"><div class="bos" style="padding:6px">Kurallara uyulmadığı için hesabının yazması kapatıldı.</div></div>`;
   else yazK = `<div class="yr-yaz">${YANIT ? `<div class="yr-hedef">↳ ${esc(YANIT.rumuz)} adlı kişiye yanıt veriyorsun <button type="button" data-yanit-iptal="1">Vazgeç</button></div>` : ""}<textarea id="yrIn" maxlength="500" placeholder="${esc(OT.profil.rumuz)} olarak yorum yaz…" aria-label="Yorum"></textarea><div class="ya"><small>Saygılı ol; küfür, kişisel bilgi ve bağlantı paylaşılamaz.</small><button type="button" class="btn" id="yrGon">Gönder</button></div></div>`;
@@ -954,11 +990,11 @@ function profilCiz(){
   let h;
   if (!OT.hazir && oku("mb2-oturum", 0)) h = `<div class="card"><div class="bos" style="padding:10px">Hesabın yükleniyor…</div></div>`;
   else if (OT.user && OT.profil) h = `<div class="card"><div class="pk">${avatar(OT.profil.rumuz)}<div style="flex:1;min-width:0"><b>${esc(OT.profil.rumuz)}</b><small>${esc([OT.profil.unvan, OT.profil.il].filter(Boolean).join(" · ") || "Memur Bülteni okuru")}</small></div></div>
-      <p style="font-size:12px;color:var(--muted);margin:10px 0 0">Google hesabı: ${esc(OT.user.email || "")} · sadece sen görürsün</p>
+      <p style="font-size:12px;color:var(--muted);margin:10px 0 0">${(OT.user.providerData[0] || {}).providerId === "apple.com" ? "Apple hesabı" : "Google hesabı"}: ${esc(OT.user.email || "gizli e-posta")} · sadece sen görürsün</p>
       <button type="button" class="btn ik2" style="margin-top:12px" data-profil-form="1">Profili düzenle</button></div>`;
   else if (OT.user) h = `<div class="card"><b>Rumuzunu seç</b><p style="margin:4px 0 12px;color:var(--muted);font-size:14px">Giriş yaptın. Sohbette görünecek rumuzunu seçmen yeterli.</p><button type="button" class="btn" data-profil-form="1">Rumuz seç</button></div>`;
   else h = `<div class="card"><div class="pk"><span class="av" style="background:#c7cfdd"><svg class="i" viewBox="0 0 24 24" style="stroke:#fff;width:30px;height:30px"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span><div><b>Profil oluştur</b><small>Zorunlu değil. Sadece Sohbet'te yazmak için gerekir.</small></div></div>
-      <button type="button" class="g-btn" style="margin-top:14px" data-giris="1">${G_LOGO}Google ile giriş yap</button></div>`;
+      ${NATIVE() ? `<button type="button" class="a-btn" style="margin-top:14px" data-giris-ile="apple">${APPLE_LOGO}Apple ile giriş yap</button>` : ""}<button type="button" class="g-btn" style="margin-top:${NATIVE() ? 10 : 14}px" data-giris-ile="google">${G_LOGO}Google ile giriş yap</button></div>`;
   if (OT.yonetici) h += `<div class="sb"><h2>Yönetim</h2></div><div class="ls"><button type="button" data-yonetim="1"><svg class="i" viewBox="0 0 24 24"><path d="M5 21V4h11l-1.5 4L16 12H5"/></svg>Bildirilen mesaj ve yorumlar${ok}</button></div>`;
   h += `<div class="sb"><h2>Kaydettiklerim</h2></div><div class="ls">
     <button type="button" data-kayitlar="haber"><svg class="i" viewBox="0 0 24 24"><path d="M6 4h12v17l-6-4-6 4z"/></svg>Kaydettiğim haberler<span class="say">${kh.length}</span>${ok}</button>
@@ -1029,7 +1065,7 @@ async function hesapSil(){
       if (OT.profil && OT.profil.rumuzAnahtar) await F.deleteDoc(F.doc(db, "rumuzlar", OT.profil.rumuzAnahtar)).catch(() => {});
       await F.deleteDoc(F.doc(db, "kullanicilar", uid)).catch(() => {});
       try { await A.deleteUser(auth.currentUser); }
-      catch (x) { if (x.code === "auth/requires-recent-login") { await A.reauthenticateWithPopup(auth.currentUser, new A.GoogleAuthProvider()); await A.deleteUser(auth.currentUser); } else throw x; }
+      catch (x) { if (x.code === "auth/requires-recent-login") { await yenidenDogrula(); await A.deleteUser(auth.currentUser); } else throw x; }
       altKapat(); toast("Hesabın, mesajların ve yorumların silindi");
     } catch (x) { btn.disabled = false; btn.textContent = "Tekrar dene"; toast("Silme tamamlanamadı. Tekrar dene ya da bize yaz."); }
   };
@@ -1123,6 +1159,7 @@ document.addEventListener("click", e => {
   const bi = t.closest("[data-bilgi]"); if (bi) { const b = BILGI[bi.dataset.bilgi]; altAc(b[0], b[1]); return; }
   const ka = t.closest("[data-kayitlar]"); if (ka) { kayitlarAc(ka.dataset.kayitlar); return; }
   if (t.closest("[data-giris]")) { girisYap(); return; }
+  const gi = t.closest("[data-giris-ile]"); if (gi) { girisYap(NATIVE() ? gi.dataset.girisIle : undefined); return; }
   if (t.closest("[data-cikis]")) { cikisYap(); return; }
   if (t.closest("[data-hesap-sil]")) { hesapSil(); return; }
   if (t.closest("[data-yonetim]")) { yonetimAc(); return; }
