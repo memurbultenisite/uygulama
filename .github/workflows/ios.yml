@@ -31,11 +31,17 @@ jobs:
           xcodebuild -version
 
       - name: Capacitor kur
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: iOS projesini oluştur
         run: |
-          npx cap add ios
+          npx cap add ios || true
+          # iOS 15 ve Google giriş eklentisi
+          sed -i '' "s/platform :ios, '[0-9.]*'/platform :ios, '15.0'/" ios/App/Podfile
+          perl -i -pe 's/^(\s*)capacitor_pods\s*$/$1capacitor_pods\n$1pod "CapacitorFirebaseAuthentication\/Google", :path => "..\/..\/node_modules\/\@capacitor-firebase\/authentication"\n/' ios/App/Podfile
+          cat ios/App/Podfile
+          cp GoogleService-Info.plist ios/App/App/
+          ruby proje-ayarla.rb
           npx cap sync ios
 
       - name: Simge, ad ve ayarlar
@@ -49,6 +55,13 @@ jobs:
           P=ios/App/App/Info.plist
           /usr/libexec/PlistBuddy -c "Set :CFBundleDisplayName Memur Bülteni" $P
           /usr/libexec/PlistBuddy -c "Add :ITSAppUsesNonExemptEncryption bool false" $P || true
+          # Google girişinin uygulamaya geri dönmesi için URL şeması
+          RCID=$(/usr/libexec/PlistBuddy -c "Print :REVERSED_CLIENT_ID" GoogleService-Info.plist)
+          /usr/libexec/PlistBuddy -c "Delete :CFBundleURLTypes" $P || true
+          /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes array" $P
+          /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0 dict" $P
+          /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes array" $P
+          /usr/libexec/PlistBuddy -c "Add :CFBundleURLTypes:0:CFBundleURLSchemes:0 string $RCID" $P
           /usr/libexec/PlistBuddy -c "Delete :UISupportedInterfaceOrientations" $P || true
           /usr/libexec/PlistBuddy -c "Add :UISupportedInterfaceOrientations array" $P
           /usr/libexec/PlistBuddy -c "Add :UISupportedInterfaceOrientations:0 string UIInterfaceOrientationPortrait" $P
