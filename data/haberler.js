@@ -109,19 +109,6 @@ window.MB_HABERLER = {
    "gorsel": "data/ig/18242286028319414.jpg"
   },
   {
-   "id": "ig_18660938674016836",
-   "tarih": "2026-12-11",
-   "saat": "21:14",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "Memur Bülteni paylaşımı",
-   "ozet": "",
-   "metin": "",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0WRDFRcGK/",
-   "gorsel": "data/ig/18660938674016836.jpg"
-  },
-  {
    "id": "ig_17881886268634548",
    "tarih": "2026-12-11",
    "saat": "21:09",
@@ -264,19 +251,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzxHiMgvTf/",
    "gorsel": "data/ig/18101639762673125.jpg"
-  },
-  {
-   "id": "ig_18155527828555449",
-   "tarih": "2026-12-11",
-   "saat": "15:10",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "Memur Bülteni paylaşımı",
-   "ozet": "",
-   "metin": "",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgzsqaWCEQD/",
-   "gorsel": "data/ig/18155527828555449.jpg"
   },
   {
    "id": "ig_17969645985228286",
@@ -786,6 +760,32 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgnkaGPAr2p/",
    "gorsel": "data/ig/18016930892761590.jpg"
+  },
+  {
+   "id": "ig_18188200189427214",
+   "tarih": "2026-12-06",
+   "saat": "21:49",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ 50 İŞÇİ ALACAK!",
+   "ozet": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş. bünyesinde 50 şehir içi otobüs şoförü istihdam edilecek.",
+   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ Kadın ve erkek adaylar başvurabilecek.\n▪️ En az 3 yıl mesleki deneyim şartı bulunuyor.\n▪️ İlanda KPSS şartı belirtilmedi.\n\n📌 MALİ VE SOSYAL HAKLAR\n\n▪️ Asgari ücretin üzerinde maaş\n▪️ Ramazan ve Kurban Bayramı ikramiyesi\n▪️ Banka promosyonu\n▪️ Sendikal haklar\n▪️ Kıdeme bağlı ücret farkı\n▪️ Eğitim, evlilik, ölüm ve çocuk yardımı\n\n📌 BAŞVURU BİLGİLERİ\n\nSon başvuru: 19 Aralık 2026\n\nAdres: Sümer Mahallesi, Çal Caddesi, No:59 Merkezefendi/Denizli.\n\nTelefon: 0258 371 31 70\n\nMülakat tarihi başvuruların ardından belirlenecek.\n\nKaynak: İŞKUR\n\nİlanı kaydetmeyi ve iş arayan yakınlarınızla paylaşmayı unutmayın.\n\nHangi ilde işçi alımı yapılmasını bekliyorsunuz?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DgniVyMgveV/",
+   "gorsel": "data/ig/18188200189427214.jpg"
+  },
+  {
+   "id": "ig_18020244476751205",
+   "tarih": "2026-12-06",
+   "saat": "20:19",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "BELEDİYEYE KPSS ŞARTI OLMADAN ÇOCUK GELİŞİMCİSİ VE OKUL ÖNCESİ ÖĞRETMENİ ALINACAK!",
+   "ozet": "Antalya Kemer Belediyesi Personel Ltd. Şti. bünyesinde toplam 5 personel alımı yapılacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 4 Çocuk Gelişimcisi\n▪️ 1 Okul Öncesi Öğretmeni\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını tamamlamış olmak.\n▪️ İlgili bölümlerden mezun olmak.\n▪️ Kemer ilçesinde ikamet etmek.\n▪️ Güvenlik soruşturması ve arşiv araştırması olumlu olmak.\n▪️ Erkek adaylar için askerlikle ilişiği bulunmamak.\n▪️ Göreve engel sağlık sorunu bulunmamak.\n▪️ Emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak.\n\nİlan formunda KPSS ve deneyim şartı belirtilmemiştir.\n\n📌 GEREKLİ BELGELER\n\n▪️ Kimlik fotokopisi\n▪️ İkametgâh belgesi\n▪️ Adli sicil kaydı\n▪️ Mezuniyet belgesi\n▪️ Sağlık raporu\n▪️ Son 6 ay içerisinde çekilmiş 5 adet fotoğraf\n\n📌 BAŞVURU TAKVİMİ\n\nSon başvuru: 7 Aralık 2026\nMülakat: 8 Aralık 2026\nMülakat saati: 10.00–16.00\n\nBaşvurular Merkez Mahallesi, Yalı Caddesi No:1 Kemer/Antalya adresine şahsen yapılacak.\n\nKaynak: Kurum dışı kamu işçi alımı ilan formu.\n\nSiz hangi bölümden personel alımı bekliyorsunuz?\n\nGönderiyi kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DgnYDk7gis4/",
+   "gorsel": "data/ig/18020244476751205.jpg"
   },
   {
    "id": "x6",
