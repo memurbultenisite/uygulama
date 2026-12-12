@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18366650089218388",
+   "tarih": "2026-12-12",
+   "saat": "20:08",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
+   "ozet": "Paylaşılan ilan formlarına göre Çankaya Belediyesi Personel A.Ş., 14 farklı meslek dalında 21 daimi işçi alacak.",
+   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ KPSS şartı ilanlarda bulunmuyor.\n▪️ İstihdam türü: Daimi belediye şirketi işçisi.\n▪️ Mezuniyet ve mesleki belge şartları pozisyona göre değişiyor.\n▪️ B sınıfı ehliyet gerekiyor.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ 8–17 Aralık 2026\n▪️ Saat 09.00–17.00\n▪️ Hafta sonları başvuru alınmayacak.\n\n📌 BAŞVURU ADRESİ\n\nSancak Mahallesi, 516. Sokak, No: 2, Çankaya/Ankara.\n\nBaşvurular şahsen yapılacak.\n\nİletişim: 0312 458 89 77\n\nAdayların başvuru öncesinde ilan şartlarını İŞKUR ve ilgili kurum üzerinden kontrol etmeleri öneriliyor.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi meslek dalında alım bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg2zjkjEQnL/",
+   "gorsel": "data/ig/18366650089218388.jpg"
+  },
+  {
    "id": "ig_18001865862111057",
    "tarih": "2026-12-12",
    "saat": "13:44",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgniVyMgveV/",
    "gorsel": "data/ig/18188200189427214.jpg"
-  },
-  {
-   "id": "ig_18020244476751205",
-   "tarih": "2026-12-06",
-   "saat": "20:19",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BELEDİYEYE KPSS ŞARTI OLMADAN ÇOCUK GELİŞİMCİSİ VE OKUL ÖNCESİ ÖĞRETMENİ ALINACAK!",
-   "ozet": "Antalya Kemer Belediyesi Personel Ltd. Şti. bünyesinde toplam 5 personel alımı yapılacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 4 Çocuk Gelişimcisi\n▪️ 1 Okul Öncesi Öğretmeni\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını tamamlamış olmak.\n▪️ İlgili bölümlerden mezun olmak.\n▪️ Kemer ilçesinde ikamet etmek.\n▪️ Güvenlik soruşturması ve arşiv araştırması olumlu olmak.\n▪️ Erkek adaylar için askerlikle ilişiği bulunmamak.\n▪️ Göreve engel sağlık sorunu bulunmamak.\n▪️ Emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak.\n\nİlan formunda KPSS ve deneyim şartı belirtilmemiştir.\n\n📌 GEREKLİ BELGELER\n\n▪️ Kimlik fotokopisi\n▪️ İkametgâh belgesi\n▪️ Adli sicil kaydı\n▪️ Mezuniyet belgesi\n▪️ Sağlık raporu\n▪️ Son 6 ay içerisinde çekilmiş 5 adet fotoğraf\n\n📌 BAŞVURU TAKVİMİ\n\nSon başvuru: 7 Aralık 2026\nMülakat: 8 Aralık 2026\nMülakat saati: 10.00–16.00\n\nBaşvurular Merkez Mahallesi, Yalı Caddesi No:1 Kemer/Antalya adresine şahsen yapılacak.\n\nKaynak: Kurum dışı kamu işçi alımı ilan formu.\n\nSiz hangi bölümden personel alımı bekliyorsunuz?\n\nGönderiyi kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnYDk7gis4/",
-   "gorsel": "data/ig/18020244476751205.jpg"
   },
   {
    "id": "x6",

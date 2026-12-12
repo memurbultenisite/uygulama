@@ -37,6 +37,22 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18366650089218388",
+   "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
+   "kurum": "",
+   "il": "Ankara",
+   "puan": [],
+   "enAz": null,
+   "kont": 21,
+   "yer": "İŞKUR",
+   "son": "2026-12-17",
+   "yayin": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg2zjkjEQnL/",
+   "kaynak": "https://www.instagram.com/p/Dg2zjkjEQnL/",
+   "haber": "ig_18366650089218388",
+   "ig": true
+  },
+  {
    "id": "ig_18188200189427214",
    "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ 50 İŞÇİ ALACAK!",
    "kurum": "",
