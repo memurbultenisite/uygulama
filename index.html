@@ -1148,7 +1148,7 @@ document.addEventListener("keydown", e => { if (e.key !== "Escape") return; if (
 /* ---------- iPhone: ana ekrana ekle bandı ---------- */
 (function(){
   const ua = navigator.userAgent, ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  const kurulu = window.navigator.standalone === true || matchMedia("(display-mode: standalone)").matches;
+  const kurulu = window.navigator.standalone === true || matchMedia("(display-mode: standalone)").matches || !!(window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()) || /MemurBulteniApp/.test(ua);
   if (!ios || kurulu || oku("mb2-ios-kapat", 0) > Date.now()) return;
   const safari = !/crios|fxios|edgios|opios|instagram|fban|fbav|twitter/i.test(ua);
   const paylas = '<svg class="pi" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M6 11H5v10h14V11h-1"/></svg>';
