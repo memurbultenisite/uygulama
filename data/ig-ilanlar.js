@@ -202,6 +202,22 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18245394925316467",
+   "baslik": "KAYMAKAMLIK BÜNYESİNDE 37 PERSONEL ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "Adıyaman",
+   "puan": [],
+   "enAz": null,
+   "kont": 37,
+   "yer": "İŞKUR",
+   "son": "2027-01-04",
+   "yayin": "2026-12-12",
+   "url": "https://www.instagram.com/p/Dg2E1VhgiWR/",
+   "kaynak": "https://www.instagram.com/p/Dg2E1VhgiWR/",
+   "haber": "ig_18245394925316467",
+   "ig": true
+  },
+  {
    "id": "ig_18348784162276652",
    "baslik": "BURSA TEKNİK ÜNİVERSİTESİ LİSE MEZUNU MÜLAKATSIZ PERSONEL ALACAK!",
    "kurum": "",

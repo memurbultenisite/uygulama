@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18245394925316467",
+   "tarih": "2026-12-12",
+   "saat": "13:20",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "KAYMAKAMLIK BÜNYESİNDE 37 PERSONEL ALIMI YAPILACAK!",
+   "ozet": "Adıyaman Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı, VEFA ve ADEM projeleri kapsamında 37 geçici personel alacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 35 Temizlik Görevlisi\n▪️ 1 Eğitici\n▪️ 1 Koordinatör\n\n📌 TEMİZLİK GÖREVLİSİ\n\n▪️ KPSS şartı yok.\n▪️ En az lise mezunu olmak.\n▪️ 21 yaşını bitirmiş ve 50 yaşından gün almamış olmak.\n▪️ Erkek adaylar için B sınıfı ehliyet ve aktif araç kullanma şartı bulunuyor.\n▪️ İlgili bakım ve sağlık alanlarından mezun olanlara veya ilgili MEB onaylı sertifikası bulunanlara öncelik verilebilecek.\n\n📌 EĞİTİCİ VE KOORDİNATÖR\n\n▪️ En az 60 KPSS P3 puanı.\n▪️ İlgili alanlardan lisans mezunu olmak.\n▪️ 18 yaşını bitirmiş ve 50 yaşından gün almamış olmak.\n\n📌 İKAMET ŞARTI\n\nİlan tarihi itibarıyla son 6 aydır Kahta ilçesinde ikamet etmek gerekiyor.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Bitiş: 18 Aralık 2026\n▪️ Mülakat: 24 Aralık 2026\n▪️ Çalışma dönemi: 4 Ocak – 31 Aralık 2027\n\n📌 MÜLAKAT SAATLERİ\n\n▪️ Temizlik görevlisi: 09.00\n▪️ Koordinatör: 15.00\n▪️ Eğitici: 15.30\n\n📌 BAŞVURU ADRESİ\n\nKahta Sosyal Yardımlaşma ve Dayanışma Vakfı\n\nMenderes Mahallesi, 9002. Sokak, No: 1-B/2, Kahta/Adıyaman.\n\nİletişim: 0416 725 50 72\n\nKaynak: İŞKUR Kurum Dışı Kamu İşçi Alım İlanları.\n\nBaşvuru öncesinde resmî ilandaki tüm şartları ve gerekli belgeleri inceleyiniz.\n\nGönderiyi kaydetmeyi ve başvuru yapabilecek yakınlarınızla paylaşmayı unutmayın.\n\nSiz hangi kadroya başvurmayı düşünüyorsunuz?\n\nKamu personeli ve işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg2E1VhgiWR/",
+   "gorsel": "data/ig/18245394925316467.jpg"
+  },
+  {
+   "id": "ig_18030653216943056",
+   "tarih": "2026-12-12",
+   "saat": "13:12",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "MHP’DEN POLİS, JANDARMA VE SAHİL GÜVENLİK PERSONELİ İÇİN EŞİT MAAŞ ÇAĞRISI!",
+   "ozet": "MHP Gaziantep Milletvekili Sermet Atay, TBMM Genel Kurulunda kolluk kuvvetlerinin özlük haklarının iyileştirilmesini istedi.",
+   "metin": "📌 GÜNDEME GETİRİLEN TALEPLER\n\n▪️ Eşit işe eşit ücret.\n▪️ Yeni Kolluk Kuvvetleri Kanunu.\n▪️ Fazla mesai ücretlerinin düzenlenmesi.\n▪️ Çalışma saatlerinin iyileştirilmesi.\n▪️ Barınma ve lojman imkânlarının artırılması.\n▪️ Görevde yükselme ve dinlenme haklarının düzenlenmesi.\n\nHenüz yasalaşmış bir düzenleme bulunmuyor.\n\nKaynak: TBMM, 9 Aralık 2026.\nGörsel temsilidir.\n\nSizce kolluk personelinin öncelikli sorunu nedir?\n\nGönderiyi kaydedin, çalışma arkadaşlarınızla paylaşın.\n\nKolluk kuvvetlerinin özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg2D3LXx273/",
+   "gorsel": "data/ig/18030653216943056.jpg"
+  },
+  {
    "id": "ig_18386798218236813",
    "tarih": "2026-12-12",
    "saat": "10:07",
@@ -760,32 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgniVyMgveV/",
    "gorsel": "data/ig/18188200189427214.jpg"
-  },
-  {
-   "id": "ig_18020244476751205",
-   "tarih": "2026-12-06",
-   "saat": "20:19",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BELEDİYEYE KPSS ŞARTI OLMADAN ÇOCUK GELİŞİMCİSİ VE OKUL ÖNCESİ ÖĞRETMENİ ALINACAK!",
-   "ozet": "Antalya Kemer Belediyesi Personel Ltd. Şti. bünyesinde toplam 5 personel alımı yapılacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 4 Çocuk Gelişimcisi\n▪️ 1 Okul Öncesi Öğretmeni\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını tamamlamış olmak.\n▪️ İlgili bölümlerden mezun olmak.\n▪️ Kemer ilçesinde ikamet etmek.\n▪️ Güvenlik soruşturması ve arşiv araştırması olumlu olmak.\n▪️ Erkek adaylar için askerlikle ilişiği bulunmamak.\n▪️ Göreve engel sağlık sorunu bulunmamak.\n▪️ Emeklilik, yaşlılık veya malullük aylığı almaya hak kazanmamış olmak.\n\nİlan formunda KPSS ve deneyim şartı belirtilmemiştir.\n\n📌 GEREKLİ BELGELER\n\n▪️ Kimlik fotokopisi\n▪️ İkametgâh belgesi\n▪️ Adli sicil kaydı\n▪️ Mezuniyet belgesi\n▪️ Sağlık raporu\n▪️ Son 6 ay içerisinde çekilmiş 5 adet fotoğraf\n\n📌 BAŞVURU TAKVİMİ\n\nSon başvuru: 7 Aralık 2026\nMülakat: 8 Aralık 2026\nMülakat saati: 10.00–16.00\n\nBaşvurular Merkez Mahallesi, Yalı Caddesi No:1 Kemer/Antalya adresine şahsen yapılacak.\n\nKaynak: Kurum dışı kamu işçi alımı ilan formu.\n\nSiz hangi bölümden personel alımı bekliyorsunuz?\n\nGönderiyi kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnYDk7gis4/",
-   "gorsel": "data/ig/18020244476751205.jpg"
-  },
-  {
-   "id": "ig_17958456135337907",
-   "tarih": "2026-12-06",
-   "saat": "20:10",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BALIKESİR HAVRAN SYDV PERSONEL ALIMI YAPACAK!",
-   "ozet": "Havran Sosyal Yardımlaşma ve Dayanışma Vakfı, SODAM projesi kapsamında asgari KPSS puanı şartı aramadan 3 geçici personel alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 1 Eğitmen\n▪️ 1 Koordinatör\n▪️ 1 Temizlik Görevlisi\n\n📌 EĞİTMEN VE KOORDİNATÖR ALIMINA BAŞVURABİLECEK MEZUNLAR\n\n▪️ Çocuk Gelişimi\n▪️ Psikoloji\n▪️ Psikolojik Danışmanlık ve Rehberlik\n▪️ Sosyoloji\n▪️ Sosyal Hizmetler\n▪️ Eğitim fakültesi\n▪️ Fen-Edebiyat fakültesi (formasyon şartıyla)\n\n📌 GENEL BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını tamamlamış, 50 yaşını doldurmamış olmak.\n▪️ Havran ilçesinde ikamet etmek.\n▪️ Medeni haklarını kullanabilmek.\n▪️ Kamu haklarından mahrum olmamak.\n▪️ Adli sicil kaydı temiz olmak.\n▪️ Görevini yapmaya engel sağlık sorunu bulunmamak.\n\nEğitmen ve koordinatör alımında sosyal proje deneyimi tercih sebebidir. Ayrıca ehliyet fotokopisi ve varsa KPSS sonuç belgesi istenmektedir.\n\n📌 BAŞVURU BİLGİLERİ\n\nBaşvuru tarihleri: 3–11 Aralık 2026\nBaşvuru şekli: Şahsen\nMülakat: 15 Aralık 2026, saat 14.00\nMülakat yeri: Havran Kaymakamlığı\nBaşvuru adresi: Yeni Mahallesi, Sakarya Caddesi No: 37, Havran/Balıkesir\n\nEğitmen ve koordinatörlerin çalışma süresi 1 Ocak–31 Aralık 2027 olarak belirlenmiştir.\n\nKaynak: İŞKUR Kurum Dışı Kamu İşçi Alım İlanı\n\nGönderiyi kaydetmeyi ve başvuru yapabilecek kişilerle paylaşmayı unutmayın.\n\nSiz hangi bölümden mezunsunuz?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnXBh6AtJ5/",
-   "gorsel": "data/ig/17958456135337907.jpg"
   },
   {
    "id": "x6",
