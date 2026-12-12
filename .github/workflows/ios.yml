@@ -43,7 +43,8 @@ jobs:
           cp GoogleService-Info.plist ios/App/App/
           ruby proje-ayarla.rb
           npx cap copy ios
-          cd ios/App && pod install --repo-update && cd ../..
+          rm -rf ios/App/Podfile.lock ios/App/Pods
+          (cd ios/App && pod install --repo-update)
           npx cap sync ios
 
       - name: Simge, ad ve ayarlar
