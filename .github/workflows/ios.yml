@@ -54,6 +54,28 @@ jobs:
           mkdir -p ~/.appstoreconnect/private_keys
           printf '%s\n' "$ASC_KEY_P8" > ~/.appstoreconnect/private_keys/AuthKey_${ASC_KEY_ID}.p8
 
+      - name: Eski geliştirme sertifikalarını temizle
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: |
+          pip3 install --quiet --break-system-packages pyjwt cryptography requests || pip3 install --quiet pyjwt cryptography requests
+          python3 - <<'PY'
+          import os, time, jwt, requests
+          kid = os.environ["ASC_KEY_ID"]; iss = os.environ["ASC_ISSUER_ID"]
+          key = open(os.path.expanduser(f"~/.appstoreconnect/private_keys/AuthKey_{kid}.p8")).read()
+          tok = jwt.encode({"iss": iss, "iat": int(time.time()), "exp": int(time.time()) + 600, "aud": "appstoreconnect-v1"},
+                           key, algorithm="ES256", headers={"kid": kid, "typ": "JWT"})
+          h = {"Authorization": f"Bearer {tok}"}
+          r = requests.get("https://api.appstoreconnect.apple.com/v1/certificates?limit=200", headers=h)
+          r.raise_for_status()
+          for c in r.json()["data"]:
+              t = c["attributes"]["certificateType"]
+              if t in ("DEVELOPMENT", "IOS_DEVELOPMENT"):
+                  d = requests.delete(f"https://api.appstoreconnect.apple.com/v1/certificates/{c['id']}", headers=h)
+                  print("Silindi:", c["attributes"].get("name"), t, d.status_code)
+          PY
+
       - name: Derle (archive)
         env:
           ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
