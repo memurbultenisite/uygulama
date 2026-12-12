@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18386798218236813",
+   "tarih": "2026-12-12",
+   "saat": "10:07",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "DOĞAL GAZ TÜKETİM DESTEĞİ BİRİM TUTARLARINDA YÜZDE 160 ARTIŞ",
+   "ozet": "Paylaşılan Bakanlık açıklamasına göre ihtiyaç sahibi hanelere yönelik doğal gaz tüketim desteği artırıldı.",
+   "metin": "📌 YENİ DESTEK TUTARLARI\n\n▪️ En düşük aylık destek: 490 TL\n▪️ En yüksek aylık destek: 1.140 TL\n▪️ Artış oranı: %160\n\n📌 2027 YILI HEDEFLERİ\n\n▪️ Planlanan bütçe: 3,9 milyar TL\n▪️ Hedeflenen hak sahibi: 600 bin kişi\n\n📌 BAŞVURU\n\ne-Devlet üzerinden Sosyal Yardım Başvuru Hizmeti aracılığıyla başvuru yapılabiliyor.\n\nBaşvurular ilgili Sosyal Yardımlaşma ve Dayanışma Vakıflarınca değerlendiriliyor.\n\nKaynak: Paylaşılan Bakanlık açıklaması.\n\nSizce yeni destek tutarları yeterli mi?\n\nGönderiyi kaydedin ve ihtiyaç sahibi yakınlarınızla paylaşın.\n\nDoğal gaz tüketim desteği ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg1ur7_irON/",
+   "gorsel": "data/ig/18386798218236813.jpg"
+  },
+  {
    "id": "ig_18035297414686071",
    "tarih": "2026-12-12",
    "saat": "00:46",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgnXBh6AtJ5/",
    "gorsel": "data/ig/17958456135337907.jpg"
-  },
-  {
-   "id": "ig_17978481459171594",
-   "tarih": "2026-12-06",
-   "saat": "20:05",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "İBB’YE EN AZ İLKOKUL MEZUNU BÜRO GÖREVLİSİ ALIMI!",
-   "ozet": "İBB iştiraklerinden İSPER AŞ, 5 daimi büro görevlisi alımı yapacak.",
-   "metin": "📌 En az ilkokul mezunu olmak gerekiyor.\n📌 KPSS ve deneyim şartı belirtilmedi.\n📌 Çalışma yeri: İstanbul geneli.\n📌 Haftalık çalışma süresi: 45 saat.\n📌 Çalışma saatleri: 08.00–17.00.\n📌 Başvuru tarihleri: 5–7 Aralık 2026.\n📌 Başvuru adresi: kariyer.ibb.istanbul\n\nBaşvurular Genel Başvuru bölümünden yapılacak. Mülakat yeri ve zamanı adaylara mesaj veya e-posta yoluyla bildirilecek.\n\nKaynak: İSPER AŞ kurum dışı kamu işçi alımı ilan formu.\n\nİlanı kaydedin, iş arayan yakınlarınızla paylaşın.\n\nSizce belediyelerde büro görevlisi alımları artırılmalı mı?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnWce_gl2c/",
-   "gorsel": "data/ig/17978481459171594.jpg"
   },
   {
    "id": "x6",
