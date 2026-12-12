@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18001865862111057",
+   "tarih": "2026-12-12",
+   "saat": "13:44",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI KPSS ŞARTI OLMADAN UZMAN ERBAŞ ALACAK!",
+   "ozet": "2026 yılı 5. dönem uzman erbaş alımı başvuruları başladı.",
+   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ Türk vatandaşı ve erkek olmak.\n▪️ 1 Ocak 1999 ve sonrasında doğmuş olmak.\n▪️ KPSS şartı bulunmuyor.\n▪️ Askerliğini yapıyor, tamamlamış veya 7179 sayılı Kanun'un 42. maddesi kapsamında muaf olmak.\n▪️ Sağlık, boy ve kilo şartlarını karşılamak.\n▪️ Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması.\n\n📌 MEZUNİYET ŞARTLARI\n\n▪️ Piyade/Komando: En az ilköğretim.\n▪️ Genel sınıflar: En az lise.\n\n📌 SEÇİM AŞAMALARI\n\n▪️ Evrak kontrolü\n▪️ Fiziki değerlendirme\n▪️ Uygulama sınavı\n▪️ Fiziki yeterlilik testi\n▪️ Mülakat\n\nYazılı sınav yapılmayacak.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 9 Aralık 2026\n▪️ Bitiş: 28 Aralık 2026, saat 23.59\n▪️ Sınav ücreti: 250 TL\n▪️ Ödeme için belirtilen son tarih: 29 Aralık 2026, saat 23.30\n\nÖdeme tarihini resmî sistem üzerinden teyit ediniz.\n\n📌 RESMÎ BAŞVURU ADRESİ\n\nhttps://personeltemin.msb.gov.tr\n\nBaşvuru öncesinde kılavuzdaki tüm şartları inceleyiniz.\n\nGörsel temsilîdir.\n\nGönderiyi kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz de başvuru yapmayı düşünüyor musunuz?\n\nAskerî personel alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg2HmdWEf-X/",
+   "gorsel": "data/ig/18001865862111057.jpg"
+  },
+  {
    "id": "ig_18245394925316467",
    "tarih": "2026-12-12",
    "saat": "13:20",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgnkaGPAr2p/",
    "gorsel": "data/ig/18016930892761590.jpg"
-  },
-  {
-   "id": "ig_18188200189427214",
-   "tarih": "2026-12-06",
-   "saat": "21:49",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ 50 İŞÇİ ALACAK!",
-   "ozet": "Denizli Büyükşehir Belediyesi Ulaşım A.Ş. bünyesinde 50 şehir içi otobüs şoförü istihdam edilecek.",
-   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ Kadın ve erkek adaylar başvurabilecek.\n▪️ En az 3 yıl mesleki deneyim şartı bulunuyor.\n▪️ İlanda KPSS şartı belirtilmedi.\n\n📌 MALİ VE SOSYAL HAKLAR\n\n▪️ Asgari ücretin üzerinde maaş\n▪️ Ramazan ve Kurban Bayramı ikramiyesi\n▪️ Banka promosyonu\n▪️ Sendikal haklar\n▪️ Kıdeme bağlı ücret farkı\n▪️ Eğitim, evlilik, ölüm ve çocuk yardımı\n\n📌 BAŞVURU BİLGİLERİ\n\nSon başvuru: 19 Aralık 2026\n\nAdres: Sümer Mahallesi, Çal Caddesi, No:59 Merkezefendi/Denizli.\n\nTelefon: 0258 371 31 70\n\nMülakat tarihi başvuruların ardından belirlenecek.\n\nKaynak: İŞKUR\n\nİlanı kaydetmeyi ve iş arayan yakınlarınızla paylaşmayı unutmayın.\n\nHangi ilde işçi alımı yapılmasını bekliyorsunuz?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgniVyMgveV/",
-   "gorsel": "data/ig/18188200189427214.jpg"
   },
   {
    "id": "x6",
