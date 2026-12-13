@@ -19,6 +19,24 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_17910226608606158",
+   "baslik": "KPSS ŞARTLI VE ŞARTSIZ 6 PERSONEL ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "Konya",
+   "puan": [
+    "P3"
+   ],
+   "enAz": 60,
+   "kont": 6,
+   "yer": "",
+   "son": "2026-12-14",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg5I3O-glM0/",
+   "kaynak": "https://www.instagram.com/p/Dg5I3O-glM0/",
+   "haber": "ig_17910226608606158",
+   "ig": true
+  },
+  {
    "id": "ig_18132883103511841",
    "baslik": "SAĞLIK BAKANLIĞI 5 SÜREKLİ İŞÇİ ALACAK!",
    "kurum": "",

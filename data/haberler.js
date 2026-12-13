@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17910226608606158",
+   "tarih": "2026-12-13",
+   "saat": "17:53",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "KPSS ŞARTLI VE ŞARTSIZ 6 PERSONEL ALIMI YAPILACAK!",
+   "ozet": "Konya Beyşehir Sosyal Yardımlaşma ve Dayanışma Vakfı bünyesinde 6 personel istihdam edilecek.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 1 Yardımcı Hizmet Görevlisi (daimi)\n▪️ 1 Büro Görevlisi (daimi)\n▪️ 4 Temizlik Görevlisi (12 ay süreli)\n\n📌 YARDIMCI HİZMET GÖREVLİSİ\n\n▪️ KPSS şartı belirtilmiyor.\n▪️ En az lise mezunu olmak.\n▪️ 18 yaşını bitirmiş ve 40 yaşını doldurmamış olmak.\n▪️ Erkek olmak.\n▪️ En az B sınıfı ehliyet sahibi olmak.\n\n📌 TEMİZLİK GÖREVLİSİ\n\n▪️ KPSS şartı belirtilmiyor.\n▪️ En az okuryazar olmak.\n▪️ 21-49 yaş aralığında olmak.\n▪️ 2 kadın ve 2 erkek personel alınacak.\n▪️ Erkek adaylar için B sınıfı ehliyet şartı bulunuyor.\n\n📌 BÜRO GÖREVLİSİ\n\n▪️ 2025 veya 2026 KPSS P3 puanı en az 60 olmak.\n▪️ 18 yaşını bitirmiş ve 40 yaşını doldurmamış olmak.\n▪️ Erkek olmak.\n▪️ B sınıfı ehliyet sahibi olmak.\n▪️ İlgili fakültelerden mezun olmak.\n▪️ Diğer fakülte mezunları için muhasebe eğitimi sertifikası ve sosyal iletişim becerisi şartı bulunuyor.\n▪️ İyi derecede bilgisayar kullanabilmek.\n\n📌 İKAMET ŞARTI\n\nTüm adayların 7 Aralık 2026 itibarıyla en az bir aydır Beyşehir ilçesinde ikamet etmesi gerekiyor.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 7 Aralık 2026\n▪️ Son başvuru: 14 Aralık 2026 Pazartesi\n▪️ Mülakat: 6 Ocak 2027 Çarşamba\n\n📌 BAŞVURU ŞEKLİ\n\nYardımcı hizmet ve temizlik görevlisi adayları vakfa şahsen, büro görevlisi adayları ise vakifilan.aile.gov.tr üzerinden başvuru yapabilecek.\n\nBüro görevlisi için evrak teslim tarihi 18 Aralık 2026 saat 17.00, diğer unvanlar için ilanda belirtilen tarih 6 Ocak 2027 saat 17.00.\n\nAdayların evrak teslim saatlerini vakıftan teyit etmeleri önerilir.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi pozisyona başvurmayı düşünüyorsunuz?\n\nPersonel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg5I3O-glM0/",
+   "gorsel": "data/ig/17910226608606158.jpg"
+  },
+  {
    "id": "ig_17918100672286407",
    "tarih": "2026-12-13",
    "saat": "13:47",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgo2YGNxztT/",
    "gorsel": "data/ig/18235505479334681.jpg"
-  },
-  {
-   "id": "ig_18083179166477493",
-   "tarih": "2026-12-06",
-   "saat": "23:39",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "ÖĞRENCİLERE ÖZEL 7 ÜCRETSİZ DİJİTAL FIRSAT!",
-   "ozet": "Öğrenciler, gerekli şartları karşılamaları halinde birçok ücretli dijital hizmetten ücretsiz yararlanabiliyor.",
-   "metin": "📌 ÖĞRENCİLERE SUNULAN FIRSATLAR\n\n▪️ Google AI Plus\n▪️ GitHub Student Developer Pack\n▪️ Notion Education\n▪️ Figma Education\n▪️ Autodesk Education\n▪️ Microsoft 365 Education\n▪️ JetBrains Student License\n\n📌 BAŞVURU ŞARTLARI\n\nHer platformun öğrencilik doğrulaması, ücretsiz kullanım süresi ve yararlanma koşulları farklılık gösteriyor.\n\nBaşvuru yapmadan önce ilgili platformun resmî internet sitesindeki güncel şartları incelemeyi unutmayın.\n\nSiz bu platformlardan hangilerini kullanıyorsunuz?\n\nGönderiyi kaydetmeyi ve öğrenci arkadaşlarınızla paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgnu2HlkQz8/",
-   "gorsel": "data/ig/18083179166477493.jpg"
   },
   {
    "id": "x6",
