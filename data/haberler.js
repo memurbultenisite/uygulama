@@ -1,9 +1,48 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-12",
+ "guncelleme": "2026-12-13",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_17870699997695821",
+   "tarih": "2026-12-13",
+   "saat": "12:23",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "MEHMET ŞİMŞEK'TEN MEMUR, İŞÇİ VE EMEKLİLERİN ALIM GÜCÜNE İLİŞKİN AÇIKLAMA!",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, TBMM Genel Kurulundaki 2027 yılı bütçe görüşmelerinde önemli açıklamalarda bulundu.",
+   "metin": "📌 Memur, işçi, emekli, çiftçi ve esnafın alım gücünü artırmayı hedeflediklerini belirtti.\n\n📌 Emeklilerin alım gücünü desteklemek amacıyla 2027 yılı bütçesinde kaynak ayrıldığını açıkladı.\n\n📌 İlave zam veya refah payına ilişkin kesin bir oran paylaşılmadı.\n\nKaynak: TBMM, 12 Aralık 2026.\n\nSizce alım gücünün artırılması için hangi düzenlemeler yapılmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nMemur, işçi ve emeklilerin mali haklarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg4jHz7iSvN/",
+   "gorsel": "data/ig/17870699997695821.jpg"
+  },
+  {
+   "id": "ig_18124127215978467",
+   "tarih": "2026-12-13",
+   "saat": "12:05",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "BALIKESİR’DE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
+   "ozet": "Balıkesir Toplu Taşıma A.Ş., paylaşılan ilan formlarına göre 5 daimi işçi alacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 3 Otopark Görevlisi\n▪️ 1 Finans Hizmetleri Elemanı\n▪️ 1 Terminal/İskele Görevlisi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Türk vatandaşı olmak.\n▪️ 18 yaşından gün almış olmak.\n▪️ Kamu haklarından kısıtlı olmamak.\n▪️ Adli sicil kaydı bulunmamak.\n▪️ İlgili pozisyonlarda askerlik şartını karşılamak.\n▪️ Özgeçmiş sunmak.\n\n📌 MEZUNİYET VE DENEYİM\n\n▪️ Otopark: En az lise, deneyim 2.\n▪️ Finans: En az lise, deneyim 5.\n▪️ Terminal/İskele: En az lisans, deneyim 5.\n\nDeneyim sürelerinin birimi ilan formlarında belirtilmemiştir.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Mülakat: 15 Aralık 2026 Salı, saat 09.00\n▪️ Adres: Ege Mahallesi, Karesi AVM Sitesi, A Blok, No: 8/A, Karesi/Balıkesir\n▪️ Telefon: 0266 246 21 40\n\nBaşvuru öncesinde şartları kurumdan teyit ediniz.\n\nSiz hangi pozisyona başvuracaksınız?\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg4g_TMAgZo/",
+   "gorsel": "data/ig/18124127215978467.jpg"
+  },
+  {
+   "id": "ig_17891443482691283",
+   "tarih": "2026-12-13",
+   "saat": "10:28",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN PERSONEL ALIMI YAPILACAK!",
+   "ozet": "İstanbul Çekmeköy Belediyesi hizmet alanlarında görevlendirilmek üzere Yeditepe Yapı A.Ş. bünyesinde 4 daimi personel alımı yapılacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 1 Çağrı Merkezi Personeli\n▪️ 1 Elektrik Mühendisi\n▪️ 1 Fizyoterapist\n▪️ 1 Tarım Aletleri Bakım ve Onarım Personeli\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ İlk üç pozisyon için en az lisans mezunu olmak.\n▪️ 25 yaşına girmiş, 45 yaşından gün almamış olmak.\n▪️ Çekmeköy ilçesinde ikamet etmek.\n▪️ Mesleki tecrübe ve gerekli sertifikalara sahip olmak.\n▪️ İlanda belirtilen genel şartları karşılamak.\n\n📌 BAKIM VE ONARIM PERSONELİ\n\n▪️ En az ön lisans mezunu olmak.\n▪️ 30 yaşına girmiş, 45 yaşından gün almamış olmak.\n▪️ Ustalık belgesi bulunmak.\n▪️ E ve G sınıfı ehliyete sahip olmak.\n\n📌 BAŞVURU BİLGİLERİ\n\n▪️ Son başvuru: 13 Aralık 2026 Pazar (BUGÜN).\n▪️ Başvuru adresi: ik@7tepeyapi.com\n▪️ Ayrıntılı özgeçmiş e-posta yoluyla gönderilecek.\n▪️ Uygun adaylar mülakata çağrılacak.\n\nİlanlarda KPSS şartı belirtilmemiştir. Alımlar belediye şirketi bünyesinde daimi işçi statüsünde yapılacaktır.\n\nİlanı kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz hangi branşta personel alımı bekliyorsunuz?\n\nBelediye personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg4V9W1As_7/",
+   "gorsel": "data/ig/17891443482691283.jpg"
+  },
   {
    "id": "ig_18124821890066223",
    "tarih": "2026-12-12",
@@ -747,45 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgnpS3AxK3r/",
    "gorsel": "data/ig/18012386105990267.jpg"
-  },
-  {
-   "id": "ig_18111666448968238",
-   "tarih": "2026-12-06",
-   "saat": "22:38",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "KONAK BELEDİYESİ KPSS’SİZ 50 İŞÇİ ALACAK!",
-   "ozet": "İzmir Konak Belediyesi, 5 ay 29 gün süreyle çalıştırılmak üzere 50 geçici işçi alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n• 40 beden işçisi\n• 10 şoför\n\n📌 BAŞVURU ŞARTLARI\n\nBeden işçisi:\n• İlkokul–lise mezunu olmak.\n• 18–35 yaş aralığında olmak.\n• Konak ilçesinde ikamet etmek.\n\nŞoför:\n• En az C sınıfı ehliyet.\n• SRC-4 ve psikoteknik belgesi.\n• 3 yıl mesleki deneyim.\n\n📌 BAŞVURU TAKVİMİ\n• Son başvuru: 7 Aralık 2026\n• Evrak teslimi: 16–18 Aralık 2026\n• Noter kurası: 24 Aralık 2026\n• Sözlü sınav: 29–30 Aralık 2026\n\n📌 BAŞVURU YÖNTEMİ\n\nİŞKUR e-Şube, İŞKUR hizmet birimleri veya ALO 170 üzerinden başvuru yapılabilecek.\n\nAdaylar iki ilandan yalnızca birine başvurabilecek. Diğer şartlar için resmî ilanları inceleyiniz.\n\nİŞKUR ilan numaraları:\n• Beden işçisi: 00009922074\n• Şoför: 00009922111\n\nKaynak: İŞKUR\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi ilde işçi alımı bekliyorsunuz?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgnn5q-AiC9/",
-   "gorsel": "data/ig/18111666448968238.jpg"
-  },
-  {
-   "id": "ig_18609939010071387",
-   "tarih": "2026-12-06",
-   "saat": "22:29",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BURSA’DA KPSS ŞARTI BELİRTİLMEYEN FORKLİFT OPERATÖRÜ ALIMI!",
-   "ozet": "Mudanya İmece Gıda Tarım A.Ş., İmece Zeytinyağı Fabrikası’nda görevlendirilmek üzere 1 geçici forklift operatörü alacak.",
-   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ 25–35 yaş aralığında olmak.\n▪️ G sınıfı sürücü belgesine veya MEB onaylı forklift operatörlüğü sertifikasına sahip olmak.\n▪️ Üretim, depo veya lojistik süreçlerinde en az 1–2 yıl aktif forklift kullanmış olmak.\n▪️ Esnek çalışma saatlerine uyum sağlamak.\n▪️ Ekip çalışmasına yatkın, disiplinli ve iş güvenliği kurallarına uyumlu olmak.\n\n📌 BAŞVURU TARİHLERİ\n\n3–9 Aralık 2026\n\n📌 BAŞVURU YÖNTEMİ\n\nAdaylar özgeçmişlerini mudanyaas@outlook.com adresine gönderebilecek. İlanda adli sicil kaydı da gerekli belgeler arasında bulunuyor.\n\n📌 DİKKAT EDİLMESİ GEREKENLER\n\nİlanın deneyim süresi bölümünde 1–3 yıl, başvuru koşullarında ise en az 1–2 yıl belirtiliyor.\n\nÇalışma süresi haftanın 7 günü ve 12 saat olarak belirtilmiş olup adayların çalışma ve dinlenme koşullarını başvuru öncesinde kurumdan teyit etmeleri önerilir.\n\nİlanda KPSS şartı belirtilmedi.\n\nKaynak: İŞKUR Kurum Dışı Kamu İşçi Alımı İlan Formu.\n\nGönderiyi kaydetmeyi ve iş arayan yakınlarınızla paylaşmayı unutmayın.\n\nHangi ilde personel alımı bekliyorsunuz?\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgnm6SwAgWh/",
-   "gorsel": "data/ig/18609939010071387.jpg"
-  },
-  {
-   "id": "ig_18016930892761590",
-   "tarih": "2026-12-06",
-   "saat": "22:07",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "IĞDIR’DA KPSS ŞARTI OLMADAN 7 PERSONEL ALINACAK!",
-   "ozet": "Tuzluca Sosyal Yardımlaşma ve Dayanışma Vakfı, Vefa Programı kapsamında evde yaşlı bakım ve temizlik hizmetlerinde görevlendirilmek üzere 7 geçici personel alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 6 kadın personel ▪️ 1 erkek personel\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak. ▪️ 21–55 yaş aralığında olmak. ▪️ Son 6 aydır Tuzluca’da ikamet etmek. ▪️ Saha ve ekip çalışmasına uygun olmak. ▪️ Göreve engel sağlık sorunu bulunmamak. ▪️ İlandaki adli sicil ve sosyal güvenlik şartlarını taşımak.\n\nHasta ve yaşlı bakımı alanında eğitim almış, yaşlı bakım sertifikasına sahip en az lise mezunu adaylara öncelik verilecek. Yeterli aday bulunmaması hâlinde ilkokul mezunları da değerlendirilecek.\n\nErkek adaylarda en az B sınıfı ehliyet, araç kullanabilme ve askerlikle ilişiği bulunmama şartı aranacak.\n\nAynı haneden yalnızca bir kişi başvurabilecek. Evli adayların eşinin kamu kurumlarında çalışmaması gerekecek.\n\n📌 ÇALIŞMA ŞARTLARI\n\n▪️ KPSS şartı: Yok ▪️ Ücret: Asgari ücret ▪️ Çalışma saatleri: 08.00–17.00 ▪️ Çalışma süresi: 31 Aralık 2027’ye kadar\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ 4–8 Aralık 2026 ▪️ Son başvuru saati: 17.00\n\n📌 MÜLAKAT TARİHİ\n\n10 Aralık 2026 Perşembe, saat 09.30\n\nBaşvurular Tuzluca Sosyal Yardımlaşma ve Dayanışma Vakfı Müdürlüğüne şahsen yapılacak.\n\nKaynak: İŞKUR\n\nSizce Vefa Programı kapsamında Türkiye genelinde daha fazla personel alımı yapılmalı mı?\n\nİlanı kaydetmeyi ve iş arayan yakınlarınızla paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnkaGPAr2p/",
-   "gorsel": "data/ig/18016930892761590.jpg"
   },
   {
    "id": "x6",

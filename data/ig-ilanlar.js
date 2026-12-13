@@ -1,7 +1,23 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-12",
+ "guncelleme": "2026-12-13",
  "ilanlar": [
+  {
+   "id": "ig_17891443482691283",
+   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN PERSONEL ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "İstanbul",
+   "puan": [],
+   "enAz": null,
+   "kont": null,
+   "yer": "",
+   "son": "2026-12-13",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg4V9W1As_7/",
+   "kaynak": "https://www.instagram.com/p/Dg4V9W1As_7/",
+   "haber": "ig_17891443482691283",
+   "ig": true
+  },
   {
    "id": "ig_18132883103511841",
    "baslik": "SAĞLIK BAKANLIĞI 5 SÜREKLİ İŞÇİ ALACAK!",
@@ -34,6 +50,22 @@ window.MB_IG_ILANLAR = {
    "url": "https://www.instagram.com/p/DguBHaWkYyD/",
    "kaynak": "https://www.instagram.com/p/DguBHaWkYyD/",
    "haber": "ig_17954411868360313",
+   "ig": true
+  },
+  {
+   "id": "ig_18124127215978467",
+   "baslik": "BALIKESİR’DE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "Balıkesir",
+   "puan": [],
+   "enAz": null,
+   "kont": null,
+   "yer": "14 Aralık 2026 Pazartesi",
+   "son": "2026-12-15",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg4g_TMAgZo/",
+   "kaynak": "https://www.instagram.com/p/Dg4g_TMAgZo/",
+   "haber": "ig_18124127215978467",
    "ig": true
   },
   {
