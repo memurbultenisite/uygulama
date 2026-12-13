@@ -1,9 +1,22 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_18098370947178575",
+   "tarih": "2026-12-14",
+   "saat": "00:35",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve…",
+   "ozet": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve özlük haklarına ilişkin açıklamada bulunarak kariyer uzmanı, müfettiş ve denetmenlerin beklediği…",
+   "metin": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve özlük haklarına ilişkin açıklamada bulunarak kariyer uzmanı, müfettiş ve denetmenlerin beklediği düzenlemenin yapılması çağrısında bulundu.\n\nBakanlıkların merkez teşkilatlarında görev yapan kariyer uzmanları, müfettişler ve denetmenlerin yüksek mesleki sorumlulukla kamu hizmeti yürüttüğünü belirten Zorlu, ücret adaletinin ve çalışma barışının sağlanması gerektiğini vurguladı.\n\nZorlu, açıklamasında şu ifadeleri kullandı:\n\n“Kariyer mesleklerin mali ve özlük haklarına yönelik iyileştirme bir ayrıcalık değil hakkaniyetin gereğidir! Talebimiz üstlendiğimiz görev ve sorumlulukların, emek verilerek edinilen uzmanlığın karşılığının verilmesidir.”\n\nDernek, kariyer meslek gruplarının ayrımcılığa tabi olmadan adil bir ücret düzenlemesi beklediğini, kariyer meslekler arasında görev yapılan kuruma göre ayrım yapılmasının son derece yanlış olduğunu belirterek, daha önce 3 kere meclis gündemine gelen ancak verilemeyen özlük haklarına yönelik iyileştirmenin kapsayıcı bir şekilde yapılması çağrısında bulundu.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg526e-xEOZ/",
+   "gorsel": "data/ig/18098370947178575.jpg"
+  },
   {
    "id": "ig_18042230072888281",
    "tarih": "2026-12-13",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgpnT8KI3Kd/",
    "gorsel": "data/ig/17879437224587205.jpg"
-  },
-  {
-   "id": "ig_17942961651405203",
-   "tarih": "2026-12-07",
-   "saat": "16:48",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "EMİNE ERDOĞAN: GELENEKSEL TIP, MODERN TIBBIN ALTERNATİFİ DEĞİL!",
-   "ozet": "Antalya’da düzenlenen uluslararası GETAT ve İntegratif Tıp kongrelerinin açılışında konuşan Emine Erdoğan, geleneksel tıbbın modern tıbbın yerine konumlandırılmaması gerektiğini vurguladı.",
-   "metin": "📌 49 ÜLKEDEN 320 BİLİM İNSANI\n\nSağlık Bakanı Kemal Memişoğlu’nun da katıldığı kongrede, Türkiye’nin geleneksel ve tamamlayıcı tıp alanında uluslararası bilimsel referans merkezi olması hedefi paylaşıldı.\n\n📌 15 GETAT UYGULAMASI\n\nMüzik terapisi, kupa, sülük ve apiterapi dahil 15 uygulamaya yönelik standartların belirlendiği ve kılavuzların hazırlandığı açıklandı.\n\n📌 BİLİMSEL KANIT VE HASTA GÜVENLİĞİ\n\nGeleneksel ve tamamlayıcı tıp uygulamalarının bilimsel kanıtlar doğrultusunda değerlendirilmesi ve mevcut tıbbi tedavilerin aksatılmaması büyük önem taşıyor.\n\nSiz bu uygulamalar hakkında ne düşünüyorsunuz?\n\nGönderiyi kaydetmeyi ve sağlık çalışanlarıyla paylaşmayı unutmayın.\n\nKaynak: Cumhurbaşkanlığı, Sağlık Bakanlığı ve Anadolu Ajansı.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgpkqMAIsxR/",
-   "gorsel": "data/ig/17942961651405203.jpg"
   },
   {
    "id": "x6",
