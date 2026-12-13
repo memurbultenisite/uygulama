@@ -1,23 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-13",
+ "guncelleme": "2026-12-14",
  "ilanlar": [
-  {
-   "id": "ig_17891443482691283",
-   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN PERSONEL ALIMI YAPILACAK!",
-   "kurum": "",
-   "il": "İstanbul",
-   "puan": [],
-   "enAz": null,
-   "kont": null,
-   "yer": "",
-   "son": "2026-12-13",
-   "yayin": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg4V9W1As_7/",
-   "kaynak": "https://www.instagram.com/p/Dg4V9W1As_7/",
-   "haber": "ig_17891443482691283",
-   "ig": true
-  },
   {
    "id": "ig_17910226608606158",
    "baslik": "KPSS ŞARTLI VE ŞARTSIZ 6 PERSONEL ALIMI YAPILACAK!",
