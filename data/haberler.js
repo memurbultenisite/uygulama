@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17918100672286407",
+   "tarih": "2026-12-13",
+   "saat": "13:47",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "2027 BÜTÇESİNDE EMEKLİLERİN ALIM GÜCÜNÜ ARTIRMAK İÇİN KAYNAK AYRILIYOR!",
+   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı bütçesinde emeklilerin alım gücünü desteklemek amacıyla kaynak ayrıldığını açıkladı.",
+   "metin": "Şimşek, daha önce yaptığı açıklamada emeklilere yönelik düzenlemenin tüm emeklileri kapsamasının değerlendirildiğini, artışın yaş ve prim ödeme gün sayısına göre farklılaşabileceğini belirtmişti.\n\nDüzenlemenin kapsamı, zam oranı ve maaşlara yansıyacak tutar henüz kesinleşmedi.\n\nKaynak: TBMM, 12 Aralık 2026 ve Kasım ayındaki bütçe görüşmeleri.\n\nBu konudaki gelişmelerden yararlanmak için @memurbulteni'ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg4stG9RpE8/",
+   "gorsel": "data/ig/17918100672286407.jpg"
+  },
+  {
    "id": "ig_17870699997695821",
    "tarih": "2026-12-13",
    "saat": "12:23",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgnu2HlkQz8/",
    "gorsel": "data/ig/18083179166477493.jpg"
-  },
-  {
-   "id": "ig_18012386105990267",
-   "tarih": "2026-12-06",
-   "saat": "22:50",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "SAĞLIK ÇALIŞANLARININ TAYİN BEKLENTİSİ: BİRKAÇ GÜNLÜK FARK, ALTI AYLIK MAĞDURİYETE DÖNÜŞMESİN!",
-   "ozet": "2023 yılı Ocak ayında sözleşmeli olarak göreve başlayan ve dört yıllık hizmet şartına tabi sağlık çalışanları, tayin hakkını elde etmeye hazırlanıyor.",
-   "metin": "📌 DÖRT YILDIR TAYİN BEKLEYEN PERSONELİN GÖZÜ BAKANLIKTA!\n\nÖnceki kura ilanlarında dört yıllık fiilî hizmet şartının son başvuru tarihi itibarıyla aranması, yeni dönemde bazı çalışanların birkaç günlük farkla kuraya katılamama riskini beraberinde getiriyor.\n\n📌 PERSONELİN TALEBİ NET!\n\nDört yıllık hizmet şartının kaldırılması değil, hizmet süresinin hesaplanmasında kura tarihinin esas alınması talep ediliyor.\n\n📌 GÖZLER 2027 OCAK DÖNEMİNDE!\n\nSağlık çalışanları, Bakanlığın yeni tayin ilanında bu beklentiyi dikkate almasını bekliyor.\n\nSizce hizmet süresi hesaplanırken kura tarihi esas alınmalı mı?\n\nGönderiyi kaydedin ve tayin bekleyen arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgnpS3AxK3r/",
-   "gorsel": "data/ig/18012386105990267.jpg"
   },
   {
    "id": "x6",
