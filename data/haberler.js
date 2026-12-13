@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18042230072888281",
+   "tarih": "2026-12-13",
+   "saat": "19:59",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "MUĞLA’DA BELEDİYEYE KPSS ŞARTI OLMADAN 9 DAİMİ İŞÇİ ALINACAK!",
+   "ozet": "Paylaşılan ilan formlarına göre Muğla Menteşe Belediyesi Personel Ltd. Şti. bünyesinde 9 daimi işçi istihdam edilecek.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 4 Beden İşçisi (Genel)\n▪️ 2 Şoför\n▪️ 1 Beden İşçisi (İnşaat)\n▪️ 1 Otomotiv Mekanikçisi\n▪️ 1 Sıhhi Tesisatçı\n\n📌 GENEL ŞARTLAR\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını doldurmuş olmak.\n▪️ Menteşe ilçesinde ikamet etmek.\n▪️ Erkek adaylar için askerlikle ilişiği bulunmamak.\n▪️ Emeklilik, yaşlılık veya malullük aylığına hak kazanmamış olmak.\n▪️ İlandaki adli sicil ve sağlık şartlarını karşılamak.\n▪️ KPSS şartı bulunmuyor.\n\n📌 ÖZEL ŞARTLAR\n\n▪️ Beden işçisi: En az ilkokul mezunu olmak, 16 Aralık 1981 ve sonrasında doğmuş olmak.\n▪️ Şoför: En az ilkokul mezunu olmak, en az C sınıfı ehliyet, SRC 2, SRC 4 ve psikoteknik belgesi.\n▪️ Otomotiv mekanikçisi: En az ilkokul mezunu olmak; ilgili mesleki eğitim, sertifika veya belgeli deneyim.\n▪️ Sıhhi tesisatçı: İlgili meslek lisesi veya dengi okul mezunu olmak ve mesleki deneyim.\n\n📌 BAŞVURU TARİHLERİ\n\n14–15 Aralık 2026\nSaat: 09.00–17.00\n\n📌 MÜLAKAT TAKVİMİ\n\n▪️ Şoför: 17 Aralık, 10.00\n▪️ Mekanikçi: 17 Aralık, 14.00\n▪️ İnşaat işçisi: 18 Aralık, 10.00\n▪️ Genel beden işçisi: 22 Aralık, 10.00\n▪️ Sıhhi tesisatçı: 22 Aralık, 14.00\n\n📌 ÇALIŞMA ŞARTLARI\n\n▪️ Daimi istihdam\n▪️ Haftalık 40 saat\n▪️ 4 ay deneme süresi\n▪️ 08.30–17.30 çalışma saatleri\n\n📌 BAŞVURU ADRESİ\n\nŞeyh Mahallesi, Belediye Sokak No:11, Menteşe/Muğla\n\nBaşvurular şahsen yapılacak. Posta ve kargo kabul edilmeyecek.\n\nBaşvuru öncesinde İŞKUR ve belediyenin resmî duyurularını kontrol ediniz.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi ilde personel alımı bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg5XS9zEXa3/",
+   "gorsel": "data/ig/18042230072888281.jpg"
+  },
+  {
+   "id": "ig_18120292817605142",
+   "tarih": "2026-12-13",
+   "saat": "19:08",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ İŞÇİ ALIMI YAPILACAK!",
+   "ozet": "Afyonkarahisar Çay Belediyesi bünyesindeki belediye şirketine 4 daimi işçi alınacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 2 Beden İşçisi (Temizlik)\n▪️ 2 Beden İşçisi (Genel)\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ Kamu haklarından mahrum bulunmamak.\n▪️ Çay ilçesinde ikamet etmek.\n▪️ Temizlik işçisi için en az ortaokul mezunu olmak ve askerlik hizmetini yapmış olmak.\n▪️ Genel beden işçisi için en az lise mezunu olmak ve askerlikle ilişiği bulunmamak.\n▪️ İlanlarda KPSS şartı belirtilmemiştir.\n\n📌 GEREKLİ BELGELER\n\n▪️ Kimlik kartı fotokopisi\n▪️ Son 6 ayda çekilmiş 3 vesikalık fotoğraf\n▪️ Diploma fotokopisi\n▪️ Adli sicil belgesi\n▪️ İkametgâh belgesi\n\n📌 ÇALIŞMA ŞARTLARI\n\n▪️ Daimi işçi statüsü\n▪️ Asgari ücret\n▪️ Günlük 8 saat çalışma\n▪️ Çalışma saatleri: 08.30–17.30\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Mülakat: 17 Aralık 2026 Perşembe\n▪️ Mülakat saati: 09.00–12.00\n\n📌 BAŞVURU ADRESİ\n\nOrta Mahallesi, Cumhuriyet Caddesi, No:77 Çay/Afyonkarahisar\n\nİletişim: 0272 631 29 51 (119)\n\nKaynak: İŞKUR kurum dışı kamu işçi alımı ilanı.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nHangi ilde işçi alımı bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg5RaQDglxd/",
+   "gorsel": "data/ig/18120292817605142.jpg"
+  },
+  {
+   "id": "ig_18114705125528398",
+   "tarih": "2026-12-13",
+   "saat": "18:56",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "ÇANAKKALE BELEDİYESİ BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
+   "ozet": "Çanakkale Kentsel Hizmetler A.Ş., belirsiz süreli iş sözleşmesiyle toplam 4 personel alacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 2 Gıda Teknikeri / Gıda Mühendisi\n▪️ 1 İstatistikçi\n▪️ 1 Futbol Antrenörü\n\n📌 GENEL ŞARTLAR\n\n▪️ T.C. vatandaşı olmak.\n▪️ İlanlarda KPSS şartı bulunmuyor.\n▪️ Çanakkale il merkezinde ikamet etmek.\n▪️ Emekli olmamak veya emekliliğe hak kazanmamış olmak.\n▪️ İlgili mesleğin özel şartlarını taşımak.\n\n📌 ÖZEL ŞARTLAR\n\nGıda Teknikeri / Mühendisi: İlgili ön lisans veya lisans mezuniyeti ve en az 3 yıl mesleki deneyim.\n\nİstatistikçi: İstatistik lisans mezuniyeti, MEB onaylı bilgisayar işletmenliği sertifikası ve MS Office bilgisi.\n\nFutbol Antrenörü: En az lise mezuniyeti, 40 yaşından gün almamış olmak ve UEFA C diploması.\n\n📌 BAŞVURU TARİHLERİ\n\n10–16 Aralık 2026\n\nBaşvurular İsmet Paşa Mahallesi, Demircioğlu Caddesi No:110/A, Çanakkale adresine şahsen yapılacak.\n\n📌 MÜLAKAT TARİHLERİ\n\n▪️ Futbol Antrenörü: 17 Aralık, 10.00\n▪️ Gıda Teknikeri / Mühendisi: 17 Aralık, 14.00\n▪️ İstatistikçi: 18 Aralık, 09.30\n\nMülakat tarihleri ve saatleri başvuru yoğunluğuna göre değiştirilebilir. Adayların resmî ilandaki tüm şartları ve gerekli belgeleri incelemesi gerekiyor.\n\nKaynak: İŞKUR kurum dışı işçi alım ilanı.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi bölümden mezunsunuz?\n\nBelediye personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg5QBiLAhlx/",
+   "gorsel": "data/ig/18114705125528398.jpg"
+  },
+  {
    "id": "ig_17910226608606158",
    "tarih": "2026-12-13",
    "saat": "17:53",
@@ -747,45 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgpkqMAIsxR/",
    "gorsel": "data/ig/17942961651405203.jpg"
-  },
-  {
-   "id": "ig_18139131958659277",
-   "tarih": "2026-12-07",
-   "saat": "15:39",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "CEVDET YILMAZ: 2027’DE VERGİ GELİRLERİNİN YÜZDE 36,7 ARTMASINI BEKLİYORUZ!",
-   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 2027 yılına ilişkin vergi geliri beklentilerini açıkladı.",
-   "metin": "📌 Vergi gelirlerinin yüzde 36,7 artması öngörülüyor.\n\n📌 Doğrudan vergilerin payının yüzde 40,1’e yükseltilmesi hedefleniyor.\n\nAçıklanan rakamlar, doğrudan vergi oranlarına yapılacak zam anlamına gelmiyor.\n\nSizce vergi sistemi nasıl düzenlenmeli?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgpctFoRnwk/",
-   "gorsel": "data/ig/18139131958659277.jpg"
-  },
-  {
-   "id": "ig_17959275570316768",
-   "tarih": "2026-12-07",
-   "saat": "11:03",
-   "kategori": "Atama",
-   "manset": true,
-   "baslik": "İÇİŞLERİ BAKANI’NDAN VALİLERE TALİMAT: MAKAM ARACI OLARAK TOGG KULLANIN!",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi’nin, valilerin makam aracı olarak yerli otomobil TOGG kullanmalarına yönelik genelge yayımladığı bildirildi.",
-   "metin": "📌 LÜKS MAKAM ARAÇLARI GÜNDEMDE\n\nBazı valilerin lüks makam araçlarıyla göreve başlamalarının ardından Bakan Çiftçi’nin harekete geçtiği belirtildi.\n\n📌 Sizce tüm kamu kurumlarında makam aracı olarak TOGG kullanılmalı mı?\n\nKaynak: NEFES\n\nGörüşlerinizi yorumlarda paylaşın. Gönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgo9LU6R_md/",
-   "gorsel": "data/ig/17959275570316768.jpg"
-  },
-  {
-   "id": "ig_18235505479334681",
-   "tarih": "2026-12-07",
-   "saat": "10:04",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "KONYA’DA ÖZEL BAKIM MERKEZİNDE ACI OLAY: 7 PERSONEL GÖZALTINA ALINDI!",
-   "ozet": "Konya’nın Akşehir ilçesindeki özel bir bakım merkezinde hizmet alan özel gereksinimli bir çocuk hayatını kaybetti.",
-   "metin": "Aile ve Sosyal Hizmetler Bakanlığı, olayla ilgili merkezde görevli 7 personelin gözaltına alındığını, müfettiş görevlendirildiğini ve suç duyurusunda bulunulduğunu açıkladı.\n\n📌 BAKANLIK SÜRECE MÜDAHİL OLACAK!\n\nBakanlık, adli ve idari süreçlerin devam ettiğini, ihmali veya kusuru tespit edilen kişi ve kuruluşlar hakkında tüm idari yaptırımların uygulanacağını bildirdi.\n\nDava sürecine müdahil olunacağı ve sorumluların cezalandırılması için sürecin sonuna kadar takip edileceği vurgulandı.\n\nBakanlık, bakım ve koruma altındaki bireylerin yaşam hakkını, güvenliğini ve insan onurunu ihlal eden hiçbir eyleme, ihmale ve kusura müsamaha gösterilmeyeceğini belirtti.\n\nHayatını kaybeden çocuğumuza Allah’tan rahmet, ailesine ve yakınlarına başsağlığı diliyoruz.\n\nKaynak: Aile ve Sosyal Hizmetler Bakanlığı\n\nGüncel gelişmelerden haberdar olmak için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgo2YGNxztT/",
-   "gorsel": "data/ig/18235505479334681.jpg"
   },
   {
    "id": "x6",

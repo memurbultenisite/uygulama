@@ -87,6 +87,22 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18120292817605142",
+   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ İŞÇİ ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "Afyonkarahisar",
+   "puan": [],
+   "enAz": null,
+   "kont": null,
+   "yer": "İŞKUR",
+   "son": "2026-12-16",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg5RaQDglxd/",
+   "kaynak": "https://www.instagram.com/p/Dg5RaQDglxd/",
+   "haber": "ig_18120292817605142",
+   "ig": true
+  },
+  {
    "id": "ig_18366650089218388",
    "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
    "kurum": "",
@@ -100,6 +116,22 @@ window.MB_IG_ILANLAR = {
    "url": "https://www.instagram.com/p/Dg2zjkjEQnL/",
    "kaynak": "https://www.instagram.com/p/Dg2zjkjEQnL/",
    "haber": "ig_18366650089218388",
+   "ig": true
+  },
+  {
+   "id": "ig_18114705125528398",
+   "baslik": "ÇANAKKALE BELEDİYESİ BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
+   "kurum": "",
+   "il": "Çanakkale",
+   "puan": [],
+   "enAz": null,
+   "kont": 4,
+   "yer": "İŞKUR",
+   "son": "2026-12-18",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg5QBiLAhlx/",
+   "kaynak": "https://www.instagram.com/p/Dg5QBiLAhlx/",
+   "haber": "ig_18114705125528398",
    "ig": true
   },
   {
@@ -156,6 +188,22 @@ window.MB_IG_ILANLAR = {
    "url": "https://www.instagram.com/p/DgItG41ETl7/",
    "kaynak": "https://www.instagram.com/p/DgItG41ETl7/",
    "haber": "ig_17982157262924633",
+   "ig": true
+  },
+  {
+   "id": "ig_18042230072888281",
+   "baslik": "MUĞLA’DA BELEDİYEYE KPSS ŞARTI OLMADAN 9 DAİMİ İŞÇİ ALINACAK!",
+   "kurum": "",
+   "il": "Muğla",
+   "puan": [],
+   "enAz": null,
+   "kont": 9,
+   "yer": "İŞKUR",
+   "son": "2026-12-22",
+   "yayin": "2026-12-13",
+   "url": "https://www.instagram.com/p/Dg5XS9zEXa3/",
+   "kaynak": "https://www.instagram.com/p/Dg5XS9zEXa3/",
+   "haber": "ig_18042230072888281",
    "ig": true
   },
   {
