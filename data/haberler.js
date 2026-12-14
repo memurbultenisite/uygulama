@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17983181522924949",
+   "tarih": "2026-12-14",
+   "saat": "10:25",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "Öğrencilere ulaşım desteğinin üst sınırı 2027’de tek yön için 3 bin liraya yükseliyor",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş: “2027 yılı itibarıyla öğrencilerimize sağladığımız ulaşım desteğinin üst sınırını tek yön için 1.900 liradan 3 bin liraya yükseltiyoruz.”",
+   "metin": "“Programdan bugüne kadar yaklaşık 170 bin öğrenci yararlandı. Bu kapsamda Sosyal Yardımlaşma ve Dayanışma Vakıflarımıza 335 milyon liranın üzerinde kaynak aktardık.”\n\nAile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, sosyal yardım alan hanelerde yaşayan ve ailesinin ikamet ettiği ilden farklı bir ilde eğitim gören öğrencilere sağlanan şehirler arası ulaşım desteğinin üst sınırının 2027 yılı itibarıyla tek yön için 3 bin liraya yükseltileceğini açıkladı.\n\nBakan Göktaş, yazılı açıklamasında, 2022’de hayata geçirilen Ulaşım Giderleri Destek Programı’nın 2026-2027 eğitim öğretim yılında da sürdüğünü belirtti. Program kapsamında ilköğrenim, ortaöğrenim ve yükseköğrenim öğrencilerine yılda iki gidiş ve iki dönüş olmak üzere toplam dört yolculuk için destek sağlandığını kaydetti.\n\nBakan Göktaş, desteğe ilişkin şunları söyledi:\n\n“2027 yılı itibarıyla öğrencilerimize sağladığımız ulaşım desteğinin üst sınırını tek yön için 1.900 liradan 3 bin liraya yükseltiyoruz. Programdan bugüne kadar yaklaşık 170 bin öğrenci yararlandı. Bu kapsamda Sosyal Yardımlaşma ve Dayanışma Vakıflarımıza 335 milyon liranın üzerinde kaynak aktardık. Öğrencilerimizin eğitim yolculuğunda ailelerimizin ulaşım giderlerine katkı sunmaya devam edeceğiz.”\n\nGöktaş, başvuruların öğrenci veya ailesi tarafından, ailenin ikamet ettiği yerdeki Sosyal Yardımlaşma ve Dayanışma Vakfına yapılabileceğini bildirdi.\n\nAİLE VE SOSYAL HİZMETLER BAKANLIĞI",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg66YPqiNRa/",
+   "gorsel": "data/ig/17983181522924949.jpg"
+  },
+  {
+   "id": "ig_18136736665755232",
+   "tarih": "2026-12-14",
+   "saat": "10:14",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "ALİ YALÇIN: TBMM DANIŞMANLARINA KADRO VE İŞ GÜVENCESİ SAĞLANMALIDIR!",
+   "ozet": "",
+   "metin": "",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg65K3xCY3l/",
+   "gorsel": "data/ig/18136736665755232.jpg"
+  },
+  {
    "id": "ig_18098370947178575",
    "tarih": "2026-12-14",
    "saat": "00:35",
@@ -760,32 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgp56_BxpqF/",
    "gorsel": "data/ig/18352061083249473.jpg"
-  },
-  {
-   "id": "ig_17923214367496647",
-   "tarih": "2026-12-07",
-   "saat": "17:40",
-   "kategori": "Atama",
-   "manset": true,
-   "baslik": "SAĞLIK PERSONELİ DİKKAT! GEÇİCİ GÖREVLENDİRMELERDE SÜRE SINIRLARI VAR!",
-   "ozet": "Sağlık Bakanlığı Atama ve Yer Değiştirme Yönetmeliği’nin 11. maddesi uyarınca geçici görevlendirmelerde belirli süre sınırlamaları bulunuyor.",
-   "metin": "📌 RE’SEN GÖREVLENDİRME\n\n▪️ Bir mali yılda toplam en fazla 2 ay.\n\n📌 PERSONELİN TALEBİYLE İL İÇİ GÖREVLENDİRME\n\n▪️ Her seferinde en fazla 3 ay.\n▪️ Bir mali yılda toplam en fazla 6 ay.\n\n📌 PERSONEL İHTİYACI NEDENİYLE GÖREVLENDİRME\n\nYönetmeliğin 11. maddesinin sekizinci fıkrası kapsamındaki görevlendirmelerde;\n\n▪️ Her seferinde en fazla 3 ay.\n▪️ Bir mali yılda toplam en fazla 6 ay.\n\n📌 SAĞLIK PERSONELİNİN DİKKATİNE\n\nGörevlendirmenin hukuki dayanağı, gerekçesi ve süresi önem taşıyor. Yönetmelikte özel durumlara ilişkin farklı hükümler de bulunuyor.\n\nSüre sınırlarının aşılması hâlinde personel, idareye yazılı başvuruda bulunabilir.\n\nYasal dayanak: Sağlık Bakanlığı Atama ve Yer Değiştirme Yönetmeliği, Madde 11.\n\nSizce geçici görevlendirmelerde mevzuata uygun hareket ediliyor mu?\n\nGönderiyi kaydedin ve çalışma arkadaşlarınızla paylaşın.\n\nSağlık personelinin özlük haklarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgpqn6Cgvd5/",
-   "gorsel": "data/ig/17923214367496647.jpg"
-  },
-  {
-   "id": "ig_17879437224587205",
-   "tarih": "2026-12-07",
-   "saat": "17:11",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "CEVDET YILMAZ: ELEKTRİK FATURALARININ YAKLAŞIK %55’İNİ, DOĞAL GAZ FATURALARININ %64’ÜNÜ DEVLET KARŞILIYOR!",
-   "ozet": "Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 2027 yılı bütçesine ilişkin açıklamasında enerji faturalarına sağlanan devlet desteklerine değindi.",
-   "metin": "📌 FATURALARA DEVLET DESTEĞİ\n\nYılmaz, meskenlerde kullanılan;\n\n▪️ Elektrik faturalarının yaklaşık %55’inin,\n▪️ Doğal gaz faturalarının ise %64’ünün devlet tarafından karşılandığını belirtti.\n\n💬 Sizce mevcut destekler yeterli mi? Aylık faturalarınız ne kadar geliyor?\n\n📌 Gönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgpnT8KI3Kd/",
-   "gorsel": "data/ig/17879437224587205.jpg"
   },
   {
    "id": "x6",
