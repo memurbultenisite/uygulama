@@ -157,6 +157,23 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_17914596156669809",
+   "baslik": "MİLLÎ EĞİTİM AKADEMİSİ 450 PERSONEL ALIMINDA DEĞERLENDİRME SONUÇLARI AÇIKLANDI!",
+   "kurum": "",
+   "il": "Türkiye geneli",
+   "puan": [],
+   "kpssBilinmiyor": true,
+   "enAz": null,
+   "kont": 450,
+   "yer": "",
+   "son": "2026-12-21",
+   "yayin": "2026-12-14",
+   "url": "https://www.instagram.com/p/Dg755d1Ce6P/",
+   "kaynak": "https://www.instagram.com/p/Dg755d1Ce6P/",
+   "haber": "ig_17914596156669809",
+   "ig": true
+  },
+  {
    "id": "ig_17982157262924633",
    "baslik": "REKABET KURUMU 55 UZMAN YARDIMCISI ALACAK!",
    "kurum": "",

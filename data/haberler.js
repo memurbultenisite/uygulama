@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17914596156669809",
+   "tarih": "2026-12-14",
+   "saat": "19:40",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "MİLLÎ EĞİTİM AKADEMİSİ 450 PERSONEL ALIMINDA DEĞERLENDİRME SONUÇLARI AÇIKLANDI!",
+   "ozet": "Millî Eğitim Akademisi bünyesinde istihdam edilecek 450 sözleşmeli eğitim personeli alımı kapsamında, Bakanlık kadrolarından başvuran adayların değerlendirme işlemlerinin tamamlandığı bildirildi.",
+   "metin": "📌 ALIM TAKVİMİ\n\n▪️ Değerlendirme sonuçları: 14 Aralık 2026 ▪️ İtiraz başvuruları: 15-21 Aralık 2026 ▪️ İtirazların sonuçlandırılması: 15-22 Aralık 2026 ▪️ Sözlü sınava katılacak adayların ilanı: 24 Aralık 2026 ▪️ Sözlü sınav: 4-14 Ocak 2027 ▪️ Nihai yerleştirme sonuçları: 1 Şubat 2027\n\nAlan bazında belirlenen kontenjanın üç katı kadar aday sözlü sınava çağrılacak.\n\n🔗 Sonuç sorgulama adresi: mebakbis.meb.gov.tr/basvuru\n\nPersonel alımlarından ve güncel duyurulardan haberdar olmak için @memurbulteni'ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg755d1Ce6P/",
+   "gorsel": "data/ig/17914596156669809.jpg"
+  },
+  {
    "id": "ig_18654653827051180",
    "tarih": "2026-12-14",
    "saat": "15:21",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgqAh9BR60Y/",
    "gorsel": "data/ig/18111056588249229.jpg"
-  },
-  {
-   "id": "ig_17970303399215852",
-   "tarih": "2026-12-07",
-   "saat": "20:18",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "DSÖ, İSTANBUL’DA AYLIK YAKLAŞIK 14.500 DOLAR GELİRLE YÖNETİCİ ALACAK!",
-   "ozet": "Dünya Sağlık Örgütü (DSÖ), İstanbul’da görevlendirilmek üzere yönetici alım ilanı yayımladı.",
-   "metin": "📌 MAAŞ VE SOSYAL HAKLAR\n\n▪️ Yıllık 103.165 dolar başlangıç temel maaşı.\n▪️ Aylık 5.898 dolar değişken yaşam maliyeti ödeneği.\n▪️ Kesintiler öncesi aylık yaklaşık 14.500 dolar toplam gelir.\n▪️ 30 gün yıllık izin.\n▪️ Aile ve eğitim yardımı.\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ İlgili alanlarda yüksek lisans mezunu olmak.\n▪️ Bütçe planlaması ve sonuç odaklı yönetim alanlarında en az 10 yıl deneyim sahibi olmak.\n▪️ En az 5 yıl uluslararası düzeyde veya çok taraflı bir kuruluşta deneyim sahibi olmak.\n▪️ İleri düzeyde İngilizce bilmek.\n\n📌 BAŞVURU BİLGİLERİ\n\n▪️ Görev yeri: İstanbul.\n▪️ Pozisyon: Program Bütçesi, Kaynak Yönetimi ve Değerlendirme Birim Başkanı.\n▪️ Sözleşme süresi: 12 ay.\n▪️ İlan numarası: 2605378.\n▪️ Son başvuru: 23 Aralık 2026.\n▪️ Başvuru adresi: careers.who.int\n\nKaynak: Dünya Sağlık Örgütü iş ilanı.\n\nSiz bu ücret ve çalışma şartları hakkında ne düşünüyorsunuz?\n\n📌 Gönderiyi kaydetmeyi ve başvuru şartlarını taşıyan yakınlarınızla paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgp8u5dRQkE/",
-   "gorsel": "data/ig/17970303399215852.jpg"
   },
   {
    "id": "x6",
