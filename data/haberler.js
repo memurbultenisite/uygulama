@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18044582693648643",
+   "tarih": "2026-12-14",
+   "saat": "22:05",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "Öğretmenlerimizin, eğitim çalışanlarımızın ve atama bekleyen adaylarımızın sorunlarını…",
+   "ozet": "Öğretmenlerimizin, eğitim çalışanlarımızın ve atama bekleyen adaylarımızın sorunlarını, beklentilerini ve taleplerini Bakanlığın üst düzey yetkililerine ileteceğiz.",
+   "metin": "Siz taleplerinizi yazın, biz sesinizi duyuralım!",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg8Kg6pxRCs/",
+   "gorsel": "data/ig/18044582693648643.jpg"
+  },
+  {
    "id": "ig_17914596156669809",
    "tarih": "2026-12-14",
    "saat": "19:40",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgqCck0RPB-/",
    "gorsel": "data/ig/18118373587860985.jpg"
-  },
-  {
-   "id": "ig_18111056588249229",
-   "tarih": "2026-12-07",
-   "saat": "20:52",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "DANIŞTAY, SAĞLIK ÇALIŞANLARINA YÖNELİK ZORUNLU FORMA RENGİ UYGULAMASINI ASKIYA ALDI!",
-   "ozet": "Danıştay İdari Dava Daireleri Kurulu, Sağlık Bakanlığının 2025 yılında yayımladığı Kurumsal Kimlik Kılavuzu’nda yer alan belirli meslek gruplarına yönelik zorunlu forma rengi düzenlemesinin…",
-   "metin": "Danıştay İdari Dava Daireleri Kurulu, Sağlık Bakanlığının 2025 yılında yayımladığı Kurumsal Kimlik Kılavuzu’nda yer alan belirli meslek gruplarına yönelik zorunlu forma rengi düzenlemesinin yürütmesini durdurdu.\n\n📌 KARAR HANGİ PERSONELLERİ KAPSIYOR?\n\n▪️ Eczacılar\n▪️ Hemşireler\n▪️ Ebeler\n▪️ Sorumlu hemşireler ve ebeler\n▪️ Diyetisyenler\n▪️ Sosyal çalışmacılar\n▪️ Sağlık teknisyenleri ve teknikerleri\n▪️ Teknik hizmetler sınıfı personeli\n▪️ Ameliyathane personeli\n▪️ Temizlik personeli\n▪️ Müstahdemler\n▪️ Aşçılar\n\n📌 ZORUNLU FORMA RENGİ UYGULAMASI ASKIYA ALINDI\n\nKarar kapsamındaki meslek gruplarına yönelik forma rengi düzenlemesinin yürütmesi durduruldu. Ancak karar, düzenlemenin tamamen iptal edildiği anlamına gelmiyor.\n\nGözler şimdi Sağlık Bakanlığının atacağı adımlara çevrildi.\n\n📌 Sizce sağlık çalışanlarına forma rengi seçme özgürlüğü tanınmalı mı?\n\nGönderiyi kaydetmeyi ve çalışma arkadaşlarınızla paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgqAh9BR60Y/",
-   "gorsel": "data/ig/18111056588249229.jpg"
   },
   {
    "id": "x6",
