@@ -1,9 +1,35 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-15",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_18086711036727558",
+   "tarih": "2026-12-15",
+   "saat": "01:09",
+   "kategori": "Atama",
+   "manset": true,
+   "baslik": "AĞRI’DAN TÜM TÜRKİYE’YE ÖRNEK OLACAK UYGULAMA: SAĞLIK ÇALIŞANLARINA ÖZEL MİSAFİRHANE!",
+   "ozet": "Ağrı İl Sağlık Müdürlüğü, sağlık çalışanlarının konaklama ihtiyaçlarını karşılamak amacıyla hazırlanan misafirhanenin hizmete açılacağını duyurdu.",
+   "metin": "Sağlık çalışanları; görev, eğitim, seminer ve geçici görevlendirme süreçlerinde konforlu ve güvenli konaklama imkânından yararlanabilecek.\n\nSağlık çalışanlarının ihtiyaçlarına yönelik hayata geçirilen bu örnek uygulamanın 81 ilde yaygınlaştırılmasını temenni ediyor, emeği geçenlere teşekkür ediyoruz.\n\nKaynak: Ağrı İl Sağlık Müdürlüğü\n\nBu tür gelişmelerden haberdar olmak için @memurbulteni'ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg8fk4HRXC1/",
+   "gorsel": "data/ig/18086711036727558.jpg"
+  },
+  {
+   "id": "ig_18123742249981904",
+   "tarih": "2026-12-15",
+   "saat": "00:15",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "TİCARET BAKANLIĞINDAN ASGARİ ÜCRET ÖNCESİ FAHİŞ ZAM UYARISI!",
+   "ozet": "Ticaret Bakanlığı Basın ve Halkla İlişkiler Müşaviri Bekir Kaplan, 2027 yılı asgari ücretinin belirlenmesi öncesinde işletmelere yönelik önemli açıklamalarda bulundu.",
+   "metin": "Kaplan, asgari ücret artışının haksız fiyat artışlarına gerekçe oluşturamayacağını belirterek fırsatçılığa müsaade edilmeyeceğini vurguladı.\n\n📌 81 ilde denetimler gerçekleştirilecek.\n\n📌 Marketler, mağazalar, toptan ve perakende satış noktaları ile dijital pazaryerleri yakından takip edilecek.\n\n📌 Maliyetler, fiyat hareketleri ve geçmiş dönem fiyatları incelenecek.\n\n📌 Haksız ve fahiş fiyat artışı yaptığı tespit edilen işletmelere mevzuat kapsamında gerekli yaptırımlar uygulanacak.\n\nKaplan, vatandaşların emeğinin ve alım gücünün haksız kazanca alet edilmesine izin verilmeyeceğini ifade etti.\n\nGüncel ekonomik gelişmelerden haberdar olmak için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg8ZaTARu2x/",
+   "gorsel": "data/ig/18123742249981904.jpg"
+  },
   {
    "id": "ig_18044582693648643",
    "tarih": "2026-12-14",
@@ -760,32 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgqVGXrRr1v/",
    "gorsel": "data/ig/18126248713993757.jpg"
-  },
-  {
-   "id": "ig_18417988423095650",
-   "tarih": "2026-12-07",
-   "saat": "22:09",
-   "kategori": "Atama",
-   "manset": true,
-   "baslik": "İÇİŞLERİ BAKANLIĞINDAN VALİ VE KAYMAKAMLARA YENİ GENELGE! GÖSTERİŞLİ TÖRENLERE VE KONVOYLARA SON!",
-   "ozet": "İçişleri Bakanlığı, 7 Aralık 2026 tarihinde vali ve kaymakamların göreve başlama ve görevden ayrılma süreçlerine ilişkin yeni bir genelge yayımladı.",
-   "metin": "📌 TÖRENLERDE YENİ KURALLAR\n\n▪️ Gösterişli törenlerden ve araç konvoylarından kaçınılacak.\n▪️ Özel sahne ve dekor düzenlemeleri yapılmayacak.\n▪️ Memurlar, öğrenciler ve vatandaşlar toplu katılıma yönlendirilmeyecek.\n▪️ Kamu personelinin asli görevleri gözetilecek.\n\n📌 KİŞİSEL TANITIMA SINIRLAMA\n\n▪️ Tanıtım amaçlı dron çekimleri ve reklam niteliğindeki videolar hazırlanmayacak.\n▪️ Sosyal medya paylaşımlarında kamu hizmetleri ön planda tutulacak.\n\n📌 YERLİ ARAÇ VURGUSU\n\n▪️ Günlük hizmetlerde ve şehir içi ulaşımda, ihtiyaçlar doğrultusunda yerli üretim araçların tercih edilmesine özen gösterilecek.\n\nGenelgenin uygulanmasından vali ve kaymakamlar bizzat sorumlu olacak.\n\nKaynak: İçişleri Bakanlığı\n\nSizce bu düzenleme hakkında ne düşünüyorsunuz?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgqJXA-RzTd/",
-   "gorsel": "data/ig/18417988423095650.jpg"
-  },
-  {
-   "id": "ig_18118373587860985",
-   "tarih": "2026-12-07",
-   "saat": "21:08",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "ERDOĞAN: SAVUNMA SANAYİİNDE HENÜZ AÇIKLAYAMADIĞIMIZ YOĞUN ÇALIŞMALAR VAR!",
-   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan, 7 Aralık 2026 tarihinde Kabine Toplantısı'nın ardından savunma sanayiine ilişkin açıklamalarda bulundu.",
-   "metin": "📌 Erdoğan, savunma sanayii kuruluşlarının henüz kamuoyuna açıklanmayan özel alanlarda yoğun çalışmalar yürüttüğünü belirtti.\n\n📌 Yerli üretime öncelik verilmeye devam edileceğini ifade etti.\n\n📌 Söz konusu çalışmaların ayrıntıları açıklanmadı.\n\nKaynak: AA, TRT Haber\n\nTürkiye'nin savunma sanayiindeki gelişmelerini nasıl değerlendiriyorsunuz?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgqCck0RPB-/",
-   "gorsel": "data/ig/18118373587860985.jpg"
   },
   {
    "id": "x6",

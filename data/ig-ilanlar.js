@@ -1,59 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-15",
  "ilanlar": [
-  {
-   "id": "ig_17910226608606158",
-   "baslik": "KPSS ŞARTLI VE ŞARTSIZ 6 PERSONEL ALIMI YAPILACAK!",
-   "kurum": "",
-   "il": "Konya",
-   "puan": [
-    "P3"
-   ],
-   "enAz": 60,
-   "kont": 6,
-   "yer": "",
-   "son": "2026-12-14",
-   "yayin": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg5I3O-glM0/",
-   "kaynak": "https://www.instagram.com/p/Dg5I3O-glM0/",
-   "haber": "ig_17910226608606158",
-   "ig": true
-  },
-  {
-   "id": "ig_18132883103511841",
-   "baslik": "SAĞLIK BAKANLIĞI 5 SÜREKLİ İŞÇİ ALACAK!",
-   "kurum": "",
-   "il": "Burdur",
-   "puan": [
-    "KPSS"
-   ],
-   "enAz": 60,
-   "kont": 5,
-   "yer": "İŞKUR",
-   "son": "2026-12-14",
-   "yayin": "2026-12-11",
-   "url": "https://www.instagram.com/p/Dg0JXl-EcWK/",
-   "kaynak": "https://www.instagram.com/p/Dg0JXl-EcWK/",
-   "haber": "ig_18132883103511841",
-   "ig": true
-  },
-  {
-   "id": "ig_17954411868360313",
-   "baslik": "ANKARA POLİS MORAL EĞİTİM MERKEZİ KPSS ŞARTSIZ 5 İŞÇİ ALACAK!",
-   "kurum": "ankarapmem.pol.tr",
-   "il": "Ankara",
-   "puan": [],
-   "enAz": null,
-   "kont": 5,
-   "yer": "esube.iskur.gov.tr",
-   "son": "2026-12-14",
-   "yayin": "2026-12-09",
-   "url": "https://www.instagram.com/p/DguBHaWkYyD/",
-   "kaynak": "https://www.instagram.com/p/DguBHaWkYyD/",
-   "haber": "ig_17954411868360313",
-   "ig": true
-  },
   {
    "id": "ig_18124127215978467",
    "baslik": "BALIKESİR’DE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
