@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18654653827051180",
+   "tarih": "2026-12-14",
+   "saat": "15:21",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "ENGELLİ ÖĞRETMENLERE ATAMA MÜJDESİ!",
+   "ozet": "Millî Eğitim Bakanı Yusuf Tekin, engelli öğretmen adaylarının beklediği atamaya ilişkin açıklamada bulundu.",
+   "metin": "Bakan Tekin, Millî Eğitim Akademisinde eğitim süreci başlamadan önce engelli öğretmen atama sürecinin başlatılacağını açıkladı.\n\nAtama kontenjanları, branş dağılımı, başvuru şartları ve kesin atama takviminin önümüzdeki süreçte Millî Eğitim Bakanlığı tarafından açıklanması bekleniyor.\n\nEngelli öğretmen atamalarından ve güncel gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg7cNvxRhJw/",
+   "gorsel": "data/ig/18654653827051180.jpg"
+  },
+  {
    "id": "ig_17983181522924949",
    "tarih": "2026-12-14",
    "saat": "10:25",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgp8u5dRQkE/",
    "gorsel": "data/ig/17970303399215852.jpg"
-  },
-  {
-   "id": "ig_18352061083249473",
-   "tarih": "2026-12-07",
-   "saat": "19:54",
-   "kategori": "Mevzuat",
-   "manset": true,
-   "baslik": "ECZACILIKTA 73 YILLIK KANUN HÂLÂ YÜRÜRLÜKTE! ECZACILAR YENİ DÜZENLEME BEKLİYOR",
-   "ozet": "Türkiye’de eczacılık mesleğini ve eczanelerin faaliyetlerini düzenleyen, 18 Aralık 1953 tarihinde kabul edilen 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun, aradan geçen yaklaşık 73 yıla rağmen…",
-   "metin": "Türkiye’de eczacılık mesleğini ve eczanelerin faaliyetlerini düzenleyen, 18 Aralık 1953 tarihinde kabul edilen 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun, aradan geçen yaklaşık 73 yıla rağmen yürürlükte kalmaya devam ediyor.\n\nKanunun çeşitli maddelerinde yıllar içerisinde değişiklikler yapılsa da eczacılık alanında günümüz koşullarını dikkate alan kapsamlı bir düzenlemeye ihtiyaç duyuluyor.\n\n📌 YENİDEN DEĞERLENDİRİLMESİ BEKLENEN KONULAR\n\n▪️ Eczane açma ve ruhsatlandırma işlemleri. ▪️ 3.500 kişilik nüfus kriteri. ▪️ Eczane devir ve nakil şartları. ▪️ Yardımcı eczacılık uygulaması. ▪️ Genç eczacıların istihdam sorunları. ▪️ Eczanelerin ekonomik sürdürülebilirliği. ▪️ Eczacıların mesleki ve özlük hakları.\n\n1953 yılından bugüne sağlık sistemi, nüfus yapısı, teknoloji ve çalışma koşulları önemli ölçüde değişti.\n\nEczacıların mesleki sorunlarının giderilmesi ve vatandaşların ilaca erişiminin güçlendirilmesi amacıyla Sağlık Bakanlığı ve TBMM tarafından kapsamlı bir mevzuat çalışmasının yapılması önem taşıyor.\n\n73 yıllık kanunun günümüz ihtiyaçları doğrultusunda yeniden ele alınması gerekiyor.\n\nKaynak: 6197 sayılı Eczacılar ve Eczaneler Hakkında Kanun.\n\nBu konudaki gelişmelerden yararlanmak için @memurbulteni’ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgp56_BxpqF/",
-   "gorsel": "data/ig/18352061083249473.jpg"
   },
   {
    "id": "x6",
