@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18035367545923625",
+   "tarih": "2026-12-15",
+   "saat": "12:20",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "DİYARBAKIR’DA GÖREV YAPAN TARİH ÖĞRETMENİ FERDA SALIK, DÜNYANIN EN İYİ 50 ÖĞRETMENİ ARASINA GİRDİ!",
+   "ozet": "Diyarbakır’da görev yapan tarih öğretmeni Ferda Salık, Küresel Öğretmen Ödülü (Global Teacher Prize) kapsamında dünyanın en iyi 50 öğretmeni arasına seçilerek önemli bir başarıya imza attı.",
+   "metin": "Eğitim alanındaki çalışmaları ve öğrencilerine yönelik geliştirdiği projelerle uluslararası alanda dikkat çeken Ferda Salık, Türkiye’nin eğitimdeki başarısını dünya çapında temsil ediyor.\n\n🇹🇷 Eğitim dünyasındaki gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg9sUnvxMQQ/",
+   "gorsel": "data/ig/18035367545923625.jpg"
+  },
+  {
    "id": "ig_18145556569625192",
    "tarih": "2026-12-15",
    "saat": "11:50",
@@ -771,19 +784,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgt7aehERjk/",
    "gorsel": "data/ig/17942687988124836.jpg"
-  },
-  {
-   "id": "ig_18358030774253717",
-   "tarih": "2026-12-08",
-   "saat": "22:48",
-   "kategori": "Mevzuat",
-   "manset": true,
-   "baslik": "YARGITAY’DAN EMSAL KARAR: HAFTA TATİLİ VE RESMÎ TATİLLER YILLIK İZİNDEN DÜŞÜLEMEZ!",
-   "ozet": "Yargıtay 9. Hukuk Dairesi, yıllık izin dönemine denk gelen hafta tatili günlerinin işçilerin yıllık izin hakkından düşülemeyeceğine hükmetti.",
-   "metin": "📌 4857 sayılı İş Kanunu’nun 56. maddesi uyarınca hafta tatili, ulusal bayram ve genel tatil günleri yıllık izin süresinden sayılmaz.\n\n📌 Karar, İş Kanunu kapsamındaki kamu ve özel sektör işçilerini ilgilendiriyor.\n\n📌 Karar numarası:\n2025/9525 E. – 2026/757 K.\n\nSizce memurlar için de benzer bir düzenleme yapılmalı mı?\n\nGönderiyi kaydedin, çalışma arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgsypWzRE-q/",
-   "gorsel": "data/ig/18358030774253717.jpg"
   },
   {
    "id": "x6",
