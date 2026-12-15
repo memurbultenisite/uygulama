@@ -1,23 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "ilanlar": [
-  {
-   "id": "ig_18124127215978467",
-   "baslik": "BALIKESİR’DE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
-   "kurum": "",
-   "il": "Balıkesir",
-   "puan": [],
-   "enAz": null,
-   "kont": null,
-   "yer": "14 Aralık 2026 Pazartesi",
-   "son": "2026-12-15",
-   "yayin": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg4g_TMAgZo/",
-   "kaynak": "https://www.instagram.com/p/Dg4g_TMAgZo/",
-   "haber": "ig_18124127215978467",
-   "ig": true
-  },
   {
    "id": "ig_18120292817605142",
    "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ İŞÇİ ALIMI YAPILACAK!",
