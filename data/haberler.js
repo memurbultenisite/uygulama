@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17938611378410240",
+   "tarih": "2026-12-15",
+   "saat": "09:05",
+   "kategori": "Genel",
+   "manset": true,
+   "baslik": "15 BİN 755 TL’LİK EVDE BAKIM YARDIMI ÖDEMELERİ BAŞLADI!",
+   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Evde Bakım Yardımı ödemelerinin hak sahiplerinin hesaplarına yatırılmaya başlandığını açıkladı.",
+   "metin": "📌 Aylık yardım tutarı: 15.755 TL\n\n📌 Toplam ödeme tutarı: 7,8 milyar TL\n\n📌 Yararlanan vatandaş sayısı: 496 bin\n\nEvlerinde bakılan tam bağımlı vatandaşlara ve ailelerine ekonomik destek sağlamak amacıyla yapılan ödemeler hesaplara aktarılmaya başlandı.\n\nHak sahipleri, ödeme durumlarını e-Devlet üzerinden sorgulayabilir.\n\nKaynak: Aile ve Sosyal Hizmetler Bakanlığı\n\nSosyal yardımlardan ve güncel gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg9WCqOC4g-/",
+   "gorsel": "data/ig/17938611378410240.jpg"
+  },
+  {
    "id": "ig_18086711036727558",
    "tarih": "2026-12-15",
    "saat": "01:09",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgqauWwEWJ7/",
    "gorsel": "data/ig/18237106216322130.jpg"
-  },
-  {
-   "id": "ig_18126248713993757",
-   "tarih": "2026-12-07",
-   "saat": "23:51",
-   "kategori": "KPSS & Sınav",
-   "manset": true,
-   "baslik": "SAĞLIKTA ŞİDDET OLAYINDA YENİ GELİŞME! BELEDİYE BAŞKANI TUTUKLANDI!",
-   "ozet": "Kırıkkale’nin Karakeçili ilçesinde iki sağlık çalışanının yaralandığı olaya ilişkin Belediye Başkanı Hüseyin Özçelik ve iki yakını tutuklandı.",
-   "metin": "📌 ADLİ SÜREÇ\n\nOlayla ilgili adli süreç devam ederken Özçelik, sağlık personeline yönelik herhangi bir fiziki müdahalesinin olmadığını savundu.\n\n📌 SAĞLIKTA ŞİDDETE HAYIR!\n\nSağlık çalışanlarının güvenli bir ortamda görev yapabilmesi için caydırıcı tedbirlerin artırılması büyük önem taşıyor.\n\nSağlıkta şiddetin hiçbir gerekçesi olamaz!\n\nSizce sağlıkta şiddetin önlenmesi için hangi tedbirler alınmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nKaynak: DHA, ANKA\n\nGörsel temsilidir.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgqVGXrRr1v/",
-   "gorsel": "data/ig/18126248713993757.jpg"
   },
   {
    "id": "x6",
