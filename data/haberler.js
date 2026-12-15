@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18145556569625192",
+   "tarih": "2026-12-15",
+   "saat": "11:50",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "BATMAN’DA BANKALAR EĞİTİM ÇALIŞANLARINA 20 BİN TL’Yİ REVA GÖRDÜ!",
+   "ozet": "Batman İl Millî Eğitim Müdürlüğünün banka promosyon ihalesinde paylaşılan ilk teklifler dikkat çekti.",
+   "metin": "▪️ Yapı Kredi: 20.000 TL\n▪️ QNB: 20.000 TL\n▪️ Halkbank: Teşekkür mektubu\n▪️ Diğer 6 banka: İhaleye katılmadı.\n\nEğitim çalışanlarının maaşları üzerinden işlem yapan bankaların sunduğu bu teklifler, mevcut ekonomik koşullarda beklentilerin oldukça altında kaldı.\n\nEğitim çalışanları, emeklerine ve ekonomik koşullara yakışır bir promosyon almalıdır.\n\nBankaların tekliflerini yükseltmesi bekleniyor.\n\nPaylaşılan rakamlar ilk teklifler olup kesinleşmiş ihale sonucu değildir.\n\nGelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg9o87Zxfgo/",
+   "gorsel": "data/ig/18145556569625192.jpg"
+  },
+  {
+   "id": "ig_18112720334365423",
+   "tarih": "2026-12-15",
+   "saat": "11:45",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "MEB, MİLLÎ SPORCULARIN ÖĞRETMENLİK YERLEŞTİRME SONUÇLARINI AÇIKLADI!",
+   "ozet": "Millî Eğitim Bakanlığı, millî sporculara yönelik beden eğitimi alanında öğretmenlik mesleğine hazırlık eğitimi Kasım 2026 dönemi yerleştirme sonuçlarını açıkladı.",
+   "metin": "Adaylar, yerleştirme sonuçlarına kişisel e-Devlet şifreleriyle aşağıdaki resmî adres üzerinden ulaşabilecek.\n\n📌 Sonuç sorgulama: https://pbs.meb.gov.tr/sonuc\n\n📌 Duyuru tarihi: 15 Aralık 2026\n\nKaynak: Millî Eğitim Bakanlığı\n\nGüncel öğretmen atamaları ve eğitim haberlerinden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg9oVBaxRsE/",
+   "gorsel": "data/ig/18112720334365423.jpg"
+  },
+  {
+   "id": "ig_18122325440105971",
+   "tarih": "2026-12-15",
+   "saat": "10:42",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "EDREMİT MESLEK LİSESİ BAŞKENTTE EDREMİT’İN GURURU OLDU!",
+   "ozet": "Ankara Yüksek Hızlı Tren Garı’nda düzenlenen ve Millî Eğitim Bakanı Yusuf Tekin’in de katıldığı “Tutum, Yatırım ve Türk Malları Haftası Sergisi”nde Edremit Meslek Lisesi, Edremit’i başarıyla temsil…",
+   "metin": "Ankara Yüksek Hızlı Tren Garı’nda düzenlenen ve Millî Eğitim Bakanı Yusuf Tekin’in de katıldığı “Tutum, Yatırım ve Türk Malları Haftası Sergisi”nde Edremit Meslek Lisesi, Edremit’i başarıyla temsil etti.\n\nBalıkesirin Edremit İlçe Millî Eğitim Müdürü Ramazan Esmen’in öncülüğünde yürütülen eğitim çalışmaları kapsamında sergide yer alan okul, mesleki eğitimin önemini ortaya koyarak Edremit’in adını başkentte duyurdu.\n\nOkul yöneticilerinin, öğretmenlerin ve öğrencilerin emekleriyle ortaya konulan çalışmalar, Edremit için gurur kaynağı oldu.\n\nGelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dg9hKT7iQST/",
+   "gorsel": "data/ig/18122325440105971.jpg"
+  },
+  {
    "id": "ig_17938611378410240",
    "tarih": "2026-12-15",
    "saat": "09:05",
@@ -42,19 +81,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg8ZaTARu2x/",
    "gorsel": "data/ig/18123742249981904.jpg"
-  },
-  {
-   "id": "ig_18044582693648643",
-   "tarih": "2026-12-14",
-   "saat": "22:05",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "Öğretmenlerimizin, eğitim çalışanlarımızın ve atama bekleyen adaylarımızın sorunlarını…",
-   "ozet": "Öğretmenlerimizin, eğitim çalışanlarımızın ve atama bekleyen adaylarımızın sorunlarını, beklentilerini ve taleplerini Bakanlığın üst düzey yetkililerine ileteceğiz.",
-   "metin": "Siz taleplerinizi yazın, biz sesinizi duyuralım!",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg8Kg6pxRCs/",
-   "gorsel": "data/ig/18044582693648643.jpg"
   },
   {
    "id": "ig_17914596156669809",
@@ -758,34 +784,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgsypWzRE-q/",
    "gorsel": "data/ig/18358030774253717.jpg"
-  },
-  {
-   "id": "ig_18289518028293383",
-   "tarih": "2026-12-08",
-   "saat": "08:31",
-   "kategori": "Genel",
-   "manset": true,
-   "sonDakika": true,
-   "baslik": "BEKİR BOZDAĞ HAYATINI KAYBETTİ!",
-   "ozet": "Eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ, 8 Aralık 2026 tarihinde hayatını kaybetti.",
-   "metin": "",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgrQi6pIVIW/",
-   "gorsel": "data/ig/18289518028293383.jpg"
-  },
-  {
-   "id": "ig_18237106216322130",
-   "tarih": "2026-12-08",
-   "saat": "00:40",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "sonDakika": true,
-   "baslik": "ALANYA ALAADDİN KEYKUBAT ÜNİVERSİTESİ MÜLAKATSIZ 23 PERSONEL ALACAK!",
-   "ozet": "Paylaşılan ilan metnine göre lise, ön lisans ve lisans mezunu 23 sözleşmeli personel KPSS puan sıralamasıyla alınacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ Psikolog: 1\n▪️ Makine mühendisi: 1\n▪️ Biyomedikal cihaz teknikeri: 1\n▪️ Ağız ve diş sağlığı teknikeri: 6\n▪️ Tıbbi laboratuvar teknikeri: 2\n▪️ İlk ve acil yardım teknikeri: 1\n▪️ Büro personeli: 6\n▪️ Destek personeli (Temizlik/Kadın): 5\n\n📌 KPSS ŞARTI\n\n▪️ Psikolog ve mühendis: En az 70 puan.\n▪️ Diğer pozisyonlar: En az 60 puan.\n▪️ 2026 KPSS P3, P93 ve P94.\n\n📌 ÖZEL ŞARTLAR\n\n▪️ Mühendis ve tekniker pozisyonlarında 35 yaşını doldurmamış olmak.\n▪️ Psikolog pozisyonunda klinik psikolog olarak tescil edilmiş olmak.\n▪️ Destek personeli pozisyonunda lise mezunu olmak ve üst öğrenim mezunu olmamak.\n▪️ Yalnızca bir pozisyona başvurmak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 8 Aralık 2026, saat 09.00\n▪️ Bitiş: 22 Aralık 2026, saat 13.00\n\n📌 ÖNEMLİ UYARI\n\nPaylaşılan metinde dört yıllık kurumlar arası nakil sınırlaması bulunuyor.\n\nİlan henüz resmî kaynaklardan bağımsız olarak doğrulanamadı.\n\nResmî duyurular: pdb.alanya.edu.tr/duyuru\n\nBu gönderiyi kaydedebilir ve başvuru yapmayı düşünen arkadaşlarınızla paylaşabilirsiniz.\n\nSizin KPSS puanınız kaç?\n\nKamu personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgqauWwEWJ7/",
-   "gorsel": "data/ig/18237106216322130.jpg"
   },
   {
    "id": "x6",
