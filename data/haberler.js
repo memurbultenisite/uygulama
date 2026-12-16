@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17971256883236351",
+   "tarih": "2026-12-16",
+   "saat": "22:39",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "TÜRKİYE’NİN EN YIPRATICI 6 MESLEĞİ GÜNDEM OLDU!",
+   "ozet": "Çalışanların fiziksel ve psikolojik açıdan yaşadığı zorluklar yeniden gündeme geldi.",
+   "metin": "📌 PAYLAŞILAN MESLEK SIRALAMASI\n\n1️⃣ Polis\n2️⃣ Doktor\n3️⃣ Asker\n4️⃣ Hemşire\n5️⃣ Çağrı merkezi çalışanı\n6️⃣ Öğretmen\n\n📌 YIPRANMA NEDENLERİ\n\n▪️ Uzun çalışma saatleri\n▪️ Hayati riskler\n▪️ Yoğun stres\n▪️ Ağır sorumluluklar\n▪️ Performans baskısı\n▪️ Zorlu görev koşulları\n\nSosyal medyada paylaşılan sıralamanın bilimsel kaynağı henüz doğrulanmadı.\n\n💬 Sizce Türkiye’nin en yıpratıcı mesleği hangisi? Listede hangi meslekler eksik?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nÇalışanların hakları ve çalışma koşullarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBX9z7kcRB/",
+   "gorsel": "data/ig/17971256883236351.jpg"
+  },
+  {
+   "id": "ig_18093759980280800",
+   "tarih": "2026-12-16",
+   "saat": "22:34",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "MEB’DEN NORM KADRO HAMLESİ: ON BİNLERCE ÖĞRETMENİ İLGİLENDİREN DÜZENLEME GÜNDEMDE!",
+   "ozet": "Millî Eğitim Bakanlığı, norm kadro sorunlarının çözümüne yönelik 16-17 Aralık tarihlerinde çalıştay düzenliyor.",
+   "metin": "📌 ÇÖZÜM BEKLEYEN KONULAR\n\n▪️ Norm fazlası öğretmenlerin mağduriyetleri.\n▪️ Norm kadro belirleme kriterleri.\n▪️ Aile birliğinin korunması.\n▪️ Atama ve yer değiştirme süreçleri.\n\nHenüz yönetmelik değişikliği kesinleşmedi. Gözler çalıştayın sonuçlarına çevrildi.\n\nSizce norm kadro yönetmeliğinde hangi değişiklikler yapılmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nÖğretmenlerin özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBXdViRHjg/",
+   "gorsel": "data/ig/18093759980280800.jpg"
+  },
+  {
    "id": "ig_18658171774000936",
    "tarih": "2026-12-16",
    "saat": "21:27",
@@ -759,32 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgyCNuvR9bh/",
    "gorsel": "data/ig/18125521214318377.jpg"
-  },
-  {
-   "id": "ig_17888533170691444",
-   "tarih": "2026-12-10",
-   "saat": "23:19",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "SAĞLIK ÇALIŞANLARINA MÜJDE! NÖBET ÜCRETİNDE 6 SAAT ŞARTI KALDIRILDI!",
-   "ozet": "Anayasa Mahkemesi, sağlık çalışanlarının nöbet ücreti alabilmesi için aranan kesintisiz 6 saat şartını oy birliğiyle iptal etti.",
-   "metin": "📌 KARAR NE GETİRİYOR?\n\n▪️ Kesintisiz 6 saat nöbet tutma şartı kaldırıldı.\n▪️ Haftalık çalışma süresi dışında tutulan ve izinle karşılanamayan 6 saatten kısa nöbetler de ücretlendirilebilecek.\n▪️ Karar, ilgili kapsamdaki memurları ve sözleşmeli personeli ilgilendiriyor.\n\n📌 RESMÎ GAZETE BİLGİLERİ\n\n▪️ Yayım tarihi: 26 Kasım 2026\n▪️ Esas numarası: 2026/129\n▪️ Karar numarası: 2026/191\n\nSizce sağlık çalışanlarının nöbet ücretlerinde başka hangi düzenlemeler yapılmalı?\n\nGönderiyi kaydedin ve çalışma arkadaşlarınızla paylaşın.\n\nSağlık çalışanlarının özlük haklarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgx_xXIRnTY/",
-   "gorsel": "data/ig/17888533170691444.jpg"
-  },
-  {
-   "id": "ig_17947377369379380",
-   "tarih": "2026-12-10",
-   "saat": "22:03",
-   "kategori": "KPSS & Sınav",
-   "manset": true,
-   "baslik": "DEVLET KORUMASINDA YETİŞEN 3.708 GENÇ, KPSS VE MÜLAKAT ŞARTI OLMADAN KAMUYA YERLEŞTİRİLECEK!",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanlığı tarafından 2828 sayılı Sosyal Hizmetler Kanunu kapsamında kamuya yerleştirme tercihleri başladı.",
-   "metin": "📌 KİMLER BAŞVURABİLİR?\n\n▪️ Koruma veya bakım tedbiri kararı alınmış kişiler.\n▪️ En az iki yıl kuruluş bakımı veya koruyucu aile hizmetlerinden yararlananlar.\n▪️ Reşit olduğu tarihte bu hizmetlerden yararlanmaya devam edenler.\n▪️ Yasal süresinde başvurarak istihdam hakkı kazananlar.\n\n📌 YERLEŞTİRME DETAYLARI\n\n▪️ Toplam kontenjan: 3.708\n▪️ KPSS şartı yok.\n▪️ Mülakat yapılmayacak.\n▪️ Merkezi kura uygulanacak.\n▪️ En fazla 30 tercih yapılabilecek.\n▪️ Atamalar farklı kamu kurum ve kuruluşlarına gerçekleştirilecek.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 10 Aralık 2026\n▪️ Bitiş: 25 Aralık 2026\n▪️ Son tercih saati: 23.59\n▪️ Başvuru adresi: www.turkiye.gov.tr\n\n📌 ÖNEMLİ UYARI\n\nYerleştirme herkese açık değildir. Yalnızca ilgili dönemin hak sahibi listesinde bulunan kişiler tercih yapabilir.\n\nİstihdam hakkı yalnızca bir kez kullanılabilir.\n\n📌 Kaynak: Aile ve Sosyal Hizmetler Bakanlığı 2026 Aralık Dönemi Tercih Kılavuzu.\n\nGönderiyi kaydedin ve hak sahibi olan yakınlarınızla paylaşın.\n\nSiz hangi kurumu tercih edeceksiniz?\n\nKamuya yerleştirmelerle ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgx3IUDEQP7/",
-   "gorsel": "data/ig/17947377369379380.jpg"
   },
   {
    "id": "x6",
