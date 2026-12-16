@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18658171774000936",
+   "tarih": "2026-12-16",
+   "saat": "21:27",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "MİLYONLARIN BEKLEDİĞİ ZAM AÇIKLAMASI: ASGARİ ÜCRET VE EMEKLİYE EK ZAM GÜNDEMDE!",
+   "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, TBMM’de önemli açıklamalarda bulundu.",
+   "metin": "📌 ASGARİ ÜCRET\nYeni asgari ücret için görüşmeler devam ediyor.\n\n📌 EMEKLİLERE EK ZAM\nYasal artışlara ilave iyileştirme yapılması için çalışmalar sürüyor.\n\nHenüz zam oranları kesinleşmedi.\n\nSizce asgari ücret ve en düşük emekli maaşı ne kadar olmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nAsgari ücret ve emekli maaşları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBPw6UxeCX/",
+   "gorsel": "data/ig/18658171774000936.jpg"
+  },
+  {
+   "id": "ig_18120454424041518",
+   "tarih": "2026-12-16",
+   "saat": "21:09",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "MARMARA ÜNİVERSİTESİ LİSE MEZUNU 3 ŞOFÖR ALACAK!",
+   "ozet": "Marmara Üniversitesi, 4/B kapsamında 3 sözleşmeli şoför alımı yapacak.",
+   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ Lise mezunu olmak.\n▪️ Erkek aday olmak.\n▪️ 2026 KPSS P94 puanına sahip olmak.\n▪️ 35 yaşını doldurmamış olmak.\n▪️ B, eski tip E veya yeni tip D sınıfı ehliyete sahip olmak.\n▪️ En az 2 yıl şoförlük deneyimini SGK hizmet dökümüyle belgelemek.\n▪️ Ön lisans veya lisans mezunu olmamak.\n▪️ Aktif veya pasif örgün lisans öğrencisi olmamak.\n▪️ Vardiyalı çalışmaya uygun olmak.\n▪️ Askerlik görevini tamamlamış veya muaf olmak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Bitiş: 25 Aralık 2026, saat 13.00\n▪️ Sözlü sınav: 30 Aralık 2026\n\n📌 BAŞVURU YÖNTEMİ\n\nBaşvurular Kariyer Kapısı üzerinden yapılacak. Gerekli belgelerin Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim edilmesi zorunludur.\n\nKPSS sıralamasına göre kontenjanın 3 katı aday, eşit puanlı adaylar da dahil olmak üzere sözlü sınava çağrılacak.\n\nİlanı kaydetmeyi ve başvuru yapabilecek yakınlarınızla paylaşmayı unutmayın.\n\nSizce şoför alımlarında kontenjanlar artırılmalı mı?\n\nKamu personeli alım fırsatlarından yararlanmak için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBNqnLkQ25/",
+   "gorsel": "data/ig/18120454424041518.jpg"
+  },
+  {
+   "id": "ig_18005808224811905",
+   "tarih": "2026-12-16",
+   "saat": "20:45",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 60 VE 70 KPSS PUANIYLA 20 MEMUR ALACAK!",
+   "ozet": "Diyanet İşleri Başkanlığı toplam 20 personel alımı yapacak.",
+   "metin": "📌 KADRO DAĞILIMI\n\n▪️ 10 Diyanet İşleri Uzman Yardımcısı\n▪️ 7 Din İşleri Yüksek Kurulu Uzman Yardımcısı\n▪️ 3 Muhasebeci\n\n📌 UZMAN YARDIMCILIĞI ŞARTLARI\n\n▪️ En az dört yıllık dinî yükseköğrenim mezunu olmak.\n▪️ 1 Ocak 1992 ve sonrasında doğmuş olmak.\n▪️ 2025 veya 2026 KPSS P3 puanından en az 70 almak.\n▪️ İlgili yarışma sınavında iki kez başarısız olmamış olmak.\n▪️ Yazılı sınav ücreti 750 TL.\n\n📌 MUHASEBECİ ALIMI ŞARTLARI\n\n▪️ Muhasebe ve Finans Yönetimi, Maliye veya eş değer lisans bölümlerinden mezun olmak.\n▪️ 2026 KPSS P3 puanından en az 60 almak.\n▪️ İlanda özel yaş sınırı ve sınav ücreti belirtilmiyor.\n▪️ Yazılı sınav yapılmayacak. 9 aday ve son sıradaki adayla eşit puana sahip olanlar sözlü sınava çağrılacak.\n\n📌 BAŞVURU TARİHLERİ\n\n18–28 Aralık 2026\n\nSon başvuru saati: 16.30\nBaşvuru adresi: sinav.diyanet.gov.tr\n\nİlanı kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nSiz hangi kadroya başvuracaksınız?\n\nKamu personeli alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBK8MbERDY/",
+   "gorsel": "data/ig/18005808224811905.jpg"
+  },
+  {
    "id": "ig_18442447030146928",
    "tarih": "2026-12-16",
    "saat": "18:21",
@@ -746,45 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgx3IUDEQP7/",
    "gorsel": "data/ig/17947377369379380.jpg"
-  },
-  {
-   "id": "ig_17973502178964208",
-   "tarih": "2026-12-10",
-   "saat": "14:12",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "SAĞLIK BAKANI MEMİŞOĞLU: “TOPLUMUN YÜZDE 70’İ SAĞLIK HİZMETİNDEN MEMNUN\".",
-   "ozet": "Sağlık Bakanı Kemal Memişoğlu, TBMM'deki 2027 yılı bütçe görüşmelerinde sağlık hizmetlerinden memnuniyet oranına ilişkin açıklamalarda bulundu.",
-   "metin": "📌 MEMNUNİYET ORANI AÇIKLANDI\n\n▪️ Memnuniyet oranı yüzde 69,4'e yükseldi.\n▪️ Bir önceki yıla göre 6,2 puanlık artış gerçekleşti.\n\n📌 Kaynak: TBMM ve TÜİK 2025 Yaşam Memnuniyeti Araştırması.\n\nSiz sağlık hizmetlerinden memnun musunuz? Görüşlerinizi yorumlarda paylaşabilirsiniz.\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nSağlık hizmetleriyle ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgxBKMhRVMo/",
-   "gorsel": "data/ig/17973502178964208.jpg"
-  },
-  {
-   "id": "ig_18348784162276652",
-   "tarih": "2026-12-10",
-   "saat": "11:51",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BURSA TEKNİK ÜNİVERSİTESİ LİSE MEZUNU MÜLAKATSIZ PERSONEL ALACAK!",
-   "ozet": "Bursa Teknik Üniversitesi, KPSS puan sıralamasıyla 2 sözleşmeli destek personeli alacak.",
-   "metin": "📌 KONTENJAN BİLGİLERİ\n\n▪️ Destek personeli: 2 kadın\n▪️ Mezuniyet: Lise ve dengi okul\n▪️ 2026 KPSS P94: En az 70 puan\n▪️ İstihdam: 4/B sözleşmeli\n▪️ Yazılı ve sözlü sınav yok.\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ 35 yaşından gün almamış olmak.\n▪️ Örgün yükseköğretim öğrencisi veya mezunu olmamak.\n▪️ Açık öğretim ve uzaktan öğretim öğrencileri başvurabilir.\n▪️ Görevini yapmasına engel sağlık problemi bulunmamak.\n▪️ 657 sayılı Kanun'daki genel şartları taşımak.\n▪️ Emeklilik veya yaşlılık aylığı almamak.\n▪️ Kamu görevinden çıkarılmamış olmak.\n▪️ 4/B sözleşmeli istihdama ilişkin şartları taşımak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 10 Aralık 2026, saat 09.00\n▪️ Bitiş: 28 Aralık 2026, saat 13.00\n▪️ Sonuçlar: 6 Ocak 2027\n\n📌 İSTENEN BELGELER\n\n▪️ Kariyer Kapısı zorunlu başvuru belgeleri.\n▪️ Barkodlu SGK tescil ve hizmet dökümü.\n▪️ Özel şartlara ilişkin belgeler.\n▪️ Sağlık kurulu raporu atanmaya hak kazanılması durumunda istenecek.\n\n📌 RESMÎ BAŞVURU ADRESİ\n\nkariyerkapisi.gov.tr/isealim\n\nSonuçlar: www.btu.edu.tr\n\nBaşvuru yapmadan önce resmî ilan şartlarını inceleyiniz.\n\nGönderiyi kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSizin KPSS puanınız kaç?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgwxEzGEf99/",
-   "gorsel": "data/ig/18348784162276652.jpg"
-  },
-  {
-   "id": "ig_18092933069287883",
-   "tarih": "2026-12-10",
-   "saat": "11:40",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "NÜKLEER DÜZENLEME KURUMU 7 MEMUR ALACAK!",
-   "ozet": "Nükleer Düzenleme Kurumu, merkez teşkilatında görevlendirmek üzere 7 Veri Hazırlama ve Kontrol İşletmeni (VHKİ) alacak.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ Öğrenim düzeyi: Lisans\n▪️ 2026 KPSS P3: En az 80 puan\n▪️ Görev yeri: Ankara\n▪️ Alım yöntemi: Sözlü sınav\n\n📌 KİMLER BAŞVURABİLİR?\n\n▪️ İktisadi ve İdari Bilimler Fakültesi\n▪️ İktisadi, İdari ve Sosyal Bilimler Fakültesi\n▪️ İktisat Fakültesi\n▪️ İnsan ve Toplum Bilimleri Fakültesi\n▪️ İnsani ve Sosyal Bilimler Fakültesi\n▪️ İşletme Fakültesi\n▪️ İşletme ve Yönetim Bilimleri Fakültesi\n▪️ Siyasal Bilgiler Fakültesi\n▪️ Sosyal ve Beşerî Bilimler Fakültesi\n▪️ Yönetim Bilimleri Fakültesi\n\nBelirtilen fakültelerden veya YÖK tarafından denkliği kabul edilen yükseköğretim kurumlarından mezun olmak gerekiyor.\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ 657 sayılı Kanun'un 48. maddesindeki genel şartları taşımak.\n▪️ Başvuruda kullanılacak KPSS puanıyla merkezi yerleştirme kapsamında B grubu kadro veya pozisyona yerleştirilmemiş olmak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 21 Aralık 2026, saat 14.00\n▪️ Bitiş: 31 Aralık 2026, saat 23.59\n▪️ Sözlü sınav: 25-29 Ocak 2027\n\nKPSS sıralamasına göre 28 aday ve son sıradaki adayla eşit puana sahip olanlar sözlü sınava çağrılacak.\n\n📌 RESMÎ BAŞVURU ADRESİ\n\nkariyerkapisi.gov.tr\n\n📌 Kaynak: 10 Aralık 2026 tarihli Resmî Gazete ilanı.\n\nBaşvuru tarihlerini kaçırmamak için gönderiyi kaydedin ve aday arkadaşlarınızla paylaşın.\n\nSiz hangi bölümden mezunsunuz?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgwvzd6EbyL/",
-   "gorsel": "data/ig/18092933069287883.jpg"
   },
   {
    "id": "x6",

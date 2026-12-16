@@ -264,6 +264,42 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18005808224811905",
+   "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 60 VE 70 KPSS PUANIYLA 20 MEMUR ALACAK!",
+   "kurum": "",
+   "il": "Türkiye geneli",
+   "puan": [
+    "P3"
+   ],
+   "enAz": 70,
+   "kont": 60,
+   "yer": "",
+   "son": "2026-12-28",
+   "yayin": "2026-12-16",
+   "url": "https://www.instagram.com/p/DhBK8MbERDY/",
+   "kaynak": "https://www.instagram.com/p/DhBK8MbERDY/",
+   "haber": "ig_18005808224811905",
+   "ig": true
+  },
+  {
+   "id": "ig_18120454424041518",
+   "baslik": "MARMARA ÜNİVERSİTESİ LİSE MEZUNU 3 ŞOFÖR ALACAK!",
+   "kurum": "",
+   "il": "Türkiye geneli",
+   "puan": [
+    "P94"
+   ],
+   "enAz": 26,
+   "kont": 3,
+   "yer": "Kariyer Kapısı",
+   "son": "2026-12-30",
+   "yayin": "2026-12-16",
+   "url": "https://www.instagram.com/p/DhBNqnLkQ25/",
+   "kaynak": "https://www.instagram.com/p/DhBNqnLkQ25/",
+   "haber": "ig_18120454424041518",
+   "ig": true
+  },
+  {
    "id": "ig_17969645985228286",
    "baslik": "MARMARA ÜNİVERSİTESİ LİSE MEZUNU ŞOFÖR ALACAK!",
    "kurum": "",
