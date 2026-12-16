@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18027627236956247",
+   "tarih": "2026-12-16",
+   "saat": "13:46",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "BÜYÜKŞEHİR BELEDİYESİ 60 KPSS PUANIYLA 40 İTFAİYE ERİ ALACAK!",
+   "ozet": "Mersin Büyükşehir Belediyesi, 657 sayılı Devlet Memurları Kanunu kapsamında 40 itfaiye eri alımı yapacak. Kadın ve erkek adaylar başvurabilecek.",
+   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ 2026 KPSS P93 en az 60 puan.\n▪️ Sınav tarihinde 30 yaşını doldurmamış olmak.\n▪️ En az C sınıfı ehliyete sahip olmak.\n▪️ Erkeklerde en az 167 cm, kadınlarda en az 160 cm boyunda olmak.\n▪️ Boy ve kilo şartlarını karşılamak.\n\n📌 BAŞVURABİLECEK BÖLÜMLER\n\n▪️ İtfaiyecilik ve Sivil Savunma\n▪️ İtfaiyecilik ve Yangın Güvenliği\n▪️ Sivil Savunma ve İtfaiyecilik\n\n📌 BAŞVURU VE SINAV TAKVİMİ\n\n▪️ Sınava çağrılacak adayların ilanı: 3 Mart 2027\n▪️ Yazılı sınav: 16 Mart 2027\n▪️ Uygulamalı sınav: 17–23 Mart 2027\n\n📌 BAŞVURU YERİ\n\nBaşvurular, Mersin Büyükşehir Belediyesi İtfaiye Dairesi Başkanlığı Ata Eğitim Merkezi'ne şahsen yapılacak.\n\nResmî ilan: www.mersin.bel.tr\n\nGönderiyi kaydetmeyi ve başvuru yapabilecek arkadaşlarınızla paylaşmayı unutmayın.\n\nSiz başvuru yapmayı düşünüyor musunuz?\n\nYeni itfaiye eri alımları ve güncel kamu personeli ilanlarından haberdar olmak için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhAa8KXkQJG/",
+   "gorsel": "data/ig/18027627236956247.jpg"
+  },
+  {
    "id": "ig_17872579017692288",
    "tarih": "2026-12-16",
    "saat": "12:17",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgwhSYvCZFL/",
    "gorsel": "data/ig/17930386014200659.jpg"
-  },
-  {
-   "id": "ig_18120351722608542",
-   "tarih": "2026-12-09",
-   "saat": "22:30",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "İBB KPSS ŞARTI OLMADAN 15 DAİMİ ŞOFÖR ALACAK!",
-   "ozet": "İstanbul Büyükşehir Belediyesi iştiraki İSPER A.Ş., 15 daimi şoför istihdam edecek.",
-   "metin": "📌 BAŞVURU ŞARTLARI\n▪️ En az okuryazar olmak.\n▪️ En az B sınıfı ehliyete sahip olmak.\n▪️ İlanda KPSS, yaş ve deneyim şartı belirtilmedi.\n\n📌 GÖREV TANIMI\n▪️ Saha faaliyetlerinde çalışmak.\n▪️ Araç temizliği ve bakım takibini yapmak.\n▪️ Kurum içi ve kurum dışı evrak teslimatlarını gerçekleştirmek.\n▪️ Gerektiğinde yeterlilik belgesiyle motosiklet kullanmak.\n▪️ Şahsi kusur nedeniyle oluşabilecek cezai durumları kabul etmek.\n\n📌 ÇALIŞMA KOŞULLARI\n▪️ Daimi istihdam.\n▪️ Görev yeri: İstanbul geneli.\n▪️ Haftalık çalışma süresi: 45 saat.\n▪️ Çalışma saatleri: 08.00–17.00.\n\n📌 BAŞVURU BİLGİLERİ\n▪️ Başvuru tarihleri: 8–10 Aralık 2026.\n▪️ Başvuru adresi: https://kariyer.ibb.istanbul\n▪️ Genel Başvuru bölümünden başvuru yapılacak.\n▪️ Mülakat bilgileri mesaj veya e-posta yoluyla bildirilecek.\n\nKaynak: İŞKUR, 7 Aralık 2026 tarihli kurum dışı kamu işçi alımı ilan formu.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi belediyenin personel alımı yapmasını bekliyorsunuz?\n\nKamu işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgvVbMOkX6F/",
-   "gorsel": "data/ig/18120351722608542.jpg"
   },
   {
    "id": "x6",

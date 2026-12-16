@@ -388,6 +388,24 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18027627236956247",
+   "baslik": "BÜYÜKŞEHİR BELEDİYESİ 60 KPSS PUANIYLA 40 İTFAİYE ERİ ALACAK!",
+   "kurum": "",
+   "il": "Mersin",
+   "puan": [
+    "P93"
+   ],
+   "enAz": 60,
+   "kont": 40,
+   "yer": "15–19 Şubat 2027",
+   "son": null,
+   "yayin": "2026-12-16",
+   "url": "https://www.instagram.com/p/DhAa8KXkQJG/",
+   "kaynak": "https://www.instagram.com/p/DhAa8KXkQJG/",
+   "haber": "ig_18027627236956247",
+   "ig": true
+  },
+  {
    "id": "ig_18242286028319414",
    "baslik": "SABİHA GÖKÇEN HAVALİMANINDA 53 BİN TL MAAŞLA GÜVENLİK GÖREVLİSİ ALIMI!",
    "kurum": "",
