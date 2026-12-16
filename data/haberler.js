@@ -5,6 +5,20 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17872579017692288",
+   "tarih": "2026-12-16",
+   "saat": "12:17",
+   "kategori": "Genel",
+   "manset": true,
+   "sonDakika": true,
+   "baslik": "KIRIKKALE ÜNİVERSİTESİ HASTANESİ ACİL SERVİSİ, BÜYÜKŞEHİRLERE ÖRNEK OLACAK HİZMET ANLAYIŞIYLA TAKDİR TOPLUYOR!",
+   "ozet": "Tarafımıza ulaşan geri bildirimlere göre Kırıkkale Üniversitesi Tıp Fakültesi Hastanesi Acil Servis ekibi, hastalara gösterdiği ilgi, çözüm odaklı yaklaşımı ve özverili çalışmalarıyla dikkat çekiyor.",
+   "metin": "Bazı büyükşehirlerdeki hastanelerle kıyaslandığında hasta iletişimi, ilgi ve çözüm üretme konusunda öne çıktığı ifade edilen acil servis ekibinin gayreti takdir topluyor.\n\nYoğun çalışma temposuna ve zorlu nöbet şartlarına rağmen insan hayatı için mücadele eden hekimler, hemşireler, sağlık teknikerleri ve destek personeli, ekip dayanışmasının güzel bir örneğini sergiliyor.\n\nSağlık hizmetinde farkı yaratan yalnızca hastanenin büyüklüğü veya bulunduğu şehir değil, çalışanların özverisi ve hastalarına verdiği değerdir.\n\nKırıkkale Üniversitesi Tıp Fakültesi Hastanesi Acil Servis ekibinin emeğini, fedakârlığını ve çözüm odaklı hizmet anlayışını takdir ediyoruz.\n\nSağlık gündemindeki gelişmelerden haberdar olmak için @memurbulteni'ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhAQzETxMet/",
+   "gorsel": "data/ig/17872579017692288.jpg"
+  },
+  {
    "id": "ig_18134164042694990",
    "tarih": "2026-12-16",
    "saat": "11:36",
@@ -771,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgvVbMOkX6F/",
    "gorsel": "data/ig/18120351722608542.jpg"
-  },
-  {
-   "id": "ig_18117221378132824",
-   "tarih": "2026-12-09",
-   "saat": "22:28",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "İÇİŞLERİ BAKANLIĞININ 1.170 PERSONEL ALIMINA 234 BİNİ AŞKIN BAŞVURU YAPILDIĞI BELİRTİLİYOR!",
-   "ozet": "İçişleri Bakanlığının 1.170 sözleşmeli personel alımına yönelik başvurular devam ediyor.",
-   "metin": "Sosyal medyaya yansıyan bilgilere göre başvuru sayısının 234 bini aştığı belirtiliyor. Bu sayı henüz resmî olarak doğrulanmadı.\n\n📌 BAŞVURU BİLGİLERİ\n\n▪️ Asgari KPSS puanı: 60\n▪️ Son başvuru: 11 Aralık 2026, saat 16.00\n▪️ Başvuru adresi: turkiye.gov.tr\n\n📌 Sizce başvuru sayısı kaç bine ulaşır?\n\nGelişmeleri kaçırmamak için gönderiyi kaydedin ve başvuru yapacak arkadaşlarınızla paylaşın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgvVGldRvwp/",
-   "gorsel": "data/ig/18117221378132824.jpg"
   },
   {
    "id": "x6",
