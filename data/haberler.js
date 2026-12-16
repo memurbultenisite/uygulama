@@ -1,9 +1,22 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-15",
+ "guncelleme": "2026-12-16",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_17964176280270988",
+   "tarih": "2026-12-16",
+   "saat": "10:27",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "TIBBİ SEKRETERİN TEŞVİK EK ÖDEMESİNDE 8 KAT KATSAYI ARTIŞI KARARI!",
+   "ozet": "İzmir Bölge İdare Mahkemesi, ameliyathane deposunda görev yapan bir tıbbi sekreterin teşvik ek ödemesinin 0,10 yerine 0,80 katsayısı üzerinden hesaplanmasına hükmetti.",
+   "metin": "10 Kasım 2026 tarihinde oy birliğiyle verilen karar, benzer birimlerde görev yapan sağlık çalışanlarının teşvik ek ödemelerine ilişkin uyuşmazlıkları açısından önem taşıyor.\n\nKarara karşı Danıştay nezdinde temyiz yolu açık olup karar, tüm sağlık çalışanları için doğrudan bir katsayı artışı anlamına gelmiyor.\n\nSağlık çalışanlarının mali ve özlük haklarına ilişkin gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhAEKmrRbM_/",
+   "gorsel": "data/ig/17964176280270988.jpg"
+  },
   {
    "id": "ig_18035367545923625",
    "tarih": "2026-12-15",
@@ -771,19 +784,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgt-2iskVmj/",
    "gorsel": "data/ig/18104848436420645.jpg"
-  },
-  {
-   "id": "ig_17942687988124836",
-   "tarih": "2026-12-09",
-   "saat": "09:24",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "MEB'DE ŞUBE MÜDÜRLÜĞÜ GÖREVDE YÜKSELME SINAV TAKVİMİ AÇIKLANDI!",
-   "ozet": "Millî Eğitim Bakanlığı, 450 şube müdürü kadrosuna yönelik görevde yükselme sözlü sınavının takvimini açıkladı.",
-   "metin": "📌 SINAV TAKVİMİ\n\n▪️ Sınav giriş belgeleri: 15 Aralık 2026\n▪️ Sözlü sınav: 22-28 Aralık 2026\n▪️ Sonuçların açıklanması: 8 Ocak 2027\n▪️ Sınav merkezi: Ankara\n\n📌 KİMLER KATILABİLECEK?\n\n7 Şubat 2026 tarihinde gerçekleştirilen görevde yükselme yazılı sınavından 80 ve üzeri puan alan adaylar sözlü sınava katılabilecek.\n\n📌 KAYNAK\n\nMillî Eğitim Bakanlığı – 8 Aralık 2026 tarihli resmî duyuru.\nmeb.gov.tr\n\nGönderiyi kaydedin ve ilgili meslektaşlarınızla paylaşın.\n\nGörevde yükselme süreci hakkında ne düşünüyorsunuz?\n\nMEB personelinin görevde yükselme süreçlerine ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgt7aehERjk/",
-   "gorsel": "data/ig/17942687988124836.jpg"
   },
   {
    "id": "x6",
