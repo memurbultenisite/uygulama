@@ -1,57 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-16",
+ "guncelleme": "2026-12-17",
  "ilanlar": [
-  {
-   "id": "ig_18048351518830983",
-   "baslik": "ANKARA’DA EN AZ LİSE MEZUNU 200 ŞOFÖR ALINACAK!",
-   "kurum": "",
-   "il": "Ankara",
-   "puan": [],
-   "kpssBilinmiyor": true,
-   "enAz": null,
-   "kont": 200,
-   "yer": "İŞKUR",
-   "son": "2026-12-16",
-   "yayin": "2026-12-16",
-   "url": "https://www.instagram.com/p/DhAKoXXEW7O/",
-   "kaynak": "https://www.instagram.com/p/DhAKoXXEW7O/",
-   "haber": "ig_18048351518830983",
-   "ig": true
-  },
-  {
-   "id": "ig_18158153887541183",
-   "baslik": "BELEDİYEYE DAİMİ KADRODA TİYATRO OYUNCUSU ALINACAK!",
-   "kurum": "",
-   "il": "Ankara",
-   "puan": [],
-   "kpssBilinmiyor": true,
-   "enAz": null,
-   "kont": null,
-   "yer": "İŞKUR",
-   "son": "2026-12-16",
-   "yayin": "2026-12-16",
-   "url": "https://www.instagram.com/p/DhAJTvDEf30/",
-   "kaynak": "https://www.instagram.com/p/DhAJTvDEf30/",
-   "haber": "ig_18158153887541183",
-   "ig": true
-  },
-  {
-   "id": "ig_18120292817605142",
-   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ İŞÇİ ALIMI YAPILACAK!",
-   "kurum": "",
-   "il": "Afyonkarahisar",
-   "puan": [],
-   "enAz": null,
-   "kont": null,
-   "yer": "İŞKUR",
-   "son": "2026-12-16",
-   "yayin": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg5RaQDglxd/",
-   "kaynak": "https://www.instagram.com/p/Dg5RaQDglxd/",
-   "haber": "ig_18120292817605142",
-   "ig": true
-  },
   {
    "id": "ig_18366650089218388",
    "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",

@@ -1,9 +1,22 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-16",
+ "guncelleme": "2026-12-17",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_18457371673135358",
+   "tarih": "2026-12-17",
+   "saat": "00:38",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "DÜNYA SAĞLIK ÖRGÜTÜNDEN ÇARPICI TESPİT: GECE NÖBETLERİ KANSER RİSKİ TAŞIYOR! SAĞLIK ÇALIŞANLARININ…",
+   "ozet": "DÜNYA SAĞLIK ÖRGÜTÜNDEN ÇARPICI TESPİT: GECE NÖBETLERİ KANSER RİSKİ TAŞIYOR! SAĞLIK ÇALIŞANLARININ HAKLARI İYİLEŞTİRİLMELİ!",
+   "metin": "Dünya Sağlık Örgütüne bağlı IARC, gece vardiyasında çalışmayı muhtemel kanserojen (Grup 2A) olarak sınıflandırıyor.\n\n📌 SAĞLIK ÇALIŞANLARININ TALEPLERİ\n\n▪️ Gece nöbet ücretleri artırılmalı.\n▪️ Nöbet süreleri yeniden düzenlenmeli.\n▪️ Dinlenme hakları güvence altına alınmalı.\n▪️ Personel eksikliği giderilmeli.\n▪️ Düzenli sağlık taramaları yapılmalı.\n\nBaşkalarının hayatını kurtaran sağlık çalışanlarının kendi sağlıkları da korunmalı!\n\nKaynak: IARC, 124 No'lu Bilimsel Rapor (2020).\n\nSizce gece nöbet ücretleri ne kadar olmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nSağlık çalışanlarının özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhBlpXwRqyf/",
+   "gorsel": "data/ig/18457371673135358.jpg"
+  },
   {
    "id": "ig_17971256883236351",
    "tarih": "2026-12-16",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgyNt3TAnUK/",
    "gorsel": "data/ig/18040482668853744.jpg"
-  },
-  {
-   "id": "ig_18125521214318377",
-   "tarih": "2026-12-10",
-   "saat": "23:40",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "ANKARA’DA MEMURLARA KAR İZNİ! YARIN KİMLER İŞE GİTMEYECEK?",
-   "ozet": "Ankara’da beklenen yoğun kar yağışı, buzlanma ve don nedeniyle bazı kamu çalışanları 11 Aralık 2026 Cuma günü idari izinli sayılacak.",
-   "metin": "📌 İDARİ İZİN KAPSAMINDAKİ PERSONELLER\n\n▪️ Gazi ve malul personel\n▪️ Engelli personel\n▪️ Hamile çalışanlar\n▪️ Ağır kronik rahatsızlığı bulunanlar\n▪️ Çocuğu kreşe, anaokuluna veya ilkokula devam eden kadın personel\n\nKarar, Ankara Valiliğine bağlı kamu kurum ve kuruluşlarında görev yapan belirtilen personeli kapsıyor.\n\n📌 Kaynak: Ankara Valiliğinin basına yansıyan açıklaması.\n\nSizce idari izin kapsamı genişletilmeli mi?\n\nGönderiyi kaydetmeyi ve ilgili kamu çalışanlarıyla paylaşmayı unutmayın.\n\nKamu çalışanlarına yönelik idari izin kararları, resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgyCNuvR9bh/",
-   "gorsel": "data/ig/18125521214318377.jpg"
   },
   {
    "id": "x6",
