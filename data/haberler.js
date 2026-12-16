@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18442447030146928",
+   "tarih": "2026-12-16",
+   "saat": "18:21",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "KONYA BÜYÜKŞEHİR BELEDİYESİ EN AZ 60 KPSS PUANIYLA 246 MEMUR ALACAK!",
+   "ozet": "Konya Büyükşehir Belediyesi, 657 sayılı Devlet Memurları Kanunu kapsamında toplam 246 personel alımı yapacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 100 İtfaiye Eri\n▪️ 52 Memur\n▪️ 52 Mühendis\n▪️ 28 Tekniker\n▪️ 6 Mimar\n▪️ 3 Şehir Plancısı\n▪️ 2 İç Mimar\n▪️ 2 Tercüman\n▪️ 1 Peyzaj Mimarı\n\n📌 KPSS PUAN ŞARTLARI\n\n▪️ Memur: 60\n▪️ İtfaiye eri: 65\n▪️ Tekniker: 65-70\n▪️ Diğer kadrolar: 70\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ 657 sayılı Kanun'un genel şartlarını taşımak.\n▪️ İlgili ön lisans veya lisans programından mezun olmak.\n▪️ 2026 KPSS'den yeterli puanı almak.\n▪️ Kadroya göre en az B veya C sınıfı ehliyete sahip olmak.\n▪️ Tercüman kadrosu için İngilizce YDS A düzeyi veya denk belgeye sahip olmak.\n\nİtfaiye eri adayları için ayrıca erkek olmak, sınav tarihinde 30 yaşını doldurmamış olmak ve boy, kilo ile sağlık şartlarını taşımak gerekiyor.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ İtfaiye eri: 25-29 Ocak 2027\n▪️ Diğer kadrolar: 9-11 Şubat 2027\n▪️ Sınava katılacak adayların ilanı: 18 Şubat 2027\n▪️ İtfaiye eri sınavı: 22 Şubat 2027\n▪️ Diğer kadroların sözlü sınavı: 23 Mart 2027\n\nİtfaiye eri başvuruları şahsen, diğer kadroların başvuruları elektronik ortamda alınacak.\n\nElektronik başvuru: memuralim.konya.bel.tr\n\nBaşvurular henüz başlamadı.\n\nKaynak: Konya Büyükşehir Belediyesi\n\nGönderiyi kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nSiz hangi kadroya başvuracaksınız?\n\nKamu personeli alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhA6d0cAiUp/",
+   "gorsel": "data/ig/18442447030146928.jpg"
+  },
+  {
    "id": "ig_18027627236956247",
    "tarih": "2026-12-16",
    "saat": "13:46",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgwvzd6EbyL/",
    "gorsel": "data/ig/18092933069287883.jpg"
-  },
-  {
-   "id": "ig_17930386014200659",
-   "tarih": "2026-12-10",
-   "saat": "09:33",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "POLİSLERE EK ÖDEME VE FAZLA MESAİ ÜCRETİ İÇİN HAZIRLIK!",
-   "ozet": "İçişleri Bakanı Mustafa Çiftçi, TBMM’deki bütçe görüşmelerinde polislerin mali ve özlük haklarına yönelik yürütülen çalışmaları açıkladı.",
-   "metin": "📌 YÜRÜTÜLEN ÇALIŞMALAR\n\n▪️ Fazla mesai ücreti verilmesi.\n▪️ Görev riski ve iş yoğunluğuna göre ilave ödeme yapılması.\n▪️ Yeni Emniyet Teşkilatı Personel Kanunu hazırlanması.\n▪️ Çalışma şartlarının ve özlük haklarının iyileştirilmesi.\n\nDüzenlemelere ilişkin hazırlıklar devam ediyor.\n\n📌 Kaynak: TBMM\n\nSizce polislerin özlük haklarında öncelikle hangi düzenleme yapılmalı?\n\nGönderiyi kaydetmeyi ve emniyet personeliyle paylaşmayı unutmayın.\n\nResmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgwhSYvCZFL/",
-   "gorsel": "data/ig/17930386014200659.jpg"
   },
   {
    "id": "x6",

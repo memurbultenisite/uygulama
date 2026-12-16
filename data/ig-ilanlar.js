@@ -372,6 +372,24 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18442447030146928",
+   "baslik": "KONYA BÜYÜKŞEHİR BELEDİYESİ EN AZ 60 KPSS PUANIYLA 246 MEMUR ALACAK!",
+   "kurum": "",
+   "il": "Konya",
+   "puan": [
+    "KPSS"
+   ],
+   "enAz": 60,
+   "kont": 246,
+   "yer": "",
+   "son": "2027-02-11",
+   "yayin": "2026-12-16",
+   "url": "https://www.instagram.com/p/DhA6d0cAiUp/",
+   "kaynak": "https://www.instagram.com/p/DhA6d0cAiUp/",
+   "haber": "ig_18442447030146928",
+   "ig": true
+  },
+  {
    "id": "ig_18016930892761590",
    "baslik": "IĞDIR’DA KPSS ŞARTI OLMADAN 7 PERSONEL ALINACAK!",
    "kurum": "",
