@@ -5,6 +5,20 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18129991199296508",
+   "tarih": "2026-12-17",
+   "saat": "10:52",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "sonDakika": true,
+   "baslik": "MERKEZİ ATAMA ÖNCESİ ÖSYM SİSTEMİNE ERİŞİM SORUNU!",
+   "ozet": "Merkezi atama tercih kılavuzunun yayımlanması beklenirken ÖSYM sisteminde erişim sorunu yaşandığı bildirildi.",
+   "metin": "📌 TERCİH TARİHLERİ\n17-24 Aralık 2026.\n\n📌 Gözler ÖSYM'nin yayımlayacağı tercih kılavuzuna çevrildi.\n\nSiz de sisteme erişim sorunu yaşıyor musunuz?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nMerkezi atamalarla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhCr0OFxEYv/",
+   "gorsel": "data/ig/18129991199296508.jpg"
+  },
+  {
    "id": "ig_18457371673135358",
    "tarih": "2026-12-17",
    "saat": "00:38",
@@ -772,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzT5NjgsBn/",
    "gorsel": "data/ig/18401605570204522.jpg"
-  },
-  {
-   "id": "ig_18040482668853744",
-   "tarih": "2026-12-11",
-   "saat": "01:21",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "ÇANAKKALE ONSEKİZ MART ÜNİVERSİTESİ 60 KPSS PUANIYLA MÜLAKATSIZ PSİKOLOG ALACAK!",
-   "ozet": "Paylaşılan ilan bilgilerine göre 2 sözleşmeli psikolog alımı yapılması bekleniyor.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ İstihdam: 4/B sözleşmeli personel\n▪️ Görev yeri: Çanakkale\n▪️ KPSS puan sıralamasıyla yerleştirme\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Psikoloji lisans mezunu olmak.\n▪️ Sağlık Bakanlığı tarafından klinik psikolog olarak tescil edilmiş olmak ve bunu belgelendirmek.\n▪️ 657 sayılı Kanun’un 48. maddesindeki şartları taşımak.\n▪️ Emeklilik veya yaşlılık aylığı almamak.\n▪️ Nöbet usulü çalışmaya engel durumu bulunmamak.\n\n📌 PAYLAŞILAN BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026 – 09.00\n▪️ Bitiş: 25 Aralık 2026 – 13.00\n▪️ Kurum duyuruları: personel.comu.edu.tr\n\n📌 DİKKAT\n\nİlan bilgileri henüz resmî kaynaklardan doğrulanamamıştır. Başvuru öncesinde kurumun resmî duyurularını kontrol edin.\n\nGönderiyi kaydedin ve arkadaşlarınızla paylaşın.\n\nPsikolog kontenjanları artırılmalı mı?\n\nKamu personeli alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgyNt3TAnUK/",
-   "gorsel": "data/ig/18040482668853744.jpg"
   },
   {
    "id": "x6",
