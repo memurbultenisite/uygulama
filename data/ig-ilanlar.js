@@ -3,6 +3,34 @@ window.MB_IG_ILANLAR = {
  "guncelleme": "2026-12-17",
  "ilanlar": [
   {
+   "id": "ig_17888547663526401",
+   "baslik": "HAZİNE VE MALİYE BAKANLIĞI 80 KPSS PUANIYLA 100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK!",
+   "kurum": "",
+   "il": "Ankara",
+   "puan": [
+    "P17",
+    "P18",
+    "P22",
+    "P23",
+    "P27",
+    "P28",
+    "P47",
+    "P48",
+    "P1",
+    "P2",
+    "P3"
+   ],
+   "enAz": 80,
+   "kont": 100,
+   "yer": "Kariyer Kapısı",
+   "son": "2026-12-17",
+   "yayin": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhDBni6EbpT/",
+   "kaynak": "https://www.instagram.com/p/DhDBni6EbpT/",
+   "haber": "ig_17888547663526401",
+   "ig": true
+  },
+  {
    "id": "ig_18366650089218388",
    "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
    "kurum": "",

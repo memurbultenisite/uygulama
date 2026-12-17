@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17888547663526401",
+   "tarih": "2026-12-17",
+   "saat": "14:02",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "HAZİNE VE MALİYE BAKANLIĞI 80 KPSS PUANIYLA 100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK!",
+   "ozet": "Vergi Denetim Kurulu Başkanlığı bünyesinde 100 personel istihdam edilecek.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ Hukuk, SBF, İktisat, İşletme ve İİBF: 80 kişi\n▪️ Mühendislik: 20 kişi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ 2025 veya 2026 KPSS'den en az 80 puan almak.\n▪️ 1 Ocak 1992 ve sonrasında doğmuş olmak.\n▪️ İlgili lisans bölümlerinden mezun olmak.\n▪️ Giriş sınavına daha önce en fazla iki kez katılmış olmak.\n▪️ İlanda belirtilen genel ve özel şartları taşımak.\n\n📌 KPSS PUAN TÜRLERİ\n\n▪️ Hukuk ve İİBF grubu: P17, P18, P22, P23, P27, P28, P47, P48\n▪️ Mühendislik: P1, P2, P3\n\n📌 SINAV TARİHLERİ\n\n▪️ Hukuk ve İİBF grubu: 3-4 Nisan 2027\n▪️ Mühendislik: 3 Nisan 2027\n▪️ Sınav yeri: Ankara\n\n📌 BAŞVURU TARİHLERİ\n\n1-12 Mart 2027\nSon başvuru saati: 17.30\n\nKaynak: 17 Aralık 2026 tarihli Resmî Gazete.\n\nSiz hangi bölümden mezunsunuz?\n\nGönderiyi kaydetmeyi ve arkadaşlarınızla paylaşmayı unutmayın.\n\nKamu personeli alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhDBni6EbpT/",
+   "gorsel": "data/ig/17888547663526401.jpg"
+  },
+  {
    "id": "ig_18031739384869582",
    "tarih": "2026-12-17",
    "saat": "12:42",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzmLtDCsMu/",
    "gorsel": "data/ig/18109354790567024.jpg"
-  },
-  {
-   "id": "ig_18031212152703662",
-   "tarih": "2026-12-11",
-   "saat": "13:14",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "MERSİN AKDENİZ BELEDİYESİ 50 DAİMİ PERSONEL ALACAK! BAŞVURULARDA SON GÜN!",
-   "ozet": "Yayımlanan ilanlara göre Akdeniz Belediyesi Personel A.Ş. bünyesinde 11 farklı meslek grubunda toplam 50 daimi personel istihdam edilmesi öngörülüyor.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 35 çöp toplama işçisi\n▪️ 3 kaynak ustası\n▪️ 2 daldırma boya ustası\n▪️ 2 marangoz ustası\n▪️ 2 sıhhi ve su tesisat ustası\n▪️ 1 elektrik ustası\n▪️ 1 inşaat teknikeri\n▪️ 1 harita teknikeri\n▪️ 1 inşaat mühendisi\n▪️ 1 harita mühendisi\n▪️ 1 elektrik/elektronik mühendisi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Çöp toplama işçisi: 18-30 yaş, ilkokul-lise mezuniyeti.\n▪️ Usta kadroları: 18-35 yaş, ilgili mesleki yeterlilik ve ustalık belgesi.\n▪️ Tekniker ve mühendisler: 18-40 yaş, ilgili bölüm mezuniyeti.\n▪️ Genel ve özel başvuru şartlarını taşımak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 9 Aralık 2026\n▪️ Son başvuru: 11 Aralık 2026 Cuma\n▪️ Görüşmeler: 14-18 Aralık 2026\n\n📌 BAŞVURU ADRESİ\n\nMesudiye Mahallesi, 5113 Sokak, No:45, Akdeniz/Mersin.\n\nBaşvurular şahsen yapılacaktır.\n\n📌 RESMÎ İLAN KANALI\n\nwww.iskur.gov.tr\nKurum Dışı Kamu İşçi Alım İlanları\n\nBoya ustası ilanının resmî belgesi ayrıca kontrol edilmelidir.\n\nAlımlar belediye şirketi bünyesinde gerçekleştirilecek olup memur ataması niteliğinde değildir.\n\nGönderiyi kaydedin, başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz hangi meslek grubunda alım bekliyorsunuz?\n\nBelediye personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgzfTarAliC/",
-   "gorsel": "data/ig/18031212152703662.jpg"
   },
   {
    "id": "x6",
