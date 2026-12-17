@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18174448750476545",
+   "tarih": "2026-12-17",
+   "saat": "15:55",
+   "kategori": "Genel",
+   "manset": true,
+   "baslik": "Memur Bülteni paylaşımı",
+   "ozet": "",
+   "metin": "",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhDOiIMxula/",
+   "gorsel": "data/ig/18174448750476545.jpg"
+  },
+  {
    "id": "ig_17888547663526401",
    "tarih": "2026-12-17",
    "saat": "14:02",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgzp10sggdf/",
    "gorsel": "data/ig/17969645985228286.jpg"
-  },
-  {
-   "id": "ig_18109354790567024",
-   "tarih": "2026-12-11",
-   "saat": "14:14",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "ENGELLİ ÖĞRETMEN ATAMALARIYLA İLGİLİ ÖNEMLİ AÇIKLAMA: GELİŞMELER EN KISA ZAMANDA PAYLAŞILACAK!",
-   "ozet": "Millî Eğitim Bakanlığı Basın ve Halkla İlişkiler Müşaviri Yılmaz Güney, engelli öğretmen atamalarına ilişkin dikkat çeken bir açıklamada bulundu.",
-   "metin": "📌 AÇIKLAMADA NE DENDİ?\nEngelli öğretmenlerin taleplerinin farkında olunduğu belirtilirken, öğretmenlerin bir an önce sınıflarına ve öğrencilerine kavuşmalarının desteklendiği ifade edildi.\n\n📌 SÜREÇ NASIL İLERLİYOR?\nAçıklamaya göre süreç birden fazla bakanlık ve kurumu ilgilendiriyor. Gelişmelerin en kısa zamanda kamuoyuyla paylaşılacağı bildirildi.\n\n📌 HENÜZ NETLEŞMEYENLER\nPaylaşımda atama takvimi ve kontenjan sayısına ilişkin henüz bir detay yer almadı.\n\nKaydetmeyi ve paylaşmayı unutmayın. Resmî açıklamalar geldikçe en hızlı şekilde aktarmaya devam edeceğiz.\n\nSizce engelli öğretmen atamalarında kontenjan sayısı kaç olmalı?\n\nEngelli öğretmen atamaları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgzmLtDCsMu/",
-   "gorsel": "data/ig/18109354790567024.jpg"
   },
   {
    "id": "x6",
