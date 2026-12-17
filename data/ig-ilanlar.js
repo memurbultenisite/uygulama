@@ -1,51 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-17",
+ "guncelleme": "2026-12-18",
  "ilanlar": [
-  {
-   "id": "ig_17888547663526401",
-   "baslik": "HAZİNE VE MALİYE BAKANLIĞI 80 KPSS PUANIYLA 100 VERGİ MÜFETTİŞ YARDIMCISI ALACAK!",
-   "kurum": "",
-   "il": "Ankara",
-   "puan": [
-    "P17",
-    "P18",
-    "P22",
-    "P23",
-    "P27",
-    "P28",
-    "P47",
-    "P48",
-    "P1",
-    "P2",
-    "P3"
-   ],
-   "enAz": 80,
-   "kont": 100,
-   "yer": "Kariyer Kapısı",
-   "son": "2026-12-17",
-   "yayin": "2026-12-17",
-   "url": "https://www.instagram.com/p/DhDBni6EbpT/",
-   "kaynak": "https://www.instagram.com/p/DhDBni6EbpT/",
-   "haber": "ig_17888547663526401",
-   "ig": true
-  },
-  {
-   "id": "ig_18366650089218388",
-   "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
-   "kurum": "",
-   "il": "Ankara",
-   "puan": [],
-   "enAz": null,
-   "kont": 21,
-   "yer": "İŞKUR",
-   "son": "2026-12-17",
-   "yayin": "2026-12-12",
-   "url": "https://www.instagram.com/p/Dg2zjkjEQnL/",
-   "kaynak": "https://www.instagram.com/p/Dg2zjkjEQnL/",
-   "haber": "ig_18366650089218388",
-   "ig": true
-  },
   {
    "id": "ig_18114705125528398",
    "baslik": "ÇANAKKALE BELEDİYESİ BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
