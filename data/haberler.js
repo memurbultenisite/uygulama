@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18225124129353848",
+   "tarih": "2026-12-17",
+   "saat": "21:17",
+   "kategori": "Atama",
+   "manset": true,
+   "baslik": "SAĞLIK BAKANLIĞINDAN 81 İLE TALİMAT: HASTALARA DIŞARIDAN ENJEKSİYON ÜRÜNÜ ALDIRILMAYACAK!",
+   "ozet": "Sağlık Bakanlığı, 81 il valiliğine gönderdiği bildirilen genelgeyle bazı eklem içi enjeksiyon ürünlerinin hastalara dışarıdan temin ettirilmemesi talimatını verdi.",
+   "metin": "📌 HASTALAR DIŞARIYA YÖNLENDİRİLMEYECEK\n\n▪️ Genelge kapsamındaki ürünler hastane tarafından temin edilecek.\n▪️ Hastalar dışarıdan ürün almaya yönlendirilmeyecek.\n▪️ Talimata aykırı uygulamalar hakkında gerekli idari işlemler yürütülecek.\n\nDüzenlemeyle hasta mağduriyetlerinin önlenmesi ve hasta haklarının korunması amaçlanıyor.\n\nSizce bu düzenleme yeterli mi?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nSağlık Bakanlığı ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhDzVbaRfPG/",
+   "gorsel": "data/ig/18225124129353848.jpg"
+  },
+  {
    "id": "ig_18174448750476545",
    "tarih": "2026-12-17",
    "saat": "15:55",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzxHiMgvTf/",
    "gorsel": "data/ig/18101639762673125.jpg"
-  },
-  {
-   "id": "ig_17969645985228286",
-   "tarih": "2026-12-11",
-   "saat": "14:46",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "MARMARA ÜNİVERSİTESİ LİSE MEZUNU ŞOFÖR ALACAK!",
-   "ozet": "Marmara Üniversitesi 4/B kapsamında 3 sözleşmeli şoför istihdam edecek.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ Mezuniyet: Lise\n▪️ Cinsiyet: Erkek\n▪️ Görev yeri: İstanbul\n▪️ Alım yöntemi: Sözlü sınav\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ B, E veya yeni tip D sınıfı ehliyete sahip olmak.\n▪️ En az 2 yıllık şoförlük deneyimini SGK dökümüyle belgelemek.\n▪️ 35 yaşını doldurmamış olmak.\n▪️ Ön lisans veya lisans mezunu olmamak.\n▪️ Aktif veya pasif örgün lisans öğrenciliği bulunmamak.\n▪️ Askerliği tamamlamış veya muaf olmak.\n▪️ Vardiyalı çalışmaya uygun olmak.\n▪️ İlandaki diğer genel ve özel şartları taşımak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Bitiş: 25 Aralık 2026, saat 13.00\n▪️ Sözlü sınav: 30 Aralık 2026\n\n📌 BAŞVURU ADRESİ\n\nkariyerkapisi.gov.tr/isealim\n\nİnternet başvurusunun ardından belgelerin Marmara Üniversitesi Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim edilmesi zorunludur.\n\nİlanda asgari KPSS puanı belirtilmemiştir. Sözlü sınavda başarı için en az 70 puan gerekmektedir.\n\nKaynak: 11 Aralık 2026 tarihli Resmî Gazete.\n\nGönderiyi kaydedin ve başvurabilecek yakınlarınızla paylaşın.\n\nSizce şoför alımlarında kontenjanlar artırılmalı mı?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgzp10sggdf/",
-   "gorsel": "data/ig/17969645985228286.jpg"
   },
   {
    "id": "x6",
