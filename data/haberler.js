@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18031739384869582",
+   "tarih": "2026-12-17",
+   "saat": "12:42",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "KADIKÖY BELEDİYESİ 65 KPSS PUANIYLA 31 ZABITA MEMURU ALACAK!",
+   "ozet": "Paylaşılan ilan metnine göre lise, ön lisans ve lisans mezunları arasından 31 zabıta memuru alınacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ Lise: 11 kişi\n▪️ Ön lisans: 10 kişi\n▪️ Lisans: 10 kişi\n▪️ Erkek: 25 kişi\n▪️ Kadın: 6 kişi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ En az 65 KPSS puanı.\n▪️ İlgili mezuniyet şartlarını taşımak.\n▪️ Kadroya göre B veya A2 sınıfı ehliyete sahip olmak.\n\n📌 BAŞVURU TARİHLERİ\n\nResmî başvuru takvimi henüz doğrulanamadı.\n\nSizin KPSS puanınız kaç?\n\nGönderiyi kaydetmeyi ve arkadaşlarınızla paylaşmayı unutmayın.\n\nZabıta memuru alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhC4bVekfuj/",
+   "gorsel": "data/ig/18031739384869582.jpg"
+  },
+  {
    "id": "ig_18129991199296508",
    "tarih": "2026-12-17",
    "saat": "10:52",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzfTarAliC/",
    "gorsel": "data/ig/18031212152703662.jpg"
-  },
-  {
-   "id": "ig_18401605570204522",
-   "tarih": "2026-12-11",
-   "saat": "11:34",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "ARTUKLU BELEDİYESİ 14 FARKLI BRANŞTA PERSONEL ALACAK!",
-   "ozet": "Mardin Artuklu Belediyesi, 14 farklı branşta toplam 14 eğitmen ve uzman alımı gerçekleştirecek.",
-   "metin": "📌 ALIM YAPILACAK BRANŞLAR\n\n▪️ Diyetisyen\n▪️ İngilizce öğretmeni\n▪️ Arapça öğretmeni\n▪️ Süryanice öğretmeni\n▪️ Kürtçe öğretmeni\n▪️ Matematik öğretmeni\n▪️ Müzik öğretmeni\n▪️ Gümüş ve telkâri atölyesi eğitmeni\n▪️ Cam atölyesi eğitmeni\n▪️ Keçe atölyesi eğitmeni\n▪️ Kilim atölyesi eğitmeni\n▪️ Dikiş atölyesi eğitmeni\n▪️ El sanatları atölyesi eğitmeni\n▪️ Satranç ve akıl-zekâ oyunları eğitmeni\n\n📌 ALIM DETAYLARI\n\n▪️ Her branştan bir kişi alınacak.\n▪️ Alımlar kura ve mülakatla gerçekleştirilecek.\n▪️ KPSS şartı ve yaş sınırı paylaşılan afişte belirtilmedi.\n\n📌 BAŞVURU BİLGİLERİ\n\n▪️ Son başvuru: 11 Aralık 2026 Cuma\n▪️ Başvuru yeri: Artuklu Belediyesi Hizmet Binası – Artuklu Masa\n▪️ Başvuru şekli: Şahsen müracaat\n▪️ Resmî internet sitesi: www.artuklu.bel.tr\n\nAyrıntılı başvuru şartları belediyeden öğrenilebilir.\n\nHaberi kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz hangi branşta alım bekliyorsunuz?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgzT5NjgsBn/",
-   "gorsel": "data/ig/18401605570204522.jpg"
   },
   {
    "id": "x6",

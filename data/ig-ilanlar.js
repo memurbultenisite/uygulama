@@ -392,6 +392,24 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18031739384869582",
+   "baslik": "KADIKÖY BELEDİYESİ 65 KPSS PUANIYLA 31 ZABITA MEMURU ALACAK!",
+   "kurum": "",
+   "il": "Türkiye geneli",
+   "puan": [
+    "KPSS"
+   ],
+   "enAz": 65,
+   "kont": 31,
+   "yer": "",
+   "son": null,
+   "yayin": "2026-12-17",
+   "url": "https://www.instagram.com/p/DhC4bVekfuj/",
+   "kaynak": "https://www.instagram.com/p/DhC4bVekfuj/",
+   "haber": "ig_18031739384869582",
+   "ig": true
+  },
+  {
    "id": "ig_18027627236956247",
    "baslik": "BÜYÜKŞEHİR BELEDİYESİ 60 KPSS PUANIYLA 40 İTFAİYE ERİ ALACAK!",
    "kurum": "",
