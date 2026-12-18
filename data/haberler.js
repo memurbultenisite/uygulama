@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18189184180425013",
+   "tarih": "2026-12-18",
+   "saat": "21:28",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "BAKAN GÜRLEK AÇIKLADI: HÂKİM VE SAVCILARIN MAAŞ VE ÖZLÜK HAKLARI GÜNDEMDE!",
+   "ozet": "Adalet Bakanı Akın Gürlek, İstanbul Bölge Adliye Mahkemesinde görev yapan hâkim ve Cumhuriyet savcılarıyla bir araya geldi.",
+   "metin": "Bakan Gürlek, yargı mensuplarının çalışma koşullarının iyileştirilmesinin yanı sıra maaş ve özlük hakları, sağlık hizmetleri ve lojman imkânlarının da gündemde olduğunu açıkladı.\n\nHâkim ve savcıların mali ve sosyal haklarına ilişkin düzenlemelerin detayları merakla bekleniyor.\n\nKamu personelini ilgilendiren gelişmelerden haberdar olmak için @memurbulteni'ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhGZYp3RLLY/",
+   "gorsel": "data/ig/18189184180425013.jpg"
+  },
+  {
    "id": "ig_18124834630750527",
    "tarih": "2026-12-18",
    "saat": "19:16",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0GD7gRZns/",
    "gorsel": "data/ig/18133986670854677.jpg"
-  },
-  {
-   "id": "ig_18108893321382151",
-   "tarih": "2026-12-11",
-   "saat": "18:49",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "TİKA KPSS ŞARTI OLMADAN 20 PERSONEL ALACAK!",
-   "ozet": "Türk İşbirliği ve Koordinasyon Ajansı Başkanlığı 20 sözleşmeli alan uzmanı alacak.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ KPSS şartı: Yok\n▪️ Mezuniyet: Lisans\n▪️ İstihdam: 4/B sözleşmeli\n▪️ Yazılı ve sözlü sınav yapılacak.\n\n📌 KONTENJAN DAĞILIMI\n\n▪️ Alan Uzmanı 1: 10 kişi\n▪️ Alan Uzmanı 2: 3 kişi\n▪️ Alan Uzmanı 3: 3 kişi\n▪️ Alan Uzmanı 4: 4 kişi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ İlgili lisans bölümünden mezun olmak.\n▪️ Pozisyona göre 1, 3 veya 5 yıllık mesleki deneyime sahip olmak.\n▪️ Pozisyona göre en az 80 veya 90 yabancı dil puanına sahip olmak.\n▪️ İlanda belirtilen diğer şartları taşımak.\n\n📌 BAŞVURU TARİHLERİ\n\n14-23 Aralık 2026\n\n📌 BAŞVURU ADRESİ\n\nkariyerkapisi.gov.tr/isealim\n\nKaynak: 11 Aralık 2026 tarihli Resmî Gazete.\n\nGönderiyi kaydedin ve başvuru yapabilecek arkadaşlarınızla paylaşın.\n\nSiz hangi bölümden mezunsunuz?\n\nKamu personeli alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0Fr8aEa97/",
-   "gorsel": "data/ig/18108893321382151.jpg"
   },
   {
    "id": "x6",
