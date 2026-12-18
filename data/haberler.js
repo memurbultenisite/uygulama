@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18124834630750527",
+   "tarih": "2026-12-18",
+   "saat": "19:16",
+   "kategori": "Genel",
+   "manset": true,
+   "baslik": "MOBBİNGCİ, VASIFSIZ İDARECİLER HARİÇ, TÜM SAĞLIK İDARECİLERİNİN GÜNÜ KUTLU OLSUN!",
+   "ozet": "Makamını baskı aracı olarak kullanmayan, liyakatle görevine gelen, çalışanlarına adaletle yaklaşan ve emeğe değer veren tüm sağlık idarecilerinin 18 Aralık Sağlık İdarecileri Günü kutlu olsun.",
+   "metin": "",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhGKS_qiqfR/",
+   "gorsel": "data/ig/18124834630750527.jpg"
+  },
+  {
+   "id": "ig_18141302740639264",
+   "tarih": "2026-12-18",
+   "saat": "18:52",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "ÖĞRETMEN ADAYLARINA ÖNEMLİ DUYURU: SAĞLIK RAPORUNDA ÖZEL İBARE ŞARTI ARANMAYACAK!",
+   "ozet": "Millî Eğitim Akademisi, öğretmenlik mesleğine hazırlık eğitimine kayıt hakkı kazanan adayların sağlık kurulu raporlarına ilişkin açıklama yaptı.",
+   "metin": "Adayların tam teşekküllü sağlık kurullarından aldıkları atamaya esas sağlık kurulu raporları, öğretmenlik mesleğini yapabileceklerine ilişkin özel bir ibare aranmaksızın değerlendirmeye alınacak.\n\nDevlet memurluğuna atanmak amacıyla alınan sağlık kurulu raporları da bu kapsamda kabul edilecek.\n\n📌 Kaynak: Millî Eğitim Akademisi – 18 Aralık 2026\n\nÖğretmen atamaları ve Akademiye ilişkin gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhGHirLiFzm/",
+   "gorsel": "data/ig/18141302740639264.jpg"
+  },
+  {
    "id": "ig_18069977402631900",
    "tarih": "2026-12-18",
    "saat": "18:29",
@@ -760,32 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0Fr8aEa97/",
    "gorsel": "data/ig/18108893321382151.jpg"
-  },
-  {
-   "id": "ig_18123704671973213",
-   "tarih": "2026-12-11",
-   "saat": "17:56",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "AMBULANSLARDA HASTA TAŞIMA TARTIŞMASI: EK DESTEK PERSONELİ GÖREVLENDİRİLMELİ Mİ?",
-   "ozet": "Sosyal medyada bir vatandaşın ambulans ekibinin hastayı taşıyamadığını ileri sürmesi, sağlık çalışanlarının hasta taşıma koşullarını gündeme taşıdı.",
-   "metin": "📌 ÇÖZÜM ÖNERİLERİ\n\n▪️ Destek personeli görevlendirilmesi.\n▪️ Ambulans ekiplerindeki personel sayısının artırılması.\n▪️ Hasta taşıma ekipmanlarının geliştirilmesi.\n▪️ Sağlık çalışanlarının fiziksel iş yükünün azaltılması.\n\nKonunun kadın-erkek ayrımı üzerinden değil, hasta güvenliği ve çalışma koşulları açısından değerlendirilmesi önem taşıyor.\n\n📌 Sizce Sağlık Bakanlığı bu konuda yeni bir düzenleme yapmalı mı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nSağlık çalışanları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgz_lMMC_7N/",
-   "gorsel": "data/ig/18123704671973213.jpg"
-  },
-  {
-   "id": "ig_18123283549778917",
-   "tarih": "2026-12-11",
-   "saat": "17:51",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "İÇİŞLERİ BAKANLIĞI 1.170 PERSONEL ALIMINDA BAŞVURU SÜRESİ UZATILDI!",
-   "ozet": "Paylaşılan bilgilere göre başvuruların 18 Aralık 2026 saat 16.00'ya kadar uzatıldığı bildirildi. Resmî teyit henüz alınamadı.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ Merkez teşkilatı: 119 kişi\n▪️ Taşra teşkilatı: 1.051 kişi\n▪️ En az 60 KPSS puanı\n▪️ 4/B sözleşmeli istihdam\n▪️ Başvuru adresi: turkiye.gov.tr\n\n📌 Siz hangi kadroya başvuracaksınız?\n\nGönderiyi kaydedin ve başvuru yapacak arkadaşlarınızla paylaşın.\n\nİçişleri Bakanlığı personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgz_FPDC7sj/",
-   "gorsel": "data/ig/18123283549778917.jpg"
   },
   {
    "id": "x6",
