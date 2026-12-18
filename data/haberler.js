@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17941438383421232",
+   "tarih": "2026-12-18",
+   "saat": "16:04",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "AYM’DEN HEMŞİRELERE MÜJDE NİTELİĞİNDE İCAP NÖBETİ KARARI!",
+   "ozet": "Anayasa Mahkemesi, tuttuğu icap nöbetlerinin karşılığında ücret alamayan hemşirenin mülkiyet hakkının ihlal edildiğine hükmetti.",
+   "metin": "Yıllardır hukuk mücadelesi veren hemşire hakkında AYM, yeniden yargılama yapılmasına ve 40 bin 446 TL yargılama gideri ödenmesine karar verdi.\n\n📌 SAĞLIK ÇALIŞANLARI İÇİN EMSAL NİTELİĞİNDE!\n\nKarar, icap nöbeti tutmasına rağmen ücret alamayan veya karşılığında izin kullanamayan sağlık çalışanlarının hak arama süreçleri açısından önemli bir hukuki dayanak oluşturuyor.\n\nKararın tüm sağlık çalışanlarına doğrudan ödeme hakkı sağlamadığı, her başvurunun kendi koşullarında değerlendirilmesi gerektiği unutulmamalıdır.\n\nSağlık çalışanlarının emeğinin karşılığını alması ve benzer mağduriyetlerin giderilmesi büyük önem taşıyor.\n\nSağlık çalışanlarının mali ve özlük haklarına ilişkin gelişmelerden yararlanmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhF0VHBxZ8b/",
+   "gorsel": "data/ig/17941438383421232.jpg"
+  },
+  {
    "id": "ig_18148499326611297",
    "tarih": "2026-12-18",
    "saat": "14:19",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgz3asTCY8h/",
    "gorsel": "data/ig/17972343939217261.jpg"
-  },
-  {
-   "id": "ig_18101639762673125",
-   "tarih": "2026-12-11",
-   "saat": "15:49",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "ÖĞRETMENLERİN MAZERET TAYİNİ TAKVİMİ AÇIKLANDI!",
-   "ozet": "2027 yılı yarıyıl tatili mazeret tayini başvuruları 21 Aralık'ta başlayacak.",
-   "metin": "📌 İL İÇİ TAYİN\n\n▪️ Ön başvuru: 21-30 Aralık 2026\n▪️ Tercihler: 5-6 Ocak 2027\n▪️ Atamalar: 7 Ocak 2027\n\n📌 İLLER ARASI TAYİN\n\n▪️ Ön başvuru: 21-30 Aralık 2026\n▪️ Tercihler: 12-18 Ocak 2027\n▪️ Atamalar: 19 Ocak 2027\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Aile birliği\n▪️ Sağlık mazereti\n▪️ Can güvenliği\n▪️ Engellilik ve diğer geçerli mazeretler\n\n30 Aralık 2026 itibarıyla kadroya geçerek göreve başlayan sözleşmeli öğretmenler de başvurabilecek.\n\n📌 ATAMA İŞLEMLERİ\n\n▪️ Tercih sayısında sınırlama olmayacak.\n▪️ Hizmet puanı üstünlüğü esas alınacak.\n▪️ İlişik kesme tarihi: 22 Ocak 2027.\n\n📌 ATAMASI GERÇEKLEŞMEYENLER\n\nİller arası aile birliği mazereti kapsamında ataması gerçekleşmeyen ve duyurudaki şartları taşıyan öğretmenler için 22 Ocak 2027 sonrasında çalışma yürütülecek.\n\n📌 BAŞVURU ADRESLERİ\n\nmebbis.meb.gov.tr\npersonel.meb.gov.tr\n\nBaşvurular ilgili dönemin son günü saat 16.00'da sona erecek.\n\nKaynak: Millî Eğitim Bakanlığı\n\nGönderiyi kaydedin ve öğretmen arkadaşlarınızla paylaşın.\n\nSizce il ve ilçe emri uygulaması getirilmeli mi?\n\nÖğretmenlerin mazeret tayinleriyle ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DgzxHiMgvTf/",
-   "gorsel": "data/ig/18101639762673125.jpg"
   },
   {
    "id": "x6",
