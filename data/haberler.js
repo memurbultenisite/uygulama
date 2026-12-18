@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18422206885088561",
+   "tarih": "2026-12-18",
+   "saat": "23:28",
+   "kategori": "Öğretmen",
+   "manset": true,
+   "baslik": "MİLLÎ EĞİTİM AKADEMİSİ ASİL ATAMA TABAN PUANLARI BELLİ OLDU!",
+   "ozet": "Millî Eğitim Akademisinin 15 bin öğretmen adayına yönelik hazırlık eğitimi yerleştirme sonuçlarının ardından 26 branşa ilişkin taban puanlar paylaşıldı.",
+   "metin": "📌 Branşlara göre paylaşılan taban puanları görselleri kaydırarak inceleyebilirsiniz.\n\n📌 KAYIT TAKVİMİ\n\n• Asıl adayların kayıtları: 5-11 Şubat 2027\n• Yedek adayların kayıtları: 16-19 Şubat 2027\n• Hazırlık eğitiminin başlangıcı: 22 Şubat 2027\n\nSonuçlar ve kayıt takvimi MEB tarafından açıklanmıştır. Paylaşılan taban puanlar henüz resmî toplu listeyle doğrulanamamıştır.\n\nSizin branşınız kaç puanla kapattı?\n\nGönderiyi kaydetmeyi ve öğretmen adayı arkadaşlarınızla paylaşmayı unutmayın.\n\nMillî Eğitim Akademisi ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhGnIc-kWCt/",
+   "gorsel": "data/ig/18422206885088561.jpg"
+  },
+  {
    "id": "ig_18189184180425013",
    "tarih": "2026-12-18",
    "saat": "21:28",
@@ -772,20 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0IQRTkZEi/",
    "gorsel": "data/ig/18136291972825494.jpg"
-  },
-  {
-   "id": "ig_18133986670854677",
-   "tarih": "2026-12-11",
-   "saat": "18:52",
-   "kategori": "Genel",
-   "manset": true,
-   "sonDakika": true,
-   "baslik": "ACİL SAĞLIK ÇALIŞANLARI HAMAL DEĞİLDİR!",
-   "ozet": "İnsan hayatını kurtarmak için gece gündüz görev yapan acil sağlık çalışanlarının kendi sağlıkları da korunmalıdır!",
-   "metin": "📌 ÇALIŞMA KOŞULLARI İYİLEŞTİRİLMELİ\n\n▪️ Görev tanımlarına uygun çalışma.\n▪️ Yeterli destek personeli istihdamı.\n▪️ Hasta taşımada uygun ekipman sağlanması.\n▪️ İş sağlığı ve güvenliği tedbirlerinin artırılması.\n▪️ Görev dışı iş yükünün önlenmesi.\n\nSağlık Bakanlığından, çalışanların mesleki haklarını ve hasta güvenliğini koruyacak gerekli tedbirleri güçlendirmesi bekleniyor.\n\nHayat kurtaranların sağlığı da korunmalıdır!\n\n📌 Sizce acil sağlık çalışanlarının en önemli sorunu nedir?\n\nGönderiyi kaydederek ve paylaşarak konunun gündeme taşınmasına destek olabilirsiniz.\n\nAcil sağlık çalışanlarının mesleki hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0GD7gRZns/",
-   "gorsel": "data/ig/18133986670854677.jpg"
   },
   {
    "id": "x6",
