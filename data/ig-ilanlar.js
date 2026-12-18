@@ -198,6 +198,23 @@ window.MB_IG_ILANLAR = {
    "ig": true
   },
   {
+   "id": "ig_18069977402631900",
+   "baslik": "SAĞLIK BAKANLIĞI 8.939 İŞÇİ ALACAK! GÖZLER 22 ARALIK'TA",
+   "kurum": "",
+   "il": "Türkiye geneli",
+   "puan": [],
+   "kpssBilinmiyor": true,
+   "enAz": null,
+   "kont": 8939,
+   "yer": "İŞKUR",
+   "son": "2026-12-28",
+   "yayin": "2026-12-18",
+   "url": "https://www.instagram.com/p/DhGFApBi6Lo/",
+   "kaynak": "https://www.instagram.com/p/DhGFApBi6Lo/",
+   "haber": "ig_18069977402631900",
+   "ig": true
+  },
+  {
    "id": "ig_18005808224811905",
    "baslik": "DİYANET İŞLERİ BAŞKANLIĞI 60 VE 70 KPSS PUANIYLA 20 MEMUR ALACAK!",
    "kurum": "",

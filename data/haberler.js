@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18069977402631900",
+   "tarih": "2026-12-18",
+   "saat": "18:29",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "SAĞLIK BAKANLIĞI 8.939 İŞÇİ ALACAK! GÖZLER 22 ARALIK'TA",
+   "ozet": "Sağlık Bakanlığının 38 bin personel istihdamı kapsamında gerçekleştireceği 8.939 sürekli işçi alımı için geri sayım başladı.",
+   "metin": "İŞKUR’dan telefonla alındığı belirtilen bilgiye göre başvuruların 22-28 Aralık 2026 tarihleri arasında yapılması bekleniyor.\n\nBaşvurular İŞKUR üzerinden alınacak. İl ve meslek bazlı kontenjanlar, başvuru şartları ve kesin başvuru takvimi resmî ilanın yayımlanmasıyla netleşecek.\n\nAlım sürecinden haberdar olmak ve başvuru fırsatlarını kaçırmamak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhGFApBi6Lo/",
+   "gorsel": "data/ig/18069977402631900.jpg"
+  },
+  {
    "id": "ig_17941438383421232",
    "tarih": "2026-12-18",
    "saat": "16:04",
@@ -773,19 +786,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dgz_FPDC7sj/",
    "gorsel": "data/ig/18123283549778917.jpg"
-  },
-  {
-   "id": "ig_17972343939217261",
-   "tarih": "2026-12-11",
-   "saat": "16:44",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "HEMŞİRE VE EBELERE FORMASYON ŞARTI OLMADAN ÖĞRETMENLİK FIRSATI!",
-   "ozet": "Hemşirelik ve ebelik lisans mezunları, gerekli şartları karşılamaları hâlinde Sağlık/Sağlık Hizmetleri öğretmenliği için başvurabiliyor.",
-   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ İlgili lisans programından mezun olmak.\n▪️ MEB-AGS'den en az 50 puan almak.\n▪️ Akademiye giriş şartlarını karşılamak.\n▪️ Hazırlık eğitimini başarıyla tamamlamak.\n\n📌 Akademiye girişte ayrıca pedagojik formasyon belgesi şartı aranmıyor.\n\n📌 Kaynak: MEB ve Talim ve Terbiye Kurulu.\n\nGönderiyi kaydetmeyi ve sağlık mezunu arkadaşlarınızla paylaşmayı unutmayın.\n\nSizce diğer sağlık bölümlerine de öğretmenlik hakkı tanınmalı mı?\n\nSağlık mezunlarına yönelik resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dgz3asTCY8h/",
-   "gorsel": "data/ig/17972343939217261.jpg"
   },
   {
    "id": "x6",
