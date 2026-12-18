@@ -1,23 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-18",
+ "guncelleme": "2026-12-19",
  "ilanlar": [
-  {
-   "id": "ig_18114705125528398",
-   "baslik": "ÇANAKKALE BELEDİYESİ BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
-   "kurum": "",
-   "il": "Çanakkale",
-   "puan": [],
-   "enAz": null,
-   "kont": 4,
-   "yer": "İŞKUR",
-   "son": "2026-12-18",
-   "yayin": "2026-12-13",
-   "url": "https://www.instagram.com/p/Dg5QBiLAhlx/",
-   "kaynak": "https://www.instagram.com/p/Dg5QBiLAhlx/",
-   "haber": "ig_18114705125528398",
-   "ig": true
-  },
   {
    "id": "ig_18188200189427214",
    "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ 50 İŞÇİ ALACAK!",
