@@ -1,7 +1,7 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-17",
+ "guncelleme": "2026-12-18",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
@@ -16,19 +16,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DhDzVbaRfPG/",
    "gorsel": "data/ig/18225124129353848.jpg"
-  },
-  {
-   "id": "ig_18174448750476545",
-   "tarih": "2026-12-17",
-   "saat": "15:55",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "Memur Bülteni paylaşımı",
-   "ozet": "",
-   "metin": "",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/DhDOiIMxula/",
-   "gorsel": "data/ig/18174448750476545.jpg"
   },
   {
    "id": "ig_17888547663526401",
@@ -786,6 +773,19 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/DgzxHiMgvTf/",
    "gorsel": "data/ig/18101639762673125.jpg"
+  },
+  {
+   "id": "ig_17969645985228286",
+   "tarih": "2026-12-11",
+   "saat": "14:46",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "MARMARA ÜNİVERSİTESİ LİSE MEZUNU ŞOFÖR ALACAK!",
+   "ozet": "Marmara Üniversitesi 4/B kapsamında 3 sözleşmeli şoför istihdam edecek.",
+   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ Mezuniyet: Lise\n▪️ Cinsiyet: Erkek\n▪️ Görev yeri: İstanbul\n▪️ Alım yöntemi: Sözlü sınav\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ B, E veya yeni tip D sınıfı ehliyete sahip olmak.\n▪️ En az 2 yıllık şoförlük deneyimini SGK dökümüyle belgelemek.\n▪️ 35 yaşını doldurmamış olmak.\n▪️ Ön lisans veya lisans mezunu olmamak.\n▪️ Aktif veya pasif örgün lisans öğrenciliği bulunmamak.\n▪️ Askerliği tamamlamış veya muaf olmak.\n▪️ Vardiyalı çalışmaya uygun olmak.\n▪️ İlandaki diğer genel ve özel şartları taşımak.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Bitiş: 25 Aralık 2026, saat 13.00\n▪️ Sözlü sınav: 30 Aralık 2026\n\n📌 BAŞVURU ADRESİ\n\nkariyerkapisi.gov.tr/isealim\n\nİnternet başvurusunun ardından belgelerin Marmara Üniversitesi Göztepe Yerleşkesi Personel Daire Başkanlığına şahsen teslim edilmesi zorunludur.\n\nİlanda asgari KPSS puanı belirtilmemiştir. Sözlü sınavda başarı için en az 70 puan gerekmektedir.\n\nKaynak: 11 Aralık 2026 tarihli Resmî Gazete.\n\nGönderiyi kaydedin ve başvurabilecek yakınlarınızla paylaşın.\n\nSizce şoför alımlarında kontenjanlar artırılmalı mı?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/Dgzp10sggdf/",
+   "gorsel": "data/ig/17969645985228286.jpg"
   },
   {
    "id": "x6",
