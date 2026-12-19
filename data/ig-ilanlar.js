@@ -1,25 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-20",
  "ilanlar": [
-  {
-   "id": "ig_18188200189427214",
-   "baslik": "DENİZLİ BÜYÜKŞEHİR BELEDİYESİ 50 İŞÇİ ALACAK!",
-   "kurum": "",
-   "il": "Denizli",
-   "puan": [
-    "KPSS"
-   ],
-   "enAz": null,
-   "kont": 50,
-   "yer": "İŞKUR",
-   "son": "2026-12-19",
-   "yayin": "2026-12-06",
-   "url": "https://www.instagram.com/p/DgniVyMgveV/",
-   "kaynak": "https://www.instagram.com/p/DgniVyMgveV/",
-   "haber": "ig_18188200189427214",
-   "ig": true
-  },
   {
    "id": "ig_18136291972825494",
    "baslik": "TARIM VE ORMAN BAKANLIĞI 128 PERSONEL ALIMI YAPACAK!",
