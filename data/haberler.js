@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18104712692645489",
+   "tarih": "2026-12-19",
+   "saat": "18:18",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "ERCİYES ÜNİVERSİTESİ MÜLAKATSIZ 121 PERSONEL ALACAK",
+   "ozet": "Kayseri’de bulunan Erciyes Üniversitesi, KPSS-2026/2 merkezi yerleştirmesi kapsamında 97’si hemşire olmak üzere 121 sözleşmeli personel alacak.",
+   "metin": "📌 ORTAÖĞRETİM (44 KİŞİ)\n33 hemşire, 11 destek personeli.\n\n📌 ÖN LİSANS (12 KİŞİ)\n11 sağlık teknikeri, 1 tekniker.\n\n📌 LİSANS (65 KİŞİ)\n64 hemşire, 1 diğer sağlık personeli.\n\n📌 TERCİH İŞLEMLERİ\nTercihler 24 Aralık 2026 Perşembe günü saat 23.59’a kadar ais.osym.gov.tr üzerinden yapılabilecek.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve adaylarla paylaşın. Kayseri’yi tercih edecek misiniz?\n\nErciyes Üniversitesi personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIodOIgvtQ/",
+   "gorsel": "data/ig/18104712692645489.jpg"
+  },
+  {
    "id": "ig_18097280144202519",
    "tarih": "2026-12-19",
    "saat": "17:36",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg2E1VhgiWR/",
    "gorsel": "data/ig/18245394925316467.jpg"
-  },
-  {
-   "id": "ig_18030653216943056",
-   "tarih": "2026-12-12",
-   "saat": "13:12",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "MHP’DEN POLİS, JANDARMA VE SAHİL GÜVENLİK PERSONELİ İÇİN EŞİT MAAŞ ÇAĞRISI!",
-   "ozet": "MHP Gaziantep Milletvekili Sermet Atay, TBMM Genel Kurulunda kolluk kuvvetlerinin özlük haklarının iyileştirilmesini istedi.",
-   "metin": "📌 GÜNDEME GETİRİLEN TALEPLER\n\n▪️ Eşit işe eşit ücret.\n▪️ Yeni Kolluk Kuvvetleri Kanunu.\n▪️ Fazla mesai ücretlerinin düzenlenmesi.\n▪️ Çalışma saatlerinin iyileştirilmesi.\n▪️ Barınma ve lojman imkânlarının artırılması.\n▪️ Görevde yükselme ve dinlenme haklarının düzenlenmesi.\n\nHenüz yasalaşmış bir düzenleme bulunmuyor.\n\nKaynak: TBMM, 9 Aralık 2026.\nGörsel temsilidir.\n\nSizce kolluk personelinin öncelikli sorunu nedir?\n\nGönderiyi kaydedin, çalışma arkadaşlarınızla paylaşın.\n\nKolluk kuvvetlerinin özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg2D3LXx273/",
-   "gorsel": "data/ig/18030653216943056.jpg"
   },
   {
    "id": "x6",
