@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17967186444000298",
+   "tarih": "2026-12-19",
+   "saat": "19:58",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "TCDD İŞLETMESİ GENEL MÜDÜRLÜĞÜ MÜLAKATSIZ 169 PERSONEL ALACAK",
+   "ozet": "ÖN LİSANS • KPSSP93 (2) 2 tekniker.",
+   "metin": "📌 ÖN LİSANS • KPSSP93 (2)\n2 tekniker.\n\n📌 LİSANS • KPSSP3 (167)\n89 mühendis, 40 hareket memuru, 30 memur, 7 avukat ve 1 istatistikçi.\n\n📌 TERCİH SÜRECİ\nTercihler 24 Aralık 2026 Perşembe günü saat 23.59’a kadar ais.osym.gov.tr üzerinden yapılabilecek.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın.\n\nHangi ilde görev yapmak istersiniz?\n\nTCDD İşletmesi Genel Müdürlüğü personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIz4wDgm1D/",
+   "gorsel": "data/ig/17967186444000298.jpg"
+  },
+  {
    "id": "ig_18660389224014176",
    "tarih": "2026-12-19",
    "saat": "19:35",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg26ZMWEcWt/",
    "gorsel": "data/ig/18124821890066223.jpg"
-  },
-  {
-   "id": "ig_18366650089218388",
-   "tarih": "2026-12-12",
-   "saat": "20:08",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "ÇANKAYA BELEDİYESİ KPSS ŞARTI OLMADAN 21 DAİMİ İŞÇİ ALACAK!",
-   "ozet": "Paylaşılan ilan formlarına göre Çankaya Belediyesi Personel A.Ş., 14 farklı meslek dalında 21 daimi işçi alacak.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ KPSS şartı ilanlarda bulunmuyor.\n▪️ İstihdam türü: Daimi belediye şirketi işçisi.\n▪️ Mezuniyet ve mesleki belge şartları pozisyona göre değişiyor.\n▪️ B sınıfı ehliyet gerekiyor.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ 8–17 Aralık 2026\n▪️ Saat 09.00–17.00\n▪️ Hafta sonları başvuru alınmayacak.\n\n📌 BAŞVURU ADRESİ\n\nSancak Mahallesi, 516. Sokak, No: 2, Çankaya/Ankara.\n\nBaşvurular şahsen yapılacak.\n\nİletişim: 0312 458 89 77\n\nAdayların başvuru öncesinde ilan şartlarını İŞKUR ve ilgili kurum üzerinden kontrol etmeleri öneriliyor.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi meslek dalında alım bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg2zjkjEQnL/",
-   "gorsel": "data/ig/18366650089218388.jpg"
   },
   {
    "id": "x6",
