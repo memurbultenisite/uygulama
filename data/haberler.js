@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18660389224014176",
+   "tarih": "2026-12-19",
+   "saat": "19:35",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "TCDD TAŞIMACILIK MÜLAKATSIZ 169 PERSONEL ALACAK",
+   "ozet": "Şirket, 96 kontenjanla en büyük payı ön lisans mezunlarına ayırdı.",
+   "metin": "📌 ORTAÖĞRETİM • KPSSP94 (54)\n34 vagon teknisyeni, 20 teknisyen.\n\n📌 ÖN LİSANS • KPSSP93 (96)\n46 memur, 36 kondoktör, 14 tekniker.\n\n📌 LİSANS • KPSSP3 (19)\n11 memur, 5 mühendis, 2 avukat, 1 kimyager.\n\n📌 TERCİHLER NE ZAMAN BİTİYOR?\n\nTercihlerinizi 24 Aralık 2026 Perşembe günü saat 23.59’a kadar ais.osym.gov.tr üzerinden yapabilirsiniz.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın.\n\nHangi unvanı tercih edeceksiniz?\n\nTCDD Taşımacılık personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIxR_9EVUw/",
+   "gorsel": "data/ig/18660389224014176.jpg"
+  },
+  {
+   "id": "ig_18084538145757809",
+   "tarih": "2026-12-19",
+   "saat": "19:03",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "AYDIN ADNAN MENDERES ÜNİVERSİTESİ MÜLAKATSIZ 150 PERSONEL ALACAK",
+   "ozet": "ORTAÖĞRETİM (40) 38 destek personeli, 2 teknisyen.",
+   "metin": "📌 ORTAÖĞRETİM (40)\n38 destek personeli, 2 teknisyen.\n\n📌 ÖN LİSANS (28)\n15 sağlık teknikeri, 7 koruma ve güvenlik görevlisi, 6 büro personeli.\n\n📌 LİSANS (82)\n82 hemşire.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercih adresi: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın. Aydın tercih listenizde kaçıncı sırada?\n\nAydın Adnan Menderes Üniversitesi personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhItrmwkdIC/",
+   "gorsel": "data/ig/18084538145757809.jpg"
+  },
+  {
    "id": "ig_18104712692645489",
    "tarih": "2026-12-19",
    "saat": "18:18",
@@ -759,32 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg2zjkjEQnL/",
    "gorsel": "data/ig/18366650089218388.jpg"
-  },
-  {
-   "id": "ig_18001865862111057",
-   "tarih": "2026-12-12",
-   "saat": "13:44",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "KARA KUVVETLERİ KOMUTANLIĞI KPSS ŞARTI OLMADAN UZMAN ERBAŞ ALACAK!",
-   "ozet": "2026 yılı 5. dönem uzman erbaş alımı başvuruları başladı.",
-   "metin": "📌 BAŞVURU ŞARTLARI\n\n▪️ Türk vatandaşı ve erkek olmak.\n▪️ 1 Ocak 1999 ve sonrasında doğmuş olmak.\n▪️ KPSS şartı bulunmuyor.\n▪️ Askerliğini yapıyor, tamamlamış veya 7179 sayılı Kanun'un 42. maddesi kapsamında muaf olmak.\n▪️ Sağlık, boy ve kilo şartlarını karşılamak.\n▪️ Güvenlik soruşturması ve arşiv araştırmasının olumlu sonuçlanması.\n\n📌 MEZUNİYET ŞARTLARI\n\n▪️ Piyade/Komando: En az ilköğretim.\n▪️ Genel sınıflar: En az lise.\n\n📌 SEÇİM AŞAMALARI\n\n▪️ Evrak kontrolü\n▪️ Fiziki değerlendirme\n▪️ Uygulama sınavı\n▪️ Fiziki yeterlilik testi\n▪️ Mülakat\n\nYazılı sınav yapılmayacak.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 9 Aralık 2026\n▪️ Bitiş: 28 Aralık 2026, saat 23.59\n▪️ Sınav ücreti: 250 TL\n▪️ Ödeme için belirtilen son tarih: 29 Aralık 2026, saat 23.30\n\nÖdeme tarihini resmî sistem üzerinden teyit ediniz.\n\n📌 RESMÎ BAŞVURU ADRESİ\n\nhttps://personeltemin.msb.gov.tr\n\nBaşvuru öncesinde kılavuzdaki tüm şartları inceleyiniz.\n\nGörsel temsilîdir.\n\nGönderiyi kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz de başvuru yapmayı düşünüyor musunuz?\n\nAskerî personel alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg2HmdWEf-X/",
-   "gorsel": "data/ig/18001865862111057.jpg"
-  },
-  {
-   "id": "ig_18245394925316467",
-   "tarih": "2026-12-12",
-   "saat": "13:20",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "KAYMAKAMLIK BÜNYESİNDE 37 PERSONEL ALIMI YAPILACAK!",
-   "ozet": "Adıyaman Kahta Sosyal Yardımlaşma ve Dayanışma Vakfı, VEFA ve ADEM projeleri kapsamında 37 geçici personel alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 35 Temizlik Görevlisi\n▪️ 1 Eğitici\n▪️ 1 Koordinatör\n\n📌 TEMİZLİK GÖREVLİSİ\n\n▪️ KPSS şartı yok.\n▪️ En az lise mezunu olmak.\n▪️ 21 yaşını bitirmiş ve 50 yaşından gün almamış olmak.\n▪️ Erkek adaylar için B sınıfı ehliyet ve aktif araç kullanma şartı bulunuyor.\n▪️ İlgili bakım ve sağlık alanlarından mezun olanlara veya ilgili MEB onaylı sertifikası bulunanlara öncelik verilebilecek.\n\n📌 EĞİTİCİ VE KOORDİNATÖR\n\n▪️ En az 60 KPSS P3 puanı.\n▪️ İlgili alanlardan lisans mezunu olmak.\n▪️ 18 yaşını bitirmiş ve 50 yaşından gün almamış olmak.\n\n📌 İKAMET ŞARTI\n\nİlan tarihi itibarıyla son 6 aydır Kahta ilçesinde ikamet etmek gerekiyor.\n\n📌 BAŞVURU TAKVİMİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Bitiş: 18 Aralık 2026\n▪️ Mülakat: 24 Aralık 2026\n▪️ Çalışma dönemi: 4 Ocak – 31 Aralık 2027\n\n📌 MÜLAKAT SAATLERİ\n\n▪️ Temizlik görevlisi: 09.00\n▪️ Koordinatör: 15.00\n▪️ Eğitici: 15.30\n\n📌 BAŞVURU ADRESİ\n\nKahta Sosyal Yardımlaşma ve Dayanışma Vakfı\n\nMenderes Mahallesi, 9002. Sokak, No: 1-B/2, Kahta/Adıyaman.\n\nİletişim: 0416 725 50 72\n\nKaynak: İŞKUR Kurum Dışı Kamu İşçi Alım İlanları.\n\nBaşvuru öncesinde resmî ilandaki tüm şartları ve gerekli belgeleri inceleyiniz.\n\nGönderiyi kaydetmeyi ve başvuru yapabilecek yakınlarınızla paylaşmayı unutmayın.\n\nSiz hangi kadroya başvurmayı düşünüyorsunuz?\n\nKamu personeli ve işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg2E1VhgiWR/",
-   "gorsel": "data/ig/18245394925316467.jpg"
   },
   {
    "id": "x6",
