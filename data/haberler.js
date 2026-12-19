@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18114694730350383",
+   "tarih": "2026-12-19",
+   "saat": "23:09",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "YAŞLI BAKIM PERSONELİNİN GÖREV TANIMI DIŞINDA ÇALIŞTIRILMASINA MAHKEMEDEN DUR KARARI!",
+   "ozet": "Manisa'da bir huzurevinde görev yapan yaşlı bakım personelinin genel temizlik işlerinde çalıştırılmasına ilişkin davada yürütmenin durdurulmasına karar verildiği bildirildi.",
+   "metin": "📌 Manisa'da bir huzurevinde görev yapan yaşlı bakım personelinin genel temizlik işlerinde çalıştırılmasına ilişkin davada yürütmenin durdurulmasına karar verildiği bildirildi.\n\n📌 İdarenin itirazı reddedilirken, personelin kadroya geçmesi nedeniyle konusuz kalan davada yargılama giderleri ve vekâlet ücretinin idareye yükletildiği açıklandı.\n\nSiz de görev tanımınız dışında çalıştırılıyor musunuz?\n\nGönderiyi kaydedin ve meslektaşlarınızla paylaşın.\n\nYaşlı bakım personelinin haklarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhJJw-Ux6BL/",
+   "gorsel": "data/ig/18114694730350383.jpg"
+  },
+  {
+   "id": "ig_18173529931474801",
+   "tarih": "2026-12-19",
+   "saat": "23:03",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "ETİ MADEN MÜLAKATSIZ 76 PERSONEL ALACAK",
+   "ozet": "Eti Maden İşletmeleri Genel Müdürlüğü, KPSS-2026/2 merkezi yerleştirmesi kapsamında 76 KİT sözleşmeli personel alacak.",
+   "metin": "📌 LİSANS – KPSSP3 (70)\n43 mühendis, 21 memur, 3 kimyager, 2 avukat ve 1 hemşire.\n\n📌 ÖN LİSANS – KPSSP93 (6)\n3 memur ve 3 tekniker.\n\n📌 GÖREV YERLERİ\nEskişehir: 21\nKütahya: 21\nAnkara: 20\nBalıkesir: 14\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\nTercih adresi: ais.osym.gov.tr\n\nAdayların ilgili pozisyonların mezuniyet ve özel şartlarını kontrol etmeleri gerekiyor.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu ve kontenjan tabloları.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi kadroyu tercih edeceksiniz?\n\nEti Maden personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhJJE3akeQK/",
+   "gorsel": "data/ig/18173529931474801.jpg"
+  },
+  {
+   "id": "ig_17982521939932405",
+   "tarih": "2026-12-19",
+   "saat": "22:54",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "TİGEM MÜLAKATSIZ 82 PERSONEL ALACAK",
+   "ozet": "Tarım İşletmeleri Genel Müdürlüğü, KPSS-2026/2 merkezi yerleştirmesi kapsamında 14 ilde 82 sözleşmeli personel alacak.",
+   "metin": "📌 LİSANS (KPSSP3)\n28 mühendis, 12 memur, 10 bilgisayar işletmeni, 8 veteriner, 6 anbar memuru, 5 veri hazırlama ve kontrol işletmeni, 1 sağlık memuru.\n\n📌 ÖN LİSANS (KPSSP93)\n6 tekniker.\n\n📌 ORTAÖĞRETİM (KPSSP94)\n5 teknisyen, 1 veteriner sağlık teknisyeni.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercihler ais.osym.gov.tr üzerinden yapılacak. Adaylar mezuniyet ve özel şartları mutlaka kontrol etmeli.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\nGörsel temsilîdir.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi kadroyu tercih edeceksiniz?\n\nTİGEM personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhJIHSKkbv_/",
+   "gorsel": "data/ig/17982521939932405.jpg"
+  },
+  {
    "id": "ig_17967186444000298",
    "tarih": "2026-12-19",
    "saat": "19:58",
@@ -746,45 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg4jHz7iSvN/",
    "gorsel": "data/ig/17870699997695821.jpg"
-  },
-  {
-   "id": "ig_18124127215978467",
-   "tarih": "2026-12-13",
-   "saat": "12:05",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BALIKESİR’DE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
-   "ozet": "Balıkesir Toplu Taşıma A.Ş., paylaşılan ilan formlarına göre 5 daimi işçi alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 3 Otopark Görevlisi\n▪️ 1 Finans Hizmetleri Elemanı\n▪️ 1 Terminal/İskele Görevlisi\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Türk vatandaşı olmak.\n▪️ 18 yaşından gün almış olmak.\n▪️ Kamu haklarından kısıtlı olmamak.\n▪️ Adli sicil kaydı bulunmamak.\n▪️ İlgili pozisyonlarda askerlik şartını karşılamak.\n▪️ Özgeçmiş sunmak.\n\n📌 MEZUNİYET VE DENEYİM\n\n▪️ Otopark: En az lise, deneyim 2.\n▪️ Finans: En az lise, deneyim 5.\n▪️ Terminal/İskele: En az lisans, deneyim 5.\n\nDeneyim sürelerinin birimi ilan formlarında belirtilmemiştir.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Mülakat: 15 Aralık 2026 Salı, saat 09.00\n▪️ Adres: Ege Mahallesi, Karesi AVM Sitesi, A Blok, No: 8/A, Karesi/Balıkesir\n▪️ Telefon: 0266 246 21 40\n\nBaşvuru öncesinde şartları kurumdan teyit ediniz.\n\nSiz hangi pozisyona başvuracaksınız?\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg4g_TMAgZo/",
-   "gorsel": "data/ig/18124127215978467.jpg"
-  },
-  {
-   "id": "ig_17891443482691283",
-   "tarih": "2026-12-13",
-   "saat": "10:28",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN PERSONEL ALIMI YAPILACAK!",
-   "ozet": "İstanbul Çekmeköy Belediyesi hizmet alanlarında görevlendirilmek üzere Yeditepe Yapı A.Ş. bünyesinde 4 daimi personel alımı yapılacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 1 Çağrı Merkezi Personeli\n▪️ 1 Elektrik Mühendisi\n▪️ 1 Fizyoterapist\n▪️ 1 Tarım Aletleri Bakım ve Onarım Personeli\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ İlk üç pozisyon için en az lisans mezunu olmak.\n▪️ 25 yaşına girmiş, 45 yaşından gün almamış olmak.\n▪️ Çekmeköy ilçesinde ikamet etmek.\n▪️ Mesleki tecrübe ve gerekli sertifikalara sahip olmak.\n▪️ İlanda belirtilen genel şartları karşılamak.\n\n📌 BAKIM VE ONARIM PERSONELİ\n\n▪️ En az ön lisans mezunu olmak.\n▪️ 30 yaşına girmiş, 45 yaşından gün almamış olmak.\n▪️ Ustalık belgesi bulunmak.\n▪️ E ve G sınıfı ehliyete sahip olmak.\n\n📌 BAŞVURU BİLGİLERİ\n\n▪️ Son başvuru: 13 Aralık 2026 Pazar (BUGÜN).\n▪️ Başvuru adresi: ik@7tepeyapi.com\n▪️ Ayrıntılı özgeçmiş e-posta yoluyla gönderilecek.\n▪️ Uygun adaylar mülakata çağrılacak.\n\nİlanlarda KPSS şartı belirtilmemiştir. Alımlar belediye şirketi bünyesinde daimi işçi statüsünde yapılacaktır.\n\nİlanı kaydedin ve başvuru yapabilecek yakınlarınızla paylaşın.\n\nSiz hangi branşta personel alımı bekliyorsunuz?\n\nBelediye personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg4V9W1As_7/",
-   "gorsel": "data/ig/17891443482691283.jpg"
-  },
-  {
-   "id": "ig_18124821890066223",
-   "tarih": "2026-12-12",
-   "saat": "21:08",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "MİLLETVEKİLİ DANIŞMANLARININ MAAŞLARI 131 BİN TL’Yİ AŞTI!",
-   "ozet": "TBMM’de milletvekili danışmanlarının brüt aylık sözleşme ücreti 131.555 TL’ye ulaştı.",
-   "metin": "Her milletvekili, yasama faaliyetlerine yardımcı olmak üzere toplam 3 sözleşmeli personel çalıştırabiliyor.\n\n📌 TEMMUZ–ARALIK 2026 BRÜT AYLIK ÜCRETLERİ\n\n▪️ Danışman: 131.555 TL\n▪️ İkinci danışman: 115.012 TL\n▪️ Yardımcı personel: 99.257 TL\n\n📌 KİMLER ÇALIŞABİLİR?\n\n▪️ Danışman: En az iki yıllık yükseköğrenim.\n▪️ İkinci danışman: En az lise mezunu ve kamu personeli olmak.\n▪️ Yardımcı personel: En az ilkokul mezunu olmak.\n\n📌 GENEL ŞARTLAR\n\n▪️ 657 sayılı Kanun’un 48. maddesindeki genel şartları taşımak.\n▪️ Milletvekilinin yazılı görevlendirme talebinin bulunması.\n▪️ Güvenlik soruşturmasının olumlu sonuçlanması.\n▪️ Akrabalık ve siyasi faaliyetlere ilişkin mevzuat hükümlerine uyulması.\n▪️ Başka gelir getirici faaliyette bulunulmaması.\n\n📌 MEMUR ZAMMIYLA ÜCRETLERİ DE ARTIYOR\n\nBir yıllık sözleşmeyle çalıştırılan personelin sözleşme ücretleri, memur aylık katsayısına bağlı olarak artıyor.\n\nBelirtilen ücretler brüt olup net tutarlar kesintilere göre farklılık gösterebilir.\n\n📄 Kaynak: 6253 sayılı Kanun’un 30. maddesi, TBMM Hizmet Sözleşmesi Esasları ve Hazine ve Maliye Bakanlığının 3 Temmuz 2026 tarihli genelgesi.\n\nSizce milletvekili danışmanlarının ücretleri ne düzeyde olmalı?\n\nGönderiyi kaydedebilir ve paylaşabilirsiniz.\n\nKamu personelinin maaşları ve özlük haklarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg26ZMWEcWt/",
-   "gorsel": "data/ig/18124821890066223.jpg"
   },
   {
    "id": "x6",
