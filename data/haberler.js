@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18106201985390736",
+   "tarih": "2026-12-19",
+   "saat": "16:39",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "EGE ÜNİVERSİTESİ MÜLAKATSIZ 273 PERSONEL ALACAK",
+   "ozet": "İzmir'de bulunan Ege Üniversitesi, KPSS-2026/2 merkezi yerleştirme kapsamında 273 sözleşmeli personel alacak.",
+   "metin": "📌 ORTAÖĞRETİM (50)\n• 47 destek personeli\n• 3 teknisyen\n\n📌 ÖN LİSANS (48)\n• 25 sağlık teknikeri\n• 18 koruma ve güvenlik görevlisi\n• 5 büro personeli (3001 nitelik kodu)\n\n📌 LİSANS (175)\n• 160 hemşire\n• 10 ebe\n• 3 diğer sağlık personeli\n• 1 fizyoterapist\n• 1 sağlık fizikçisi\n\n📌 TERCİH İŞLEMLERİ\nTercihler 24 Aralık 2026 Perşembe günü saat 23.59'a kadar ais.osym.gov.tr üzerinden yapılabilecek.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın. İzmir'i tercih listenize ekleyecek misiniz?\n\nEge Üniversitesi personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIdL7tkQJW/",
+   "gorsel": "data/ig/18106201985390736.jpg"
+  },
+  {
+   "id": "ig_18000574415840216",
+   "tarih": "2026-12-19",
+   "saat": "16:33",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "TAPU VE KADASTRO GENEL MÜDÜRLÜĞÜ MÜLAKATSIZ 375 PERSONEL ALACAK",
+   "ozet": "ÖN LİSANS (KPSSP93) • 325 tekniker • 225 kontenjan: 3318 nitelik kodu • 100 kontenjan: 3319 nitelik kodu",
+   "metin": "📌 ÖN LİSANS (KPSSP93)\n• 325 tekniker\n• 225 kontenjan: 3318 nitelik kodu\n• 100 kontenjan: 3319 nitelik kodu\n\n📌 LİSANS (KPSSP3)\n• 45 mühendis\n• 5 mimar\n\n📌 TERCİH TAKVİMİ\nSon tarih: 24 Aralık 2026 Perşembe, saat 23.59.\nTercih adresi: ais.osym.gov.tr\n\nAdayların mezuniyet ve özel şartları kontrol etmeleri gerekiyor.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın. Hangi ilçeleri tercih listenize aldınız?\n\nTapu ve Kadastro Genel Müdürlüğü personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIcbXrEZ71/",
+   "gorsel": "data/ig/18000574415840216.jpg"
+  },
+  {
+   "id": "ig_17931212730446379",
+   "tarih": "2026-12-19",
+   "saat": "16:29",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "ÇEVRE, ŞEHİRCİLİK VE İKLİM DEĞİŞİKLİĞİ BAKANLIĞI MÜLAKATSIZ 498 PERSONEL ALACAK",
+   "ozet": "KPSS-2026/2 merkezi yerleştirmesi kapsamında Bakanlık 498 sözleşmeli personel alacak.",
+   "metin": "📌 ORTAÖĞRETİM – 15 KONTENJAN\n15 destek personeli.\n\n📌 ÖN LİSANS – 208 KONTENJAN\n110 büro personeli, 79 tekniker, 16 koruma ve güvenlik görevlisi, 3 destek personeli.\n\n📌 LİSANS – 275 KONTENJAN\n190 mühendis, 30 büro personeli, 27 mimar, 19 şehir plancısı, 9 avukat.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercih adresi: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak adaylarla paylaşın.\n\nHangi ilde görev almak istersiniz?\n\nÇevre, Şehircilik ve İklim Değişikliği Bakanlığı personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIcDlFEYP6/",
+   "gorsel": "data/ig/17931212730446379.jpg"
+  },
+  {
    "id": "ig_18175416739477455",
    "tarih": "2026-12-19",
    "saat": "14:50",
@@ -746,45 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0q1-Ckdp0/",
    "gorsel": "data/ig/18141862519634003.jpg"
-  },
-  {
-   "id": "ig_18242286028319414",
-   "tarih": "2026-12-11",
-   "saat": "21:55",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "SABİHA GÖKÇEN HAVALİMANINDA 53 BİN TL MAAŞLA GÜVENLİK GÖREVLİSİ ALIMI!",
-   "ozet": "Candemir Holding bünyesinde kadın ve erkek özel güvenlik görevlisi alımı için ilan yayımlandı.",
-   "metin": "📌 MAAŞ VE YAN HAKLAR\n\n▪️ 53.341,41 TL maaş\n▪️ 2.915 TL tarayıcı personel primi\n▪️ Prim dâhil 56.256,41 TL\n▪️ Yemek ve servis imkânı\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ En az lise mezunu olmak.\n▪️ 18-40 yaş aralığında olmak.\n▪️ En az 6 ay geçerliliği bulunan silahsız özel güvenlik kimlik kartına sahip olmak.\n▪️ Erkeklerde 170 cm, kadınlarda 160 cm boy şartını karşılamak.\n▪️ Erkek adaylarda askerliği tamamlamış veya en az 2 yıl tecilli olmak.\n▪️ İstanbul Anadolu Yakası’nda ikamet etmek.\n▪️ Vardiyalı çalışmaya uygun olmak.\n\n📌 BAŞVURU YÖNTEMİ\n\nEleman.net üzerinden 4812752 numaralı iş ilanını ve candemirholding.com.tr adresindeki kariyer sayfasını inceleyebilirsiniz.\n\nKPSS şartı belirtilmemiştir.\n\nAlım özel sektör kapsamındadır. Kamu personeli alımı değildir. Ücretin net veya brüt olduğu ve başvurunun güncel durumu işverenden teyit edilmelidir.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSizce güvenlik görevlilerinin maaşları ne kadar olmalı?\n\nGüvenlik görevlisi alımları ve güncel iş ilanlarından haberdar olmak için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0a-xFkfYz/",
-   "gorsel": "data/ig/18242286028319414.jpg"
-  },
-  {
-   "id": "ig_17881886268634548",
-   "tarih": "2026-12-11",
-   "saat": "21:09",
-   "kategori": "Atama",
-   "manset": true,
-   "baslik": "SAĞLIK ÇALIŞANLARI BAKANLIĞA SESLENİYOR: BİRKAÇ GÜN İÇİN ALTI AY DAHA BEKLETİLMEYELİM!",
-   "ozet": "2023 yılının Ocak ayında sözleşmeli olarak göreve başlayan ve dört yıllık hizmet şartına tabi olan sağlık çalışanları, Sağlık Bakanlığından çözüm bekliyor.",
-   "metin": "📌 DÖRT YILLIK EMEK BİRKAÇ GÜNE TAKILMASIN!\n\nSağlık çalışanları, birkaç günlük fark nedeniyle tayin kurasına katılamama ve altı ay daha bekleme riskiyle karşı karşıya.\n\n📌 PERSONELİN TALEBİ NET!\n\nDört yıllık hizmet şartının kaldırılması değil, hizmet süresinin hesaplanmasında kura tarihinin esas alınması talep ediliyor.\n\n📌 SAĞLIK BAKANLIĞINA ÇAĞRI!\n\nDört yıllık hizmet süresini kura tarihine kadar tamamlayacak personele başvuru hakkı tanınması bekleniyor.\n\nDört yıllık emek, birkaç günlük fark nedeniyle mağduriyete dönüşmesin!\n\nSizce Bakanlık bu talebi karşılamalı mı?\n\nGönderiyi kaydedin ve paylaşarak sağlık çalışanlarının sesinin duyulmasına destek olun.\n\nSağlık çalışanlarının tayin hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0Vv0zRkiz/",
-   "gorsel": "data/ig/17881886268634548.jpg"
-  },
-  {
-   "id": "ig_18361762021172165",
-   "tarih": "2026-12-11",
-   "saat": "20:02",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "MEB 462 ÖĞRETMEN VE OKUTMANI YURT DIŞINDA GÖREVLENDİRECEK!",
-   "ozet": "Millî Eğitim Bakanlığı, 2027 yılı yurt dışı öğretmen ve okutman görevlendirme sınavı başvuru kılavuzunu yayımladı.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 432 öğretmen\n▪️ 30 okutman\n▪️ Toplam 462 kişi\n\n📌 BAŞVURU TARİHLERİ\n\n14-25 Aralık 2026\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ Öğretmenler için MEB kadrolarında en az 5 yıl hizmet şartı.\n▪️ Okutmanlar için ilgili lisans mezuniyet alanında doktora şartı.\n▪️ Okutmanlar için son 5 yıla ait YDS, YÖKDİL veya eş değer sınavdan en az 50 puan.\n\n📌 SINAV TAKVİMİ\n\n▪️ Sınav giriş belgeleri: 29 Ocak 2027\n▪️ Yazılı sınav: 7 Şubat 2027\n▪️ Sonuçlar: 26 Şubat 2027\n▪️ Sözlü sınav: 29 Mart-9 Nisan 2027\n▪️ Temsil yeteneği sınavı: 3-14 Mayıs 2027\n\n📌 BAŞVURU\n\nÖğretmenler: mebbis.meb.gov.tr\n\nOkutmanlar: İlgili genel müdürlüğe elden veya posta yoluyla başvuru.\n\nResmî kılavuz: yyegm.meb.gov.tr\n\nKaynak: MEB, 11 Aralık 2026 tarihli duyuru ekran görüntüsü.\n\nGönderiyi kaydedin ve öğretmen arkadaşlarınızla paylaşın.\n\nSiz yurt dışında görev yapmak ister misiniz?\n\nYurt dışı öğretmen ve okutman görevlendirmelerine ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0OFWXEWSj/",
-   "gorsel": "data/ig/18361762021172165.jpg"
   },
   {
    "id": "x6",
