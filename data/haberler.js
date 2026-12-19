@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18175416739477455",
+   "tarih": "2026-12-19",
+   "saat": "14:50",
+   "kategori": "Maaş & Zam",
+   "manset": true,
+   "baslik": "SAĞLIKTA BİRİM SORUMLULARINI SAĞLIKÇILAR SEÇMELİDİR!",
+   "ozet": "Bir birimin sorumlusunun kim olacağına karar verilirken, o birimde gece gündüz emek veren sağlık çalışanlarının neden söz hakkı olmasın?",
+   "metin": "Kimin adaletli davrandığını, kimin iş yükünü paylaştığını, kimin zor zamanlarda ekibinin yanında durduğunu en iyi o birimde çalışanlar bilir.\n\nBirim sorumluluğu için liyakat ve mesleki yeterlilik şartlarını taşıyan adaylar arasından sağlık çalışanlarının özgür iradesiyle seçim yapabileceği bir sistem oluşturulmalıdır.\n\n▪️ Seçimler gizli oylamayla yapılmalı.\n▪️ Görev süresi sınırlandırılmalı.\n▪️ Belirli aralıklarla güven oylaması yapılmalı.\n▪️ Çalışanların desteğini kaybeden sorumluların görevi yeniden değerlendirilmelidir.\n\nYönetime yakın olanın değil, çalışanların güvenini kazananın sorumlu olduğu bir sistem istiyoruz!\n\nSizce de sağlıkta birim sorumlularını o birimde çalışan personel seçmeli mi?\n\nSağlık çalışanlarının hakları ve taleplerinden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIQo6_xVpr/",
+   "gorsel": "data/ig/18175416739477455.jpg"
+  },
+  {
    "id": "ig_18113108096249251",
    "tarih": "2026-12-19",
    "saat": "14:30",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0OFWXEWSj/",
    "gorsel": "data/ig/18361762021172165.jpg"
-  },
-  {
-   "id": "ig_18173967106471163",
-   "tarih": "2026-12-11",
-   "saat": "19:42",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "SAĞLIK ÇALIŞANLARINA 165,81 TL GİYİM YARDIMI!",
-   "ozet": "Batman Eğitim ve Araştırma Hastanesinde bir sağlık çalışanına 165,81 TL giyim yardımı ödendiğine ilişkin banka hesap hareketi paylaşıldı.",
-   "metin": "📌 Ödeme tarihi: 10 Aralık 2026\n📌 Ödeme tutarı: 165,81 TL\n\nGiyim yardımlarının günümüz ekonomik koşullarına uygun seviyeye yükseltilmesi bekleniyor.\n\nSöz konusu tutarın tüm sağlık çalışanları için geçerli olduğu henüz doğrulanmadı.\n\nSizce 165,81 TL ile hangi giyim ihtiyacı karşılanabilir?\n\nGönderiyi kaydedin, çalışma arkadaşlarınızla paylaşın.\n\nSağlık çalışanlarının özlük hakları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0Lv_sx_X5/",
-   "gorsel": "data/ig/18173967106471163.jpg"
   },
   {
    "id": "x6",
