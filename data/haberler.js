@@ -1,9 +1,22 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-19",
+ "guncelleme": "2026-12-20",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_17928052884327863",
+   "tarih": "2026-12-20",
+   "saat": "00:44",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "POLİS AKADEMİSİ 65 KPSS PUANIYLA 75 KOMİSER YARDIMCISI ADAYI ALACAK",
+   "ozet": "8. Dönem PAEM kapsamında 67 erkek ve 8 kadın olmak üzere toplam 75 öğrenci alınacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\n• Hukuk: 15\n• Mühendislik: 15\n• Siyasal Bilgiler / İİBF: 15\n• Diğer fakülte ve bölümler: 30\n\n📌 BAŞVURU ŞARTLARI\n\n• En az dört yıllık örgün lisans mezunu olmak.\n• 2025 veya 2026 KPSS P3 puan türünden en az 65 puan almak.\n• 1 Ocak 1999 ve sonrasında doğmuş olmak.\n• İlandaki diğer şartları taşımak.\n\n📌 SINAV SÜRECİ\n\nKPSS puan sıralamasına göre 600 aday şahsen müracaata çağrılacak. Eğitimini başarıyla tamamlayan adaylar komiser yardımcısı olarak atanacak.\n\nSınav takvimi pa.edu.tr üzerinden duyurulacak.\n\nGönderiyi kaydedin ve başvuracak arkadaşlarınızla paylaşın.\n\nKPSS puanınız kaç? Yorumlarda belirtin.\n\nKomiser yardımcısı alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhJUsvxERpQ/",
+   "gorsel": "data/ig/17928052884327863.jpg"
+  },
   {
    "id": "ig_18114694730350383",
    "tarih": "2026-12-19",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg4stG9RpE8/",
    "gorsel": "data/ig/17918100672286407.jpg"
-  },
-  {
-   "id": "ig_17870699997695821",
-   "tarih": "2026-12-13",
-   "saat": "12:23",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "MEHMET ŞİMŞEK'TEN MEMUR, İŞÇİ VE EMEKLİLERİN ALIM GÜCÜNE İLİŞKİN AÇIKLAMA!",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, TBMM Genel Kurulundaki 2027 yılı bütçe görüşmelerinde önemli açıklamalarda bulundu.",
-   "metin": "📌 Memur, işçi, emekli, çiftçi ve esnafın alım gücünü artırmayı hedeflediklerini belirtti.\n\n📌 Emeklilerin alım gücünü desteklemek amacıyla 2027 yılı bütçesinde kaynak ayrıldığını açıkladı.\n\n📌 İlave zam veya refah payına ilişkin kesin bir oran paylaşılmadı.\n\nKaynak: TBMM, 12 Aralık 2026.\n\nSizce alım gücünün artırılması için hangi düzenlemeler yapılmalı?\n\nGönderiyi kaydetmeyi ve paylaşmayı unutmayın.\n\nMemur, işçi ve emeklilerin mali haklarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg4jHz7iSvN/",
-   "gorsel": "data/ig/17870699997695821.jpg"
   },
   {
    "id": "x6",
