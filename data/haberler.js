@@ -1,9 +1,22 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-18",
+ "guncelleme": "2026-12-19",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_17939441637144466",
+   "tarih": "2026-12-19",
+   "saat": "12:42",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "İŞKUR AÇIKLADI: KAMUDA İŞ VAADİYLE PARA İSTEYENLERE SAKIN İNANMAYIN!",
+   "ozet": "Türkiye İş Kurumu (İŞKUR), iş arayan vatandaşlara yönelik dolandırıcılık girişimlerine karşı önemli bir uyarıda bulundu.",
+   "metin": "Kendisini İŞKUR personeli olarak tanıtan kişilerin, kamuda işe yerleştirme vaadi, sertifika düzenleme bahanesi veya idari para cezası gerekçesiyle vatandaşlardan para talep edebileceği bildirildi.\n\nİŞKUR, sunduğu tüm hizmetlerin ücretsiz olduğunu vurgulayarak vatandaşlardan bu kişilere itibar etmemelerini, ödeme yapmamalarını ve kişisel bilgilerini paylaşmamalarını istedi.\n\nŞüpheli durumlarda yalnızca kurumun resmî iletişim kanallarına başvurulması gerektiği belirtildi.\n\nGüncel kamu personeli ve işçi alımlarından haberdar olmak için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhICFLgRI2w/",
+   "gorsel": "data/ig/17939441637144466.jpg"
+  },
   {
    "id": "ig_18422206885088561",
    "tarih": "2026-12-18",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0JXl-EcWK/",
    "gorsel": "data/ig/18132883103511841.jpg"
-  },
-  {
-   "id": "ig_18136291972825494",
-   "tarih": "2026-12-11",
-   "saat": "19:11",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "TARIM VE ORMAN BAKANLIĞI 128 PERSONEL ALIMI YAPACAK!",
-   "ozet": "Paylaşılan bilgilere göre Bakanlığın taşra teşkilatına 4/B kapsamında 128 sözleşmeli personel alınacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 46 Veteriner Hekim\n▪️ 39 Mühendis\n▪️ 14 Büro Personeli\n▪️ 11 Destek Personeli\n▪️ 8 Avukat\n▪️ 6 Koruma ve Güvenlik Görevlisi\n▪️ 2 Biyolog\n▪️ 2 Kimyager\n\n📌 KPSS PUAN TÜRLERİ\n\n▪️ Lisans: 2026 KPSS P3\n▪️ Ön lisans: 2026 KPSS P93\n▪️ Ortaöğretim: 2026 KPSS P94\n\n📌 PAYLAŞILAN BAŞVURU TARİHLERİ\n\n▪️ 14–20 Aralık 2026\n▪️ Son başvuru saati: 23.59\n▪️ kariyerkapisi.gov.tr/isealim\n\nAdayların resmî ilanı ve özel başvuru şartlarını kontrol etmeleri gerekiyor.\n\nGönderiyi kaydedin ve başvuru bekleyen arkadaşlarınızla paylaşın.\n\nSiz hangi branştan başvuru yapmayı düşünüyorsunuz?\n\nTarım ve Orman Bakanlığı personel alımlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0IQRTkZEi/",
-   "gorsel": "data/ig/18136291972825494.jpg"
   },
   {
    "id": "x6",
