@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18113108096249251",
+   "tarih": "2026-12-19",
+   "saat": "14:30",
+   "kategori": "Genel",
+   "manset": true,
+   "baslik": "REKTÖRDEN GELECEĞİN DOKTORLARINA ÇAĞRI: “ANNENİZİ, BABANIZI, EŞİNİZİ VE EVLADINIZI NASIL BİR HEKİME…",
+   "ozet": "REKTÖRDEN GELECEĞİN DOKTORLARINA ÇAĞRI: “ANNENİZİ, BABANIZI, EŞİNİZİ VE EVLADINIZI NASIL BİR HEKİME EMANET ETMEK İSTİYORSANIZ, SİZ DE ÖYLE BİR HEKİM OLUN!”",
+   "metin": "Sağlık Bilimleri Üniversitesi Rektörü Prof. Dr. Kemalettin Aydın, tıp öğrencilerine seslenerek hekimlik mesleğinde vicdan, merhamet ve empatinin önemine dikkat çekti.\n\nGeleceğin doktorlarına önemli tavsiyelerde bulunan Aydın, şu ifadeleri kullandı:\n\n“Sevgili Tıbbiyeliler, annenizi, babanızı, eşinizi ve evladınızı nasıl bir hekime emanet etmek istiyorsanız, siz de öyle bir hekim olun.”\n\nAydın, bu sözleriyle hekim adaylarına her hastaya kendi ailelerinden birine gösterilmesini isteyecekleri özen ve hassasiyetle yaklaşmaları mesajını verdi.\n\nSağlık camiasındaki gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhIObsPxQF7/",
+   "gorsel": "data/ig/18113108096249251.jpg"
+  },
+  {
    "id": "ig_17939441637144466",
    "tarih": "2026-12-19",
    "saat": "12:42",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg0Lv_sx_X5/",
    "gorsel": "data/ig/18173967106471163.jpg"
-  },
-  {
-   "id": "ig_18132883103511841",
-   "tarih": "2026-12-11",
-   "saat": "19:21",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "SAĞLIK BAKANLIĞI 5 SÜREKLİ İŞÇİ ALACAK!",
-   "ozet": "Burdur İl Sağlık Müdürlüğü bünyesinde 5 sürekli temizlik görevlisi istihdam edilecek.",
-   "metin": "📌 ALIM BİLGİLERİ\n\n▪️ Meslek: Temizlik görevlisi\n▪️ KPSS şartı: Yok\n▪️ Görev yeri: Burdur\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ En az ilköğretim mezunu olmak.\n▪️ 18-40 yaş aralığında bulunmak.\n▪️ Burdur il sınırlarında ikamet etmek.\n▪️ Eski hükümlü veya TMY statüsünde olmak.\n\n📌 ALIM YÖNTEMİ\n\n▪️ Noter kurası\n▪️ Sözlü sınav\n▪️ En az 60 sözlü sınav puanı\n\n📌 BAŞVURU TARİHLERİ\n\n9-14 Aralık 2026\n\n📌 BAŞVURU ADRESİ\n\nesube.iskur.gov.tr\nİlan numarası: 00009931228\n\n⚠️ Alım yalnızca eski hükümlü ve TMY statüsündeki adayları kapsamaktadır. Başvuru öncesinde resmî ilanın tüm şartlarını inceleyiniz.\n\nKaynak: Burdur İl Sağlık Müdürlüğü ve İŞKUR.\n\nGönderiyi kaydedin ve başvuru yapabilecek kişilerle paylaşın.\n\nSiz hangi ilde işçi alımı bekliyorsunuz?\n\nSağlık Bakanlığı işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg0JXl-EcWK/",
-   "gorsel": "data/ig/18132883103511841.jpg"
   },
   {
    "id": "x6",
