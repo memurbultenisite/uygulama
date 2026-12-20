@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17925407742241893",
+   "tarih": "2026-12-20",
+   "saat": "23:24",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "AFYONKARAHİSAR SAĞLIK BİLİMLERİ ÜNİVERSİTESİ MÜLAKATSIZ 42 PERSONEL ALACAK",
+   "ozet": "KPSS-2026/2 merkezi yerleştirmesi kapsamında 42 sözleşmeli personel alınacak.",
+   "metin": "📌 ORTAÖĞRETİM • KPSSP94 (21)\n20 destek personeli, 1 teknisyen.\n\n📌 ÖN LİSANS • KPSSP93 (3)\n2 sağlık teknikeri, 1 koruma ve güvenlik görevlisi.\n\n📌 LİSANS • KPSSP3 (18)\n18 hemşire.\n\n📌 BÖLÜM ŞARTI ARANMAYAN KONTENJANLAR\n20 destek personeli için 2001, 1 koruma ve güvenlik görevlisi için 3001 nitelik kodu bulunuyor. Bu pozisyonlarda ek şartlar da aranıyor.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercihlerinizi ais.osym.gov.tr üzerinden yapabilirsiniz.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu ve kontenjan tabloları.\n\nGönderiyi kaydedin ve arkadaşlarınızla paylaşın.\n\nSiz hangi kadroyu tercih edeceksiniz?\n\nÜniversite personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLwVdOEXYz/",
+   "gorsel": "data/ig/17925407742241893.jpg"
+  },
+  {
    "id": "ig_17950950057395645",
    "tarih": "2026-12-20",
    "saat": "22:19",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg9WCqOC4g-/",
    "gorsel": "data/ig/17938611378410240.jpg"
-  },
-  {
-   "id": "ig_18086711036727558",
-   "tarih": "2026-12-15",
-   "saat": "01:09",
-   "kategori": "Atama",
-   "manset": true,
-   "baslik": "AĞRI’DAN TÜM TÜRKİYE’YE ÖRNEK OLACAK UYGULAMA: SAĞLIK ÇALIŞANLARINA ÖZEL MİSAFİRHANE!",
-   "ozet": "Ağrı İl Sağlık Müdürlüğü, sağlık çalışanlarının konaklama ihtiyaçlarını karşılamak amacıyla hazırlanan misafirhanenin hizmete açılacağını duyurdu.",
-   "metin": "Sağlık çalışanları; görev, eğitim, seminer ve geçici görevlendirme süreçlerinde konforlu ve güvenli konaklama imkânından yararlanabilecek.\n\nSağlık çalışanlarının ihtiyaçlarına yönelik hayata geçirilen bu örnek uygulamanın 81 ilde yaygınlaştırılmasını temenni ediyor, emeği geçenlere teşekkür ediyoruz.\n\nKaynak: Ağrı İl Sağlık Müdürlüğü\n\nBu tür gelişmelerden haberdar olmak için @memurbulteni'ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg8fk4HRXC1/",
-   "gorsel": "data/ig/18086711036727558.jpg"
   },
   {
    "id": "x6",
