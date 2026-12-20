@@ -1,27 +1,7 @@
 /* Instagram paylaşımlarından otomatik çıkarılan ilanlar (scripts/instagram.mjs yazar). Elle düzenleme. */
 window.MB_IG_ILANLAR = {
- "guncelleme": "2026-12-20",
+ "guncelleme": "2026-12-21",
  "ilanlar": [
-  {
-   "id": "ig_18136291972825494",
-   "baslik": "TARIM VE ORMAN BAKANLIĞI 128 PERSONEL ALIMI YAPACAK!",
-   "kurum": "",
-   "il": "Türkiye geneli",
-   "puan": [
-    "P3",
-    "P93",
-    "P94"
-   ],
-   "enAz": 26,
-   "kont": 128,
-   "yer": "Kariyer Kapısı",
-   "son": "2026-12-20",
-   "yayin": "2026-12-11",
-   "url": "https://www.instagram.com/p/Dg0IQRTkZEi/",
-   "kaynak": "https://www.instagram.com/p/Dg0IQRTkZEi/",
-   "haber": "ig_18136291972825494",
-   "ig": true
-  },
   {
    "id": "ig_17914596156669809",
    "baslik": "MİLLÎ EĞİTİM AKADEMİSİ 450 PERSONEL ALIMINDA DEĞERLENDİRME SONUÇLARI AÇIKLANDI!",
@@ -267,6 +247,22 @@ window.MB_IG_ILANLAR = {
    "url": "https://www.instagram.com/p/DgwxEzGEf99/",
    "kaynak": "https://www.instagram.com/p/DgwxEzGEf99/",
    "haber": "ig_18348784162276652",
+   "ig": true
+  },
+  {
+   "id": "ig_18006902408810763",
+   "baslik": "TCDD KPSS ŞARTI OLMADAN 77 SÜREKLİ İŞÇİ ALACAK",
+   "kurum": "",
+   "il": "İstanbul",
+   "puan": [],
+   "enAz": null,
+   "kont": 77,
+   "yer": "",
+   "son": "2027-01-14",
+   "yayin": "2026-12-21",
+   "url": "https://www.instagram.com/p/DhL4e1MEXW2/",
+   "kaynak": "https://www.instagram.com/p/DhL4e1MEXW2/",
+   "haber": "ig_18006902408810763",
    "ig": true
   },
   {

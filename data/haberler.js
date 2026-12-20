@@ -1,9 +1,35 @@
 /* Memur Bülteni haberleri. Instagram paylaşımları (id: ig_...) otomatik eklenir; elle eklenen haberler korunur.
    Bir Instagram haberinin kategorisini/başlığını elle düzeltirsen "elle": true ekle, otomatik güncelleme üzerine yazmaz. */
 window.MB_HABERLER = {
- "guncelleme": "2026-12-20",
+ "guncelleme": "2026-12-21",
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
+  {
+   "id": "ig_18433666099156841",
+   "tarih": "2026-12-21",
+   "saat": "00:41",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "DEVLET ARŞİVLERİ BAŞKANLIĞI 30 PERSONEL ALACAK",
+   "ozet": "Cumhurbaşkanlığı Devlet Arşivleri Başkanlığı, Ankara ve İstanbul'da görevlendirilmek üzere 30 sözleşmeli personel alacak.",
+   "metin": "📌 LİSANS (4)\n2 arşiv uzmanı\n2 büro personeli\n\n📌 ÖN LİSANS (9)\n5 koruma ve güvenlik görevlisi (4 erkek, 1 kadın)\n1 inşaat teknikeri\n3 aşçı\n\n📌 ORTAÖĞRETİM (17)\n1 ahşap teknisyeni\n2 metal teknisyeni\n2 elektrik teknisyeni\n3 inşaat teknisyeni\n4 tesisat teknisyeni\n4 temizlik personeli\n1 bahçıvan\n\n📌 KPSS ŞARTI\nLisans: En az 70\nÖn lisans: En az 60\nOrtaöğretim: En az 60\n\n📌 BAŞVURU TARİHLERİ\n21-31 Aralık 2026 tarihleri arasında Kariyer Kapısı üzerinden başvuru yapılabilecek.\n\nKPSS puan sıralamasına göre kontenjanın 3 katı aday sözlü sınava çağrılacak. Adayların başvuru öncesinde resmî ilandaki özel şartları incelemesi gerekiyor.\n\nKaynak: Devlet Arşivleri Başkanlığı.\n\nGönderiyi kaydedin ve başvuru yapacak arkadaşlarınızla paylaşın. Hangi pozisyona başvuracaksınız?\n\nKamu personeli alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhL5Fjgkay7/",
+   "gorsel": "data/ig/18433666099156841.jpg"
+  },
+  {
+   "id": "ig_18006902408810763",
+   "tarih": "2026-12-21",
+   "saat": "00:35",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "TCDD KPSS ŞARTI OLMADAN 77 SÜREKLİ İŞÇİ ALACAK",
+   "ozet": "TCDD İşletmesi Genel Müdürlüğü, 21 ilde noter kurasıyla 77 sürekli işçi istihdam edecek.",
+   "metin": "📌 KADRO DAĞILIMI\n• 57 tren teşkil işçisi\n• 20 istasyon operasyon işçisi\n\n📌 BAŞVURU ŞARTLARI\n31 yaşından gün almamış erkek aday olmak, ilanda belirtilen meslek lisesi veya ön lisans programlarından mezun olmak, askerlik ve sağlık şartlarını karşılamak gerekiyor.\n\nİstasyon operasyon işçiliği için İstanbul'da ikamet şartı bulunuyor.\n\n📌 KURA TARİHİ\n14 Ocak 2027 Perşembe günü saat 10.00'da noter kurası gerçekleştirilecek. 77 asıl ve 308 yedek aday belirlenecek.\n\n📌 BAŞVURU TARİHLERİ\n21-25 Aralık 2026 tarihleri arasında esube.iskur.gov.tr üzerinden başvuru yapılabilecek.\n\nKaynak: TCDD, 18 Aralık 2026 tarihli resmî alım ilanı.\n\nGönderiyi kaydedin ve başvuru yapacak arkadaşlarınızla paylaşın. Siz hangi ilden başvuru yapacaksınız?\n\nKamu işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhL4e1MEXW2/",
+   "gorsel": "data/ig/18006902408810763.jpg"
+  },
   {
    "id": "ig_17925407742241893",
    "tarih": "2026-12-20",
@@ -759,32 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg9oVBaxRsE/",
    "gorsel": "data/ig/18112720334365423.jpg"
-  },
-  {
-   "id": "ig_18122325440105971",
-   "tarih": "2026-12-15",
-   "saat": "10:42",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "EDREMİT MESLEK LİSESİ BAŞKENTTE EDREMİT’İN GURURU OLDU!",
-   "ozet": "Ankara Yüksek Hızlı Tren Garı’nda düzenlenen ve Millî Eğitim Bakanı Yusuf Tekin’in de katıldığı “Tutum, Yatırım ve Türk Malları Haftası Sergisi”nde Edremit Meslek Lisesi, Edremit’i başarıyla temsil…",
-   "metin": "Ankara Yüksek Hızlı Tren Garı’nda düzenlenen ve Millî Eğitim Bakanı Yusuf Tekin’in de katıldığı “Tutum, Yatırım ve Türk Malları Haftası Sergisi”nde Edremit Meslek Lisesi, Edremit’i başarıyla temsil etti.\n\nBalıkesirin Edremit İlçe Millî Eğitim Müdürü Ramazan Esmen’in öncülüğünde yürütülen eğitim çalışmaları kapsamında sergide yer alan okul, mesleki eğitimin önemini ortaya koyarak Edremit’in adını başkentte duyurdu.\n\nOkul yöneticilerinin, öğretmenlerin ve öğrencilerin emekleriyle ortaya konulan çalışmalar, Edremit için gurur kaynağı oldu.\n\nGelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg9hKT7iQST/",
-   "gorsel": "data/ig/18122325440105971.jpg"
-  },
-  {
-   "id": "ig_17938611378410240",
-   "tarih": "2026-12-15",
-   "saat": "09:05",
-   "kategori": "Genel",
-   "manset": true,
-   "baslik": "15 BİN 755 TL’LİK EVDE BAKIM YARDIMI ÖDEMELERİ BAŞLADI!",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Evde Bakım Yardımı ödemelerinin hak sahiplerinin hesaplarına yatırılmaya başlandığını açıkladı.",
-   "metin": "📌 Aylık yardım tutarı: 15.755 TL\n\n📌 Toplam ödeme tutarı: 7,8 milyar TL\n\n📌 Yararlanan vatandaş sayısı: 496 bin\n\nEvlerinde bakılan tam bağımlı vatandaşlara ve ailelerine ekonomik destek sağlamak amacıyla yapılan ödemeler hesaplara aktarılmaya başlandı.\n\nHak sahipleri, ödeme durumlarını e-Devlet üzerinden sorgulayabilir.\n\nKaynak: Aile ve Sosyal Hizmetler Bakanlığı\n\nSosyal yardımlardan ve güncel gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg9WCqOC4g-/",
-   "gorsel": "data/ig/17938611378410240.jpg"
   },
   {
    "id": "x6",
