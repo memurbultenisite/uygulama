@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_17950950057395645",
+   "tarih": "2026-12-20",
+   "saat": "22:19",
+   "kategori": "Mevzuat",
+   "manset": true,
+   "baslik": "TAŞERON İŞÇİLERE ŞARTSIZ KADRO TEKLİFİ TBMM’DE!",
+   "ozet": "Niğde Milletvekili Ömer Fethi Gürer, kamu kurum ve kuruluşlarında çalışan taşeron işçilerin herhangi bir şart aranmadan sürekli işçi kadrosuna geçirilmesi için TBMM’ye kanun teklifi sundu.",
+   "metin": "📌 KİMLERİ KAPSIYOR?\n\n• Belediye şirket işçileri\n• Kamu iktisadi teşebbüslerinde çalışanlar\n• Karayolları ve demiryolları çalışanları\n• Sağlık ve enerji alanındaki taşeron işçiler\n• HBYS çalışanları\n• Çağrı merkezi ve danışmanlık çalışanları\n• Diğer kamu kurumlarındaki taşeron işçiler\n\n📌 17 Aralık 2026 tarihinde sunulan 2/4163 esas numaralı kanun teklifi komisyonda bulunuyor. Düzenleme henüz yasalaşmadı.\n\nKaynak: TBMM\n\nSizce kamuda taşeron işçilik tamamen kaldırılmalı mı?\n\nTaşeron işçilere kadro konusunda güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLo0BuRaHG/",
+   "gorsel": "data/ig/17950950057395645.jpg"
+  },
+  {
+   "id": "ig_18030327218867072",
+   "tarih": "2026-12-20",
+   "saat": "22:11",
+   "kategori": "Mevzuat",
+   "manset": true,
+   "baslik": "SAĞLIK ÇALIŞANLARI KENDİ HASTANELERİNDE BİLE MUAYENE ÖNCELİĞİNE SAHİP DEĞİL",
+   "ozet": "Sağlık Bakanlığının 2024/11 sayılı genelgesiyle başka mesleklere  muayene önceliği tanınırken, sağlık çalışanları meslekleri nedeniyle öncelik kapsamına alınmadı.",
+   "metin": "📌 Gece gündüz hastalara hizmet veren, yoğun nöbet temposu ve bulaşıcı hastalık riski altında çalışan sağlık personeli, kendi görev yaptığı hastanede bile muayene sırası bekliyor.\n\n📌 Sağlık çalışanları, diğer hastaların mağduriyetine yol açmadan kendilerine de muayene önceliği tanınmasını talep ediyor.\n\n📌 Ayrıca sağlık personeline yönelik misafirhane ve sosyal tesis imkânlarının artırılması bekleniyor.\n\nSağlık hizmetinin yükünü omuzlayan çalışanların özlük ve sosyal hakları iyileştirilmelidir.\n\nSizce sağlık çalışanlarına da muayene önceliği tanınmalı mı?\nKaynak: Sağlık Bakanlığı, 2024/11 sayılı Genelge.\n\nSağlık çalışanlarının hakları ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLn6csRWuR/",
+   "gorsel": "data/ig/18030327218867072.jpg"
+  },
+  {
+   "id": "ig_18097554338702074",
+   "tarih": "2026-12-20",
+   "saat": "22:04",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "TÜRASAŞ MÜLAKATSIZ 43 PERSONEL ALACAK",
+   "ozet": "TÜRASAŞ, KPSS-2026/2 merkezi yerleştirmesi kapsamında 4 ilde 43 sözleşmeli personel alacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\nLisans (32): 20 mühendis, 11 memur, 1 mütercim.\nÖn lisans (7): 7 tekniker.\nOrtaöğretim (4): 4 teknisyen.\n\n📌 GÖREV YERLERİ\nSivas: 12\nAnkara: 11\nEskişehir: 10\nSakarya: 10\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercihlerinizi ais.osym.gov.tr üzerinden yapabilirsiniz. Mezuniyet ve özel koşulları kontrol etmeyi unutmayın.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nKPSS puanınız kaç?\n\nTÜRASAŞ personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLnNO1EYtp/",
+   "gorsel": "data/ig/18097554338702074.jpg"
+  },
+  {
    "id": "ig_18134545633890792",
    "tarih": "2026-12-20",
    "saat": "18:33",
@@ -746,45 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg8fk4HRXC1/",
    "gorsel": "data/ig/18086711036727558.jpg"
-  },
-  {
-   "id": "ig_18123742249981904",
-   "tarih": "2026-12-15",
-   "saat": "00:15",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "TİCARET BAKANLIĞINDAN ASGARİ ÜCRET ÖNCESİ FAHİŞ ZAM UYARISI!",
-   "ozet": "Ticaret Bakanlığı Basın ve Halkla İlişkiler Müşaviri Bekir Kaplan, 2027 yılı asgari ücretinin belirlenmesi öncesinde işletmelere yönelik önemli açıklamalarda bulundu.",
-   "metin": "Kaplan, asgari ücret artışının haksız fiyat artışlarına gerekçe oluşturamayacağını belirterek fırsatçılığa müsaade edilmeyeceğini vurguladı.\n\n📌 81 ilde denetimler gerçekleştirilecek.\n\n📌 Marketler, mağazalar, toptan ve perakende satış noktaları ile dijital pazaryerleri yakından takip edilecek.\n\n📌 Maliyetler, fiyat hareketleri ve geçmiş dönem fiyatları incelenecek.\n\n📌 Haksız ve fahiş fiyat artışı yaptığı tespit edilen işletmelere mevzuat kapsamında gerekli yaptırımlar uygulanacak.\n\nKaplan, vatandaşların emeğinin ve alım gücünün haksız kazanca alet edilmesine izin verilmeyeceğini ifade etti.\n\nGüncel ekonomik gelişmelerden haberdar olmak için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg8ZaTARu2x/",
-   "gorsel": "data/ig/18123742249981904.jpg"
-  },
-  {
-   "id": "ig_17914596156669809",
-   "tarih": "2026-12-14",
-   "saat": "19:40",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "MİLLÎ EĞİTİM AKADEMİSİ 450 PERSONEL ALIMINDA DEĞERLENDİRME SONUÇLARI AÇIKLANDI!",
-   "ozet": "Millî Eğitim Akademisi bünyesinde istihdam edilecek 450 sözleşmeli eğitim personeli alımı kapsamında, Bakanlık kadrolarından başvuran adayların değerlendirme işlemlerinin tamamlandığı bildirildi.",
-   "metin": "📌 ALIM TAKVİMİ\n\n▪️ Değerlendirme sonuçları: 14 Aralık 2026 ▪️ İtiraz başvuruları: 15-21 Aralık 2026 ▪️ İtirazların sonuçlandırılması: 15-22 Aralık 2026 ▪️ Sözlü sınava katılacak adayların ilanı: 24 Aralık 2026 ▪️ Sözlü sınav: 4-14 Ocak 2027 ▪️ Nihai yerleştirme sonuçları: 1 Şubat 2027\n\nAlan bazında belirlenen kontenjanın üç katı kadar aday sözlü sınava çağrılacak.\n\n🔗 Sonuç sorgulama adresi: mebakbis.meb.gov.tr/basvuru\n\nPersonel alımlarından ve güncel duyurulardan haberdar olmak için @memurbulteni'ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg755d1Ce6P/",
-   "gorsel": "data/ig/17914596156669809.jpg"
-  },
-  {
-   "id": "ig_18654653827051180",
-   "tarih": "2026-12-14",
-   "saat": "15:21",
-   "kategori": "Öğretmen",
-   "manset": true,
-   "baslik": "ENGELLİ ÖĞRETMENLERE ATAMA MÜJDESİ!",
-   "ozet": "Millî Eğitim Bakanı Yusuf Tekin, engelli öğretmen adaylarının beklediği atamaya ilişkin açıklamada bulundu.",
-   "metin": "Bakan Tekin, Millî Eğitim Akademisinde eğitim süreci başlamadan önce engelli öğretmen atama sürecinin başlatılacağını açıkladı.\n\nAtama kontenjanları, branş dağılımı, başvuru şartları ve kesin atama takviminin önümüzdeki süreçte Millî Eğitim Bakanlığı tarafından açıklanması bekleniyor.\n\nEngelli öğretmen atamalarından ve güncel gelişmelerden haberdar olmak için @memurbulteni’ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg7cNvxRhJw/",
-   "gorsel": "data/ig/18654653827051180.jpg"
   },
   {
    "id": "x6",
