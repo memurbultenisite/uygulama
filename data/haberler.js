@@ -5,6 +5,32 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18134545633890792",
+   "tarih": "2026-12-20",
+   "saat": "18:33",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "ULAŞTIRMA VE ALTYAPI BAKANLIĞI MÜLAKATSIZ 46 PERSONEL ALACAK",
+   "ozet": "KPSS-2026/2 merkezi yerleştirmesiyle 10 ilde 46 personel alınacak.",
+   "metin": "📌 LİSANS (KPSSP3)\n16 mühendis, 11 denizcilik sörvey mühendisi, 2 büro personeli.\n\n📌 ÖN LİSANS (KPSSP93)\n4 koruma ve güvenlik görevlisi, 2 tekniker, 1 VHKİ, 1 destek personeli.\n\n📌 ORTAÖĞRETİM (KPSSP94)\n8 destek personeli, 1 teknisyen.\n\n📌 GÖREV YERLERİ\nAnkara 29, İstanbul 5, Muğla 3, Adana 2, İzmir 2; Antalya, Bursa, Trabzon, Yalova ve Çanakkale 1'er kontenjan.\n\n📌 İSTİHDAM ŞEKLİ\n32 sözleşmeli personel, 14 memur.\n\n📌 BÖLÜM ŞARTI\n8 destek personeli kontenjanında 2001 nitelik kodu bulunuyor. Herhangi bir ortaöğretim alanından mezun olan adaylar, ek şartları da karşılamaları hâlinde tercih yapabilecek.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\nTercih adresi: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGörsel temsilîdir.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi kadroyu tercih edeceksiniz?\n\nUlaştırma ve Altyapı Bakanlığı personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLO_GsERdi/",
+   "gorsel": "data/ig/18134545633890792.jpg"
+  },
+  {
+   "id": "ig_18114754808248452",
+   "tarih": "2026-12-20",
+   "saat": "18:23",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "İNÖNÜ ÜNİVERSİTESİ MÜLAKATSIZ 48 HEMŞİRE ALACAK",
+   "ozet": "İnönü Üniversitesi, KPSS-2026/2 merkezi yerleştirmesi kapsamında 48 sözleşmeli hemşire alacak.",
+   "metin": "📌 ALIM DETAYLARI\nÖğrenim düzeyi: Lisans\nPuan türü: KPSSP3\nGörev yeri: Malatya/Battalgazi\nNitelik kodu: 4605\nTercih kodu: 302013314\n\n📌 TERCİHLER NE ZAMAN BİTİYOR?\n24 Aralık 2026 Perşembe günü saat 23.59'a kadar ais.osym.gov.tr üzerinden tercih yapabilirsiniz.\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve hemşire adaylarıyla paylaşın.\n\nSizce taban puan kaç olur?\n\nHemşire alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhLN4ZPkXqf/",
+   "gorsel": "data/ig/18114754808248452.jpg"
+  },
+  {
    "id": "ig_18094491383261030",
    "tarih": "2026-12-20",
    "saat": "14:30",
@@ -759,32 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg7cNvxRhJw/",
    "gorsel": "data/ig/18654653827051180.jpg"
-  },
-  {
-   "id": "ig_17983181522924949",
-   "tarih": "2026-12-14",
-   "saat": "10:25",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "Öğrencilere ulaşım desteğinin üst sınırı 2027’de tek yön için 3 bin liraya yükseliyor",
-   "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş: “2027 yılı itibarıyla öğrencilerimize sağladığımız ulaşım desteğinin üst sınırını tek yön için 1.900 liradan 3 bin liraya yükseltiyoruz.”",
-   "metin": "“Programdan bugüne kadar yaklaşık 170 bin öğrenci yararlandı. Bu kapsamda Sosyal Yardımlaşma ve Dayanışma Vakıflarımıza 335 milyon liranın üzerinde kaynak aktardık.”\n\nAile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, sosyal yardım alan hanelerde yaşayan ve ailesinin ikamet ettiği ilden farklı bir ilde eğitim gören öğrencilere sağlanan şehirler arası ulaşım desteğinin üst sınırının 2027 yılı itibarıyla tek yön için 3 bin liraya yükseltileceğini açıkladı.\n\nBakan Göktaş, yazılı açıklamasında, 2022’de hayata geçirilen Ulaşım Giderleri Destek Programı’nın 2026-2027 eğitim öğretim yılında da sürdüğünü belirtti. Program kapsamında ilköğrenim, ortaöğrenim ve yükseköğrenim öğrencilerine yılda iki gidiş ve iki dönüş olmak üzere toplam dört yolculuk için destek sağlandığını kaydetti.\n\nBakan Göktaş, desteğe ilişkin şunları söyledi:\n\n“2027 yılı itibarıyla öğrencilerimize sağladığımız ulaşım desteğinin üst sınırını tek yön için 1.900 liradan 3 bin liraya yükseltiyoruz. Programdan bugüne kadar yaklaşık 170 bin öğrenci yararlandı. Bu kapsamda Sosyal Yardımlaşma ve Dayanışma Vakıflarımıza 335 milyon liranın üzerinde kaynak aktardık. Öğrencilerimizin eğitim yolculuğunda ailelerimizin ulaşım giderlerine katkı sunmaya devam edeceğiz.”\n\nGöktaş, başvuruların öğrenci veya ailesi tarafından, ailenin ikamet ettiği yerdeki Sosyal Yardımlaşma ve Dayanışma Vakfına yapılabileceğini bildirdi.\n\nAİLE VE SOSYAL HİZMETLER BAKANLIĞI",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg66YPqiNRa/",
-   "gorsel": "data/ig/17983181522924949.jpg"
-  },
-  {
-   "id": "ig_18136736665755232",
-   "tarih": "2026-12-14",
-   "saat": "10:14",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "ALİ YALÇIN: TBMM DANIŞMANLARINA KADRO VE İŞ GÜVENCESİ SAĞLANMALIDIR!",
-   "ozet": "",
-   "metin": "",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg65K3xCY3l/",
-   "gorsel": "data/ig/18136736665755232.jpg"
   },
   {
    "id": "x6",
