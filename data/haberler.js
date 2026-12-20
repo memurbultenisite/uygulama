@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18189993268422462",
+   "tarih": "2026-12-20",
+   "saat": "13:34",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "DSİ MÜLAKATSIZ 58 PERSONEL ALACAK",
+   "ozet": "Devlet Su İşleri Genel Müdürlüğü, KPSS-2026/2 merkezi yerleştirmesiyle 29 ilde 58 personel alacak.",
+   "metin": "📌 KADROLAR\nLisans: 16 mühendis, 6 büro personeli, 2 avukat.\nÖn lisans: 5 koruma ve güvenlik görevlisi, 3 büro personeli.\nOrtaöğretim: 26 destek personeli.\n\n📌 MEZUNİYET ŞARTI\n23 destek personeli kontenjanında herhangi bir lise alanından mezun olmak yeterli olup diğer özel koşullar ayrıca aranacak.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\nTercih adresi: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu ve kontenjan tabloları.\n\nGönderiyi kaydedin ve başvuru yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi kadroyu tercih edeceksiniz?\n\nDSİ personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKs2QEEagE/",
+   "gorsel": "data/ig/18189993268422462.jpg"
+  },
+  {
    "id": "ig_18081818789757523",
    "tarih": "2026-12-20",
    "saat": "10:45",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg526e-xEOZ/",
    "gorsel": "data/ig/18098370947178575.jpg"
-  },
-  {
-   "id": "ig_18042230072888281",
-   "tarih": "2026-12-13",
-   "saat": "19:59",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "MUĞLA’DA BELEDİYEYE KPSS ŞARTI OLMADAN 9 DAİMİ İŞÇİ ALINACAK!",
-   "ozet": "Paylaşılan ilan formlarına göre Muğla Menteşe Belediyesi Personel Ltd. Şti. bünyesinde 9 daimi işçi istihdam edilecek.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 4 Beden İşçisi (Genel)\n▪️ 2 Şoför\n▪️ 1 Beden İşçisi (İnşaat)\n▪️ 1 Otomotiv Mekanikçisi\n▪️ 1 Sıhhi Tesisatçı\n\n📌 GENEL ŞARTLAR\n\n▪️ T.C. vatandaşı olmak.\n▪️ 18 yaşını doldurmuş olmak.\n▪️ Menteşe ilçesinde ikamet etmek.\n▪️ Erkek adaylar için askerlikle ilişiği bulunmamak.\n▪️ Emeklilik, yaşlılık veya malullük aylığına hak kazanmamış olmak.\n▪️ İlandaki adli sicil ve sağlık şartlarını karşılamak.\n▪️ KPSS şartı bulunmuyor.\n\n📌 ÖZEL ŞARTLAR\n\n▪️ Beden işçisi: En az ilkokul mezunu olmak, 16 Aralık 1981 ve sonrasında doğmuş olmak.\n▪️ Şoför: En az ilkokul mezunu olmak, en az C sınıfı ehliyet, SRC 2, SRC 4 ve psikoteknik belgesi.\n▪️ Otomotiv mekanikçisi: En az ilkokul mezunu olmak; ilgili mesleki eğitim, sertifika veya belgeli deneyim.\n▪️ Sıhhi tesisatçı: İlgili meslek lisesi veya dengi okul mezunu olmak ve mesleki deneyim.\n\n📌 BAŞVURU TARİHLERİ\n\n14–15 Aralık 2026\nSaat: 09.00–17.00\n\n📌 MÜLAKAT TAKVİMİ\n\n▪️ Şoför: 17 Aralık, 10.00\n▪️ Mekanikçi: 17 Aralık, 14.00\n▪️ İnşaat işçisi: 18 Aralık, 10.00\n▪️ Genel beden işçisi: 22 Aralık, 10.00\n▪️ Sıhhi tesisatçı: 22 Aralık, 14.00\n\n📌 ÇALIŞMA ŞARTLARI\n\n▪️ Daimi istihdam\n▪️ Haftalık 40 saat\n▪️ 4 ay deneme süresi\n▪️ 08.30–17.30 çalışma saatleri\n\n📌 BAŞVURU ADRESİ\n\nŞeyh Mahallesi, Belediye Sokak No:11, Menteşe/Muğla\n\nBaşvurular şahsen yapılacak. Posta ve kargo kabul edilmeyecek.\n\nBaşvuru öncesinde İŞKUR ve belediyenin resmî duyurularını kontrol ediniz.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi ilde personel alımı bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg5XS9zEXa3/",
-   "gorsel": "data/ig/18042230072888281.jpg"
   },
   {
    "id": "x6",
