@@ -5,6 +5,45 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18081818789757523",
+   "tarih": "2026-12-20",
+   "saat": "10:45",
+   "kategori": "Genel",
+   "manset": true,
+   "baslik": "MEMURLAR DİKKAT! 2027 YILINDA 5 GÜN İZİNLE 35 GÜN TATİL YAPMAK MÜMKÜN",
+   "ozet": "2027 yılında resmî tatilleri hafta sonlarıyla birleştiren memurlar, yalnızca 5 gün izin kullanarak toplam 35 gün tatil yapabilecek.",
+   "metin": "📌 TATİL VE İZİN TAKVİMİ\n\n* Yılbaşı (1-3 Ocak): İzinsiz 3 gün\n\n* Ramazan Bayramı (6-14 Mart): 1,5 gün izinle 9 gün\n\n* 23 Nisan (23-25 Nisan): İzinsiz 3 gün\n\n* Kurban Bayramı (15-23 Mayıs): 2 gün izinle 9 gün\n\n* 15 Temmuz (15-18 Temmuz): 1 gün izinle 4 gün\n\n* 30 Ağustos (28-30 Ağustos): İzinsiz 3 gün\n\n* Cumhuriyet Bayramı (28-31 Ekim): Yarım gün izinle 4 gün\n\n📌 TOPLAM: 5 GÜN İZİN, 35 GÜN TATİL\n\nBu planlama, hafta sonları çalışmayan ve izin talepleri kurumları tarafından onaylanan memurlar için geçerlidir. Yarım günlük izinlerin uygulanabilirliği kurumun izin usullerine bağlıdır.\n\nGönderiyi kaydetmeyi ve çalışma arkadaşlarınızla paylaşmayı unutmayın.\n\nMemurların izin hakları ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKZdNDxcIZ/",
+   "gorsel": "data/ig/18081818789757523.jpg"
+  },
+  {
+   "id": "ig_18103256507449883",
+   "tarih": "2026-12-20",
+   "saat": "10:40",
+   "kategori": "Alım & İlan",
+   "manset": true,
+   "baslik": "TÜİK MÜLAKATSIZ 68 PERSONEL ALACAK",
+   "ozet": "Türkiye İstatistik Kurumu, KPSS-2026/2 merkezi yerleştirmesi kapsamında 19 ilde 68 sözleşmeli personel alacak.",
+   "metin": "📌 KADROLAR\nLisans (KPSSP3): 30 diğer teknik hizmet personeli, 10 büro personeli.\nÖn lisans (KPSSP93): 19 koruma ve güvenlik görevlisi.\nOrtaöğretim (KPSSP94): 9 destek personeli.\n\n📌 GÖREV YERLERİ\nAnkara 14, Hatay 6, Trabzon 6, İstanbul 5, Denizli 4, Diyarbakır 4, Edirne 3, Kars 3, Konya 3, Nevşehir 3, İzmir 3, Adana 2, Antalya 2, Gaziantep 2, Malatya 2, Siirt 2, Zonguldak 2, Kayseri 1, Manisa 1.\n\n📌 BÖLÜM ŞARTI ARANMAYAN KONTENJANLAR\n9 destek personeli için 2001, 19 koruma ve güvenlik görevlisi için 3001 nitelik kodu bulunuyor. Adayların ek başvuru şartlarını da karşılaması gerekiyor.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe saat 23.59.\nTercihler: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 tercih kılavuzu ve kontenjan tabloları.\n\nHangi ili tercih edeceksiniz? Yorumlarda belirtin.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nTÜİK personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKY1AJke8B/",
+   "gorsel": "data/ig/18103256507449883.jpg"
+  },
+  {
+   "id": "ig_18463057369122680",
+   "tarih": "2026-12-20",
+   "saat": "10:30",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "TMO MÜLAKATSIZ 69 PERSONEL ALACAK",
+   "ozet": "Toprak Mahsulleri Ofisi Genel Müdürlüğü, KPSS-2026/2 merkezi yerleştirmesi kapsamında 28 ilde 69 sözleşmeli personel alacak.",
+   "metin": "📌 KONTENJAN DAĞILIMI\n\nLisans (KPSSP3): 28 mühendis, 2 kimyager, 1 mütercim.\n\nÖn lisans (KPSSP93): 12 muhasebeci.\n\nOrtaöğretim (KPSSP94): 26 teknisyen.\n\n📌 İSTİHDAM ŞEKLİ\nKİT sözleşmeli personel.\n\n📌 SON TERCİH TARİHİ\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercihler ais.osym.gov.tr üzerinden yapılacak. Adayların mezuniyet ve özel nitelik şartlarını kontrol etmeleri gerekiyor.\n\n28 ilin kontenjan dağılımı görsellerde yer almaktadır.\n\nKaynak: ÖSYM KPSS-2026/2 tercih kılavuzu ve kontenjan tabloları.\n\nGörsel temsilîdir.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi ili tercih edeceksiniz?\n\nTMO ve merkezi personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKXwQNEZdW/",
+   "gorsel": "data/ig/18463057369122680.jpg"
+  },
+  {
    "id": "ig_18152326618600515",
    "tarih": "2026-12-20",
    "saat": "09:47",
@@ -746,45 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg5XS9zEXa3/",
    "gorsel": "data/ig/18042230072888281.jpg"
-  },
-  {
-   "id": "ig_18120292817605142",
-   "tarih": "2026-12-13",
-   "saat": "19:08",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "BELEDİYE BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ İŞÇİ ALIMI YAPILACAK!",
-   "ozet": "Afyonkarahisar Çay Belediyesi bünyesindeki belediye şirketine 4 daimi işçi alınacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 2 Beden İşçisi (Temizlik)\n▪️ 2 Beden İşçisi (Genel)\n\n📌 BAŞVURU ŞARTLARI\n\n▪️ T.C. vatandaşı olmak.\n▪️ Kamu haklarından mahrum bulunmamak.\n▪️ Çay ilçesinde ikamet etmek.\n▪️ Temizlik işçisi için en az ortaokul mezunu olmak ve askerlik hizmetini yapmış olmak.\n▪️ Genel beden işçisi için en az lise mezunu olmak ve askerlikle ilişiği bulunmamak.\n▪️ İlanlarda KPSS şartı belirtilmemiştir.\n\n📌 GEREKLİ BELGELER\n\n▪️ Kimlik kartı fotokopisi\n▪️ Son 6 ayda çekilmiş 3 vesikalık fotoğraf\n▪️ Diploma fotokopisi\n▪️ Adli sicil belgesi\n▪️ İkametgâh belgesi\n\n📌 ÇALIŞMA ŞARTLARI\n\n▪️ Daimi işçi statüsü\n▪️ Asgari ücret\n▪️ Günlük 8 saat çalışma\n▪️ Çalışma saatleri: 08.30–17.30\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 11 Aralık 2026\n▪️ Mülakat: 17 Aralık 2026 Perşembe\n▪️ Mülakat saati: 09.00–12.00\n\n📌 BAŞVURU ADRESİ\n\nOrta Mahallesi, Cumhuriyet Caddesi, No:77 Çay/Afyonkarahisar\n\nİletişim: 0272 631 29 51 (119)\n\nKaynak: İŞKUR kurum dışı kamu işçi alımı ilanı.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nHangi ilde işçi alımı bekliyorsunuz?\n\nBelediye işçi alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg5RaQDglxd/",
-   "gorsel": "data/ig/18120292817605142.jpg"
-  },
-  {
-   "id": "ig_18114705125528398",
-   "tarih": "2026-12-13",
-   "saat": "18:56",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "ÇANAKKALE BELEDİYESİ BÜNYESİNDE KPSS ŞARTI OLMADAN DAİMİ PERSONEL ALIMI YAPILACAK!",
-   "ozet": "Çanakkale Kentsel Hizmetler A.Ş., belirsiz süreli iş sözleşmesiyle toplam 4 personel alacak.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 2 Gıda Teknikeri / Gıda Mühendisi\n▪️ 1 İstatistikçi\n▪️ 1 Futbol Antrenörü\n\n📌 GENEL ŞARTLAR\n\n▪️ T.C. vatandaşı olmak.\n▪️ İlanlarda KPSS şartı bulunmuyor.\n▪️ Çanakkale il merkezinde ikamet etmek.\n▪️ Emekli olmamak veya emekliliğe hak kazanmamış olmak.\n▪️ İlgili mesleğin özel şartlarını taşımak.\n\n📌 ÖZEL ŞARTLAR\n\nGıda Teknikeri / Mühendisi: İlgili ön lisans veya lisans mezuniyeti ve en az 3 yıl mesleki deneyim.\n\nİstatistikçi: İstatistik lisans mezuniyeti, MEB onaylı bilgisayar işletmenliği sertifikası ve MS Office bilgisi.\n\nFutbol Antrenörü: En az lise mezuniyeti, 40 yaşından gün almamış olmak ve UEFA C diploması.\n\n📌 BAŞVURU TARİHLERİ\n\n10–16 Aralık 2026\n\nBaşvurular İsmet Paşa Mahallesi, Demircioğlu Caddesi No:110/A, Çanakkale adresine şahsen yapılacak.\n\n📌 MÜLAKAT TARİHLERİ\n\n▪️ Futbol Antrenörü: 17 Aralık, 10.00\n▪️ Gıda Teknikeri / Mühendisi: 17 Aralık, 14.00\n▪️ İstatistikçi: 18 Aralık, 09.30\n\nMülakat tarihleri ve saatleri başvuru yoğunluğuna göre değiştirilebilir. Adayların resmî ilandaki tüm şartları ve gerekli belgeleri incelemesi gerekiyor.\n\nKaynak: İŞKUR kurum dışı işçi alım ilanı.\n\nGönderiyi kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi bölümden mezunsunuz?\n\nBelediye personel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg5QBiLAhlx/",
-   "gorsel": "data/ig/18114705125528398.jpg"
-  },
-  {
-   "id": "ig_17910226608606158",
-   "tarih": "2026-12-13",
-   "saat": "17:53",
-   "kategori": "Alım & İlan",
-   "manset": true,
-   "baslik": "KPSS ŞARTLI VE ŞARTSIZ 6 PERSONEL ALIMI YAPILACAK!",
-   "ozet": "Konya Beyşehir Sosyal Yardımlaşma ve Dayanışma Vakfı bünyesinde 6 personel istihdam edilecek.",
-   "metin": "📌 KONTENJAN DAĞILIMI\n\n▪️ 1 Yardımcı Hizmet Görevlisi (daimi)\n▪️ 1 Büro Görevlisi (daimi)\n▪️ 4 Temizlik Görevlisi (12 ay süreli)\n\n📌 YARDIMCI HİZMET GÖREVLİSİ\n\n▪️ KPSS şartı belirtilmiyor.\n▪️ En az lise mezunu olmak.\n▪️ 18 yaşını bitirmiş ve 40 yaşını doldurmamış olmak.\n▪️ Erkek olmak.\n▪️ En az B sınıfı ehliyet sahibi olmak.\n\n📌 TEMİZLİK GÖREVLİSİ\n\n▪️ KPSS şartı belirtilmiyor.\n▪️ En az okuryazar olmak.\n▪️ 21-49 yaş aralığında olmak.\n▪️ 2 kadın ve 2 erkek personel alınacak.\n▪️ Erkek adaylar için B sınıfı ehliyet şartı bulunuyor.\n\n📌 BÜRO GÖREVLİSİ\n\n▪️ 2025 veya 2026 KPSS P3 puanı en az 60 olmak.\n▪️ 18 yaşını bitirmiş ve 40 yaşını doldurmamış olmak.\n▪️ Erkek olmak.\n▪️ B sınıfı ehliyet sahibi olmak.\n▪️ İlgili fakültelerden mezun olmak.\n▪️ Diğer fakülte mezunları için muhasebe eğitimi sertifikası ve sosyal iletişim becerisi şartı bulunuyor.\n▪️ İyi derecede bilgisayar kullanabilmek.\n\n📌 İKAMET ŞARTI\n\nTüm adayların 7 Aralık 2026 itibarıyla en az bir aydır Beyşehir ilçesinde ikamet etmesi gerekiyor.\n\n📌 BAŞVURU TARİHLERİ\n\n▪️ Başlangıç: 7 Aralık 2026\n▪️ Son başvuru: 14 Aralık 2026 Pazartesi\n▪️ Mülakat: 6 Ocak 2027 Çarşamba\n\n📌 BAŞVURU ŞEKLİ\n\nYardımcı hizmet ve temizlik görevlisi adayları vakfa şahsen, büro görevlisi adayları ise vakifilan.aile.gov.tr üzerinden başvuru yapabilecek.\n\nBüro görevlisi için evrak teslim tarihi 18 Aralık 2026 saat 17.00, diğer unvanlar için ilanda belirtilen tarih 6 Ocak 2027 saat 17.00.\n\nAdayların evrak teslim saatlerini vakıftan teyit etmeleri önerilir.\n\nİlanı kaydedin ve iş arayan yakınlarınızla paylaşın.\n\nSiz hangi pozisyona başvurmayı düşünüyorsunuz?\n\nPersonel alımlarıyla ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg5I3O-glM0/",
-   "gorsel": "data/ig/17910226608606158.jpg"
   },
   {
    "id": "x6",
