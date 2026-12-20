@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18094491383261030",
+   "tarih": "2026-12-20",
+   "saat": "14:30",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "SGK MÜLAKATSIZ 55 PERSONEL ALACAK",
+   "ozet": "Sosyal Güvenlik Kurumu Başkanlığı, KPSS-2026/2 merkezi yerleştirmesi kapsamında 25 ilde 55 personel alacak.",
+   "metin": "📌 KADRO DAĞILIMI\n\nLisans (26): 20 icra memuru, 5 avukat, 1 büro personeli.\n\nÖn lisans (20): 6 büro personeli, 6 koruma ve güvenlik görevlisi, 5 destek personeli, 3 icra memuru.\n\nOrtaöğretim (9): 5 destek personeli, 4 teknisyen.\n\n📌 BÖLÜM ŞARTI ARANMAYAN KONTENJANLAR\n\nHerhangi bir ön lisans programından mezun olan adaylar için İstanbul'da 2, Ardahan'da 1 ve Artvin'de 1 olmak üzere toplam 4 destek personeli kontenjanı bulunuyor. 7348 özel koşulu da geçerlidir.\n\n📌 SON TERCİH TARİHİ\n\n24 Aralık 2026 Perşembe, saat 23.59.\n\nTercih adresi: ais.osym.gov.tr\n\nKaynak: ÖSYM KPSS-2026/2 Tercih Kılavuzu.\n\nGönderiyi kaydedin ve tercih yapacak arkadaşlarınızla paylaşın.\n\nSiz hangi ili tercih edeceksiniz?\n\nSGK personel alımları ile ilgili resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKzMcmkcNB/",
+   "gorsel": "data/ig/18094491383261030.jpg"
+  },
+  {
    "id": "ig_18189993268422462",
    "tarih": "2026-12-20",
    "saat": "13:34",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg65K3xCY3l/",
    "gorsel": "data/ig/18136736665755232.jpg"
-  },
-  {
-   "id": "ig_18098370947178575",
-   "tarih": "2026-12-14",
-   "saat": "00:35",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve…",
-   "ozet": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve özlük haklarına ilişkin açıklamada bulunarak kariyer uzmanı, müfettiş ve denetmenlerin beklediği…",
-   "metin": "İçişleri Uzmanları Derneği Yönetim Kurulu Başkanı Koray Zorlu, kariyer meslek mensuplarının mali ve özlük haklarına ilişkin açıklamada bulunarak kariyer uzmanı, müfettiş ve denetmenlerin beklediği düzenlemenin yapılması çağrısında bulundu.\n\nBakanlıkların merkez teşkilatlarında görev yapan kariyer uzmanları, müfettişler ve denetmenlerin yüksek mesleki sorumlulukla kamu hizmeti yürüttüğünü belirten Zorlu, ücret adaletinin ve çalışma barışının sağlanması gerektiğini vurguladı.\n\nZorlu, açıklamasında şu ifadeleri kullandı:\n\n“Kariyer mesleklerin mali ve özlük haklarına yönelik iyileştirme bir ayrıcalık değil hakkaniyetin gereğidir! Talebimiz üstlendiğimiz görev ve sorumlulukların, emek verilerek edinilen uzmanlığın karşılığının verilmesidir.”\n\nDernek, kariyer meslek gruplarının ayrımcılığa tabi olmadan adil bir ücret düzenlemesi beklediğini, kariyer meslekler arasında görev yapılan kuruma göre ayrım yapılmasının son derece yanlış olduğunu belirterek, daha önce 3 kere meclis gündemine gelen ancak verilemeyen özlük haklarına yönelik iyileştirmenin kapsayıcı bir şekilde yapılması çağrısında bulundu.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg526e-xEOZ/",
-   "gorsel": "data/ig/18098370947178575.jpg"
   },
   {
    "id": "x6",
