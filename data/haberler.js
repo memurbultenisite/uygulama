@@ -5,6 +5,19 @@ window.MB_HABERLER = {
  "iletisim": "memurbultenisite@gmail.com",
  "haberler": [
   {
+   "id": "ig_18152326618600515",
+   "tarih": "2026-12-20",
+   "saat": "09:47",
+   "kategori": "KPSS & Sınav",
+   "manset": true,
+   "baslik": "VAN’DA DEPREM NEDENİYLE AÇIK ÖĞRETİM SINAVI ERTELENDİ",
+   "ozet": "MEB Basın Müşavirliğine atfedilen açıklamaya göre, Van’ın Muradiye ilçesinde deprem nedeniyle bugün yapılması planlanan açık öğretim yazılı sınavı ertelendi.",
+   "metin": "📌 Erteleme yalnızca Muradiye ilçesini kapsıyor.\n\n📌 Yeni sınav tarihinin daha sonra duyurulması bekleniyor.\n\nDepremden etkilenen vatandaşlarımıza geçmiş olsun dileklerimizi iletiyoruz.\n\nGönderiyi kaydedip sınava girecek öğrencilerle paylaşın.\n\nSiz de sınava girecek miydiniz?\n\nAçık öğretim sınavlarına ilişkin resmî duyurular ve güncel gelişmeler için @memurbulteni hesabını takip edin.",
+   "kaynak": "Memur Bülteni · Instagram",
+   "kaynakUrl": "https://www.instagram.com/p/DhKS1kWRYK_/",
+   "gorsel": "data/ig/18152326618600515.jpg"
+  },
+  {
    "id": "ig_17928052884327863",
    "tarih": "2026-12-20",
    "saat": "00:44",
@@ -772,19 +785,6 @@ window.MB_HABERLER = {
    "kaynak": "Memur Bülteni · Instagram",
    "kaynakUrl": "https://www.instagram.com/p/Dg5I3O-glM0/",
    "gorsel": "data/ig/17910226608606158.jpg"
-  },
-  {
-   "id": "ig_17918100672286407",
-   "tarih": "2026-12-13",
-   "saat": "13:47",
-   "kategori": "Maaş & Zam",
-   "manset": true,
-   "baslik": "2027 BÜTÇESİNDE EMEKLİLERİN ALIM GÜCÜNÜ ARTIRMAK İÇİN KAYNAK AYRILIYOR!",
-   "ozet": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027 yılı bütçesinde emeklilerin alım gücünü desteklemek amacıyla kaynak ayrıldığını açıkladı.",
-   "metin": "Şimşek, daha önce yaptığı açıklamada emeklilere yönelik düzenlemenin tüm emeklileri kapsamasının değerlendirildiğini, artışın yaş ve prim ödeme gün sayısına göre farklılaşabileceğini belirtmişti.\n\nDüzenlemenin kapsamı, zam oranı ve maaşlara yansıyacak tutar henüz kesinleşmedi.\n\nKaynak: TBMM, 12 Aralık 2026 ve Kasım ayındaki bütçe görüşmeleri.\n\nBu konudaki gelişmelerden yararlanmak için @memurbulteni'ni takip edin.",
-   "kaynak": "Memur Bülteni · Instagram",
-   "kaynakUrl": "https://www.instagram.com/p/Dg4stG9RpE8/",
-   "gorsel": "data/ig/17918100672286407.jpg"
   },
   {
    "id": "x6",
